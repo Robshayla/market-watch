@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-28T14:00:03Z",
+  "updatedAt": "2026-11-28T18:44:36Z",
   "delayNote": "Quotes delayed 15 min",
   "degraded": false,
   "provenance": [
@@ -280,8 +280,8 @@
       "symbol": "^DJI",
       "name": "DOW",
       "price": 50774.94,
-      "change": 592.04,
-      "changePct": 1.1798,
+      "change": 591.99,
+      "changePct": 1.1797,
       "digits": 2,
       "asOf": "2026-11-27T18:38:45Z"
     },
@@ -301,7 +301,7 @@
       "change": -0.0036,
       "changePct": -0.328,
       "digits": 4,
-      "asOf": "2026-11-27T22:29:46Z"
+      "asOf": "2026-11-27T22:29:00Z"
     }
   },
   "headlines": {
@@ -334,11 +334,6 @@
         "publishedAt": "2026-11-27T13:56:12Z"
       },
       {
-        "title": "It's going to be a good holiday season for retail, says former Walmart CEO Bill Simon",
-        "source": "CNBC",
-        "publishedAt": "2026-11-27T12:17:00Z"
-      },
-      {
         "title": "The 50+ Best Walmart Black Friday Deals",
         "source": "The New York Times",
         "publishedAt": "2026-11-27T09:24:33Z"
@@ -347,6 +342,11 @@
         "title": "Flipkart CEO to Exit After Transforming Walmart\u2019s India Play",
         "source": "Bloomberg",
         "publishedAt": "2026-11-25T07:32:00Z"
+      },
+      {
+        "title": "Walmart CEO: We're trying to keep prices as low as possible",
+        "source": "CNBC",
+        "publishedAt": "2026-11-19T14:24:00Z"
       }
     ],
     "nvidia": [
@@ -361,36 +361,36 @@
         "publishedAt": "2026-11-27T19:18:51Z"
       },
       {
-        "title": "Trump\u2019s Nvidia intervention has a cost for US stocks",
-        "source": "Financial Times",
-        "publishedAt": "2026-11-27T18:26:25Z"
-      },
-      {
         "title": "Jensen Huang's Nvidia comeback may herald an 'age of resentment,' top economist Steve Hanke says",
         "source": "Business Insider",
         "publishedAt": "2026-11-27T16:04:00Z"
+      },
+      {
+        "title": "Trump Says He Was \u2018A Little Concerned\u2019 By Stock Selloff, Insists Nvidia CEO Huang Poses No Security Risk",
+        "source": "Forbes",
+        "publishedAt": "2026-11-27T06:55:08Z"
       }
     ],
     "top": [
       {
-        "title": "The shrinking number of prosecutors bringing DOJ\u2019s high-profile cases",
+        "title": "Macy\u2019s Thanksgiving Day Parade Live Updates: 100th Edition Underway After Storm Delay",
+        "source": "The New York Times",
+        "publishedAt": "2026-11-28T17:45:50Z"
+      },
+      {
+        "title": "Armed man patrolling next to elementary school tests Montana\u2019s gun tolerance",
         "source": "The Washington Post",
-        "publishedAt": "2026-11-28T12:33:14Z"
+        "publishedAt": "2026-11-28T17:29:05Z"
       },
       {
-        "title": "Millions of Children Are Losing Food Stamps",
-        "source": "The New York Times",
-        "publishedAt": "2026-11-28T10:02:17Z"
+        "title": "EPA says no rise in contamination after Army detonates lead azide stockpile in Iowa",
+        "source": "AP News",
+        "publishedAt": "2026-11-28T13:12:00Z"
       },
       {
-        "title": "How One Woman\u2019s Quest for Clean Water Shook Up a Texas Town",
-        "source": "The New York Times",
-        "publishedAt": "2026-11-28T10:00:32Z"
-      },
-      {
-        "title": "Trump\u2019s Embrace of Xi and Huang Stuns China Critics in Washington",
-        "source": "The New York Times",
-        "publishedAt": "2026-11-28T05:19:36Z"
+        "title": "The Supreme Court will decide whether assault weapons bans violate the Second Amendment",
+        "source": "AP News",
+        "publishedAt": "2026-11-28T13:06:22Z"
       }
     ]
   },
