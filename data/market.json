@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-29T08:48:41Z",
+  "updatedAt": "2026-11-29T14:00:56Z",
   "delayNote": "Quotes delayed 15 min",
   "degraded": false,
   "provenance": [
@@ -307,6 +307,11 @@
   "headlines": {
     "bayer": [
       {
+        "title": "Exclusive | Bayer Signals Next Pharma Deals Might Target More Midstage Assets",
+        "source": "WSJ",
+        "publishedAt": "2026-11-29T13:28:29Z"
+      },
+      {
         "title": "China's Hansoh Pharma strikes drug deal with Bayer unit worth nearly $3.3 billion",
         "source": "Reuters",
         "publishedAt": "2026-11-25T16:03:44Z"
@@ -320,11 +325,6 @@
         "title": "Bayer Signs Cancer Drug Deal of Up to $3.25 Billion With Hansoh",
         "source": "Bloomberg",
         "publishedAt": "2026-11-25T14:37:25Z"
-      },
-      {
-        "title": "Bayer to pull kidney blockbuster Kerendia in Germany amid reimbursement dispute",
-        "source": "Fierce Pharma",
-        "publishedAt": "2026-11-25T14:11:42Z"
       }
     ],
     "walmart": [
@@ -366,31 +366,31 @@
         "publishedAt": "2026-11-27T19:18:51Z"
       },
       {
-        "title": "Jensen Huang's Nvidia comeback may herald an 'age of resentment,' top economist Steve Hanke says",
-        "source": "Business Insider",
-        "publishedAt": "2026-11-27T16:04:00Z"
+        "title": "Trump Says He Was \u2018A Little Concerned\u2019 By Stock Selloff, Insists Nvidia CEO Huang Poses No Security Risk",
+        "source": "Forbes",
+        "publishedAt": "2026-11-27T06:55:08Z"
       }
     ],
     "top": [
       {
-        "title": "EPA says no rise in contamination after Army detonates lead azide stockpile in Iowa",
-        "source": "AP News",
-        "publishedAt": "2026-11-29T01:41:00Z"
+        "title": "How a six-pack of beer landed an Alaska bush pilot before the Supreme Court",
+        "source": "The Washington Post",
+        "publishedAt": "2026-11-29T11:04:39Z"
       },
       {
-        "title": "Powerful Storm Is Poised to Inundate Southern California Next Week",
+        "title": "History vs. Housing: Juneau Shows How Hard Tackling Affordability Can Be",
         "source": "The New York Times",
-        "publishedAt": "2026-11-29T01:37:53Z"
+        "publishedAt": "2026-11-29T10:01:04Z"
       },
       {
-        "title": "Iran used SpaceX's Starlink to command its forces and oversee drone attacks, report says",
-        "source": "Fortune",
-        "publishedAt": "2026-11-29T00:24:00Z"
-      },
-      {
-        "title": "Thousands Remain Without Power After Thanksgiving Day Storm",
+        "title": "Mover\u2019s Remorse: Conservatives Rethink Leaving California for Texas",
         "source": "The New York Times",
-        "publishedAt": "2026-11-28T20:24:34Z"
+        "publishedAt": "2026-11-29T10:00:40Z"
+      },
+      {
+        "title": "Afrikaners Cry Foul Over White Supremacy Accusations",
+        "source": "The New York Times",
+        "publishedAt": "2026-11-29T05:01:14Z"
       }
     ]
   },
