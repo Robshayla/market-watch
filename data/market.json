@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-28T18:44:36Z",
+  "updatedAt": "2026-11-29T08:48:41Z",
   "delayNote": "Quotes delayed 15 min",
   "degraded": false,
   "provenance": [
@@ -334,11 +334,6 @@
         "publishedAt": "2026-11-27T13:56:12Z"
       },
       {
-        "title": "The 50+ Best Walmart Black Friday Deals",
-        "source": "The New York Times",
-        "publishedAt": "2026-11-27T09:24:33Z"
-      },
-      {
         "title": "Flipkart CEO to Exit After Transforming Walmart\u2019s India Play",
         "source": "Bloomberg",
         "publishedAt": "2026-11-25T07:32:00Z"
@@ -347,9 +342,19 @@
         "title": "Walmart CEO: We're trying to keep prices as low as possible",
         "source": "CNBC",
         "publishedAt": "2026-11-19T14:24:00Z"
+      },
+      {
+        "title": "Walmart hikes outlook as CEO tells CNBC retailer aims to keep prices low despite soaring fuel costs",
+        "source": "CNBC",
+        "publishedAt": "2026-11-19T08:00:00Z"
       }
     ],
     "nvidia": [
+      {
+        "title": "Jensen Huang faces Congress after Trump 'made the deal' to restore him. Nvidia gave $25 million to his ballroom",
+        "source": "Fortune",
+        "publishedAt": "2026-11-28T20:16:00Z"
+      },
       {
         "title": "Trump says he talked Nvidia\u2019s board into reinstating Jensen Huang. It\u2019s not the first company he\u2019s stepped into",
         "source": "Fortune",
@@ -364,33 +369,28 @@
         "title": "Jensen Huang's Nvidia comeback may herald an 'age of resentment,' top economist Steve Hanke says",
         "source": "Business Insider",
         "publishedAt": "2026-11-27T16:04:00Z"
-      },
-      {
-        "title": "Trump Says He Was \u2018A Little Concerned\u2019 By Stock Selloff, Insists Nvidia CEO Huang Poses No Security Risk",
-        "source": "Forbes",
-        "publishedAt": "2026-11-27T06:55:08Z"
       }
     ],
     "top": [
       {
-        "title": "Macy\u2019s Thanksgiving Day Parade Live Updates: 100th Edition Underway After Storm Delay",
-        "source": "The New York Times",
-        "publishedAt": "2026-11-28T17:45:50Z"
-      },
-      {
-        "title": "Armed man patrolling next to elementary school tests Montana\u2019s gun tolerance",
-        "source": "The Washington Post",
-        "publishedAt": "2026-11-28T17:29:05Z"
-      },
-      {
         "title": "EPA says no rise in contamination after Army detonates lead azide stockpile in Iowa",
         "source": "AP News",
-        "publishedAt": "2026-11-28T13:12:00Z"
+        "publishedAt": "2026-11-29T01:41:00Z"
       },
       {
-        "title": "The Supreme Court will decide whether assault weapons bans violate the Second Amendment",
-        "source": "AP News",
-        "publishedAt": "2026-11-28T13:06:22Z"
+        "title": "Powerful Storm Is Poised to Inundate Southern California Next Week",
+        "source": "The New York Times",
+        "publishedAt": "2026-11-29T01:37:53Z"
+      },
+      {
+        "title": "Iran used SpaceX's Starlink to command its forces and oversee drone attacks, report says",
+        "source": "Fortune",
+        "publishedAt": "2026-11-29T00:24:00Z"
+      },
+      {
+        "title": "Thousands Remain Without Power After Thanksgiving Day Storm",
+        "source": "The New York Times",
+        "publishedAt": "2026-11-28T20:24:34Z"
       }
     ]
   },
