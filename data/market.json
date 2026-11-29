@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-29T14:00:56Z",
+  "updatedAt": "2026-11-29T18:47:07Z",
   "delayNote": "Quotes delayed 15 min",
   "degraded": false,
   "provenance": [
@@ -280,8 +280,8 @@
       "symbol": "^DJI",
       "name": "DOW",
       "price": 50774.94,
-      "change": 591.99,
-      "changePct": 1.1797,
+      "change": 592.04,
+      "changePct": 1.1798,
       "digits": 2,
       "asOf": "2026-11-27T18:38:45Z"
     },
@@ -289,7 +289,7 @@
       "symbol": "^GDAXI",
       "name": "DAX",
       "price": 25441.24,
-      "change": 225.72,
+      "change": 225.74,
       "changePct": 0.8952,
       "digits": 2,
       "asOf": "2026-11-27T17:00:00Z"
@@ -307,11 +307,6 @@
   "headlines": {
     "bayer": [
       {
-        "title": "Exclusive | Bayer Signals Next Pharma Deals Might Target More Midstage Assets",
-        "source": "WSJ",
-        "publishedAt": "2026-11-29T13:28:29Z"
-      },
-      {
         "title": "China's Hansoh Pharma strikes drug deal with Bayer unit worth nearly $3.3 billion",
         "source": "Reuters",
         "publishedAt": "2026-11-25T16:03:44Z"
@@ -325,9 +320,19 @@
         "title": "Bayer Signs Cancer Drug Deal of Up to $3.25 Billion With Hansoh",
         "source": "Bloomberg",
         "publishedAt": "2026-11-25T14:37:25Z"
+      },
+      {
+        "title": "Bayer to pull kidney blockbuster Kerendia in Germany amid reimbursement dispute",
+        "source": "Fierce Pharma",
+        "publishedAt": "2026-11-25T14:11:42Z"
       }
     ],
     "walmart": [
+      {
+        "title": "Walmart\u2019s Cyber Monday Deals Are Already Here. These Are the Best We\u2019ve Found (So Far)",
+        "source": "The New York Times",
+        "publishedAt": "2026-11-29T11:13:36Z"
+      },
       {
         "title": "Walmart is crushing SpaceX. Only one is a bargain",
         "source": "CNBC",
@@ -342,14 +347,14 @@
         "title": "Walmart CEO: We're trying to keep prices as low as possible",
         "source": "CNBC",
         "publishedAt": "2026-11-19T14:24:00Z"
-      },
-      {
-        "title": "Walmart hikes outlook as CEO tells CNBC retailer aims to keep prices low despite soaring fuel costs",
-        "source": "CNBC",
-        "publishedAt": "2026-11-19T08:00:00Z"
       }
     ],
     "nvidia": [
+      {
+        "title": "Huang\u2019s Nvidia Comeback Tour Takes Him to a Hostile Congress",
+        "source": "Bloomberg",
+        "publishedAt": "2026-11-29T18:00:00Z"
+      },
       {
         "title": "Jensen Huang faces Congress after Trump 'made the deal' to restore him. Nvidia gave $25 million to his ballroom",
         "source": "Fortune",
@@ -364,33 +369,28 @@
         "title": "Nvidia Blackwell Chips Turn Up at China Site Tied to Alice Huang",
         "source": "Bloomberg",
         "publishedAt": "2026-11-27T19:18:51Z"
-      },
-      {
-        "title": "Trump Says He Was \u2018A Little Concerned\u2019 By Stock Selloff, Insists Nvidia CEO Huang Poses No Security Risk",
-        "source": "Forbes",
-        "publishedAt": "2026-11-27T06:55:08Z"
       }
     ],
     "top": [
       {
-        "title": "How a six-pack of beer landed an Alaska bush pilot before the Supreme Court",
+        "title": "Florida voted to cut property taxes. Cities are already feeling the pain.",
         "source": "The Washington Post",
-        "publishedAt": "2026-11-29T11:04:39Z"
+        "publishedAt": "2026-11-29T18:32:03Z"
       },
       {
-        "title": "History vs. Housing: Juneau Shows How Hard Tackling Affordability Can Be",
+        "title": "Republicans Split Over Trump\u2019s MAGA Movement After Midterm Wipeout",
         "source": "The New York Times",
-        "publishedAt": "2026-11-29T10:01:04Z"
+        "publishedAt": "2026-11-29T17:09:20Z"
       },
       {
-        "title": "Mover\u2019s Remorse: Conservatives Rethink Leaving California for Texas",
-        "source": "The New York Times",
-        "publishedAt": "2026-11-29T10:00:40Z"
+        "title": "Thanksgiving travel weekend ends with foul weather in the forecast in some areas",
+        "source": "AP News",
+        "publishedAt": "2026-11-29T16:24:00Z"
       },
       {
-        "title": "Afrikaners Cry Foul Over White Supremacy Accusations",
-        "source": "The New York Times",
-        "publishedAt": "2026-11-29T05:01:14Z"
+        "title": "After helping Democrats win, left-wing creators consider how to champion and challenge them",
+        "source": "AP News",
+        "publishedAt": "2026-11-29T13:02:00Z"
       }
     ]
   },
