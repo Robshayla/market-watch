@@ -1,10 +1,10 @@
 {
-  "updatedAt": "2026-11-30T12:16:19Z",
+  "updatedAt": "2026-11-30T13:51:42Z",
   "delayNote": "Quotes delayed 15 min",
   "degraded": true,
   "provenance": [
-    "ECB reference 1.0957 on 2026-11-27 vs Yahoo spot 1.0909",
-    "Bayer ADR ratio check 3.99 ordinary shares"
+    "ECB reference 1.0957 on 2026-11-27 vs Yahoo spot 1.0896",
+    "Bayer ADR ratio check 4.00 ordinary shares"
   ],
   "quotes": {
     "bayn": {
@@ -14,11 +14,11 @@
       "venue": "Frankfurt",
       "currency": "EUR",
       "session": "xetra",
-      "price": 53.12,
+      "price": 53.34,
       "previousClose": 52.86,
-      "change": 0.26,
-      "changePct": 0.4919,
-      "asOf": "2026-11-30T11:59:45Z",
+      "change": 0.48,
+      "changePct": 0.9081,
+      "asOf": "2026-11-30T13:36:20Z",
       "digits": 2,
       "sparkline": [
         53.26,
@@ -68,8 +68,27 @@
         53.12,
         53.14,
         53.14,
+        53.12,
         53.16,
-        53.12
+        53.18,
+        53.2,
+        53.34,
+        53.46,
+        53.54,
+        53.6,
+        53.5,
+        53.5,
+        53.5,
+        53.56,
+        53.56,
+        53.46,
+        53.42,
+        53.48,
+        53.42,
+        53.4,
+        53.38,
+        53.36,
+        53.34
       ],
       "sessionDate": "2026-11-30"
     },
@@ -255,24 +274,29 @@
     "dax": {
       "symbol": "^GDAXI",
       "name": "DAX",
-      "price": 25491.4,
-      "change": 50.16,
-      "changePct": 0.1972,
+      "price": 25471.72,
+      "change": 30.48,
+      "changePct": 0.1198,
       "digits": 2,
-      "asOf": "2026-11-30T12:01:04Z"
+      "asOf": "2026-11-30T13:36:29Z"
     },
     "eurusd": {
       "symbol": "EURUSD=X",
       "name": "EUR/USD",
-      "price": 1.0909,
-      "change": -0.003,
-      "changePct": -0.2742,
+      "price": 1.0896,
+      "change": -0.0043,
+      "changePct": -0.3931,
       "digits": 4,
-      "asOf": "2026-11-30T12:16:03Z"
+      "asOf": "2026-11-30T13:51:01Z"
     }
   },
   "headlines": {
     "bayer": [
+      {
+        "title": "Exclusive | Bayer Signals Next Pharma Deals Might Target More Midstage Assets",
+        "source": "WSJ",
+        "publishedAt": "2026-11-30T13:28:32Z"
+      },
       {
         "title": "China's Hansoh Pharma strikes drug deal with Bayer unit worth nearly $3.3 billion",
         "source": "Reuters",
@@ -287,11 +311,6 @@
         "title": "Bayer Signs Cancer Drug Deal of Up to $3.25 Billion With Hansoh",
         "source": "Bloomberg",
         "publishedAt": "2026-11-25T14:37:25Z"
-      },
-      {
-        "title": "Bayer to pull kidney blockbuster Kerendia in Germany amid reimbursement dispute",
-        "source": "Fierce Pharma",
-        "publishedAt": "2026-11-25T14:11:42Z"
       }
     ],
     "walmart": [
@@ -301,31 +320,31 @@
         "publishedAt": "2026-11-27T13:56:12Z"
       },
       {
-        "title": "Flipkart CEO to Exit After Transforming Walmart\u2019s India Play",
-        "source": "Bloomberg",
-        "publishedAt": "2026-11-25T07:32:00Z"
+        "title": "Walmart CEO: We're trying to keep prices as low as possible",
+        "source": "CNBC",
+        "publishedAt": "2026-11-19T14:24:00Z"
       },
       {
-        "title": "Walmart to cover some GLP-1s, inhalers and insulin for employees at no cost as it expands benefits",
+        "title": "Walmart hikes outlook as CEO tells CNBC retailer aims to keep prices low despite soaring fuel costs",
         "source": "CNBC",
-        "publishedAt": "2026-10-13T07:00:00Z"
+        "publishedAt": "2026-11-19T08:00:00Z"
       },
       {
-        "title": "Two top Walmart executives leave company under new CEO John Furner",
+        "title": "Walmart CEO John Furner on Q3 results: Customers continue to look for value",
         "source": "CNBC",
-        "publishedAt": "2026-05-22T07:00:00Z"
+        "publishedAt": "2026-11-19T08:00:00Z"
       }
     ],
     "nvidia": [
       {
-        "title": "'Investors want to hear Nvidia did not break any laws' | Market Talk",
-        "source": "Reuters",
-        "publishedAt": "2026-11-30T12:13:15Z"
-      },
-      {
         "title": "Wanted: Nvidia compliance officer willing to stand up to the boss",
         "source": "Reuters",
-        "publishedAt": "2026-11-30T12:03:54Z"
+        "publishedAt": "2026-11-30T13:01:21Z"
+      },
+      {
+        "title": "Yaki: Nvidia's stock will be impacted, if Jensen pleads the 5th",
+        "source": "CNBC",
+        "publishedAt": "2026-11-30T12:50:41Z"
       },
       {
         "title": "Tech on a tear but Nvidia CEO testimony looms over the AI trade",
@@ -340,6 +359,16 @@
     ],
     "top": [
       {
+        "title": "Schumer seeks to fend off Van Hollen\u2019s Senate leadership challenge as vote looms",
+        "source": "The Washington Post",
+        "publishedAt": "2026-11-30T12:32:59Z"
+      },
+      {
+        "title": "More than 100 aftershocks so far recorded after Los Angeles earthquake",
+        "source": "BBC",
+        "publishedAt": "2026-11-30T10:37:42Z"
+      },
+      {
         "title": "Hegseth Is Eager to Bring Back Firing Squads. In 1945, the Army Hid One.",
         "source": "The New York Times",
         "publishedAt": "2026-11-30T10:02:23Z"
@@ -348,16 +377,6 @@
         "title": "Powerful Alaska earthquake prompts brief tsunami warning",
         "source": "BBC",
         "publishedAt": "2026-11-30T09:52:09Z"
-      },
-      {
-        "title": "Thanksgiving travel weekend ends with foul weather in the forecast in some areas",
-        "source": "AP News",
-        "publishedAt": "2026-11-30T04:13:00Z"
-      },
-      {
-        "title": "Teen, 15, Slept on Floor in Juvenile Center Where He Died, Mother Says",
-        "source": "The New York Times",
-        "publishedAt": "2026-11-30T02:38:43Z"
       }
     ]
   },
@@ -452,7 +471,7 @@
       },
       {
         "date": "2026-11-30",
-        "close": 53.12
+        "close": 53.34
       }
     ],
     "bayry": [
@@ -576,7 +595,7 @@
       },
       {
         "date": "2026-11-30",
-        "close": 25491.4004
+        "close": 25471.4902
       }
     ]
   }
