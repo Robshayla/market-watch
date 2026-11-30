@@ -1,10 +1,11 @@
 {
-  "updatedAt": "2026-11-30T13:51:42Z",
+  "updatedAt": "2026-11-30T14:56:17Z",
   "delayNote": "Quotes delayed 15 min",
-  "degraded": true,
+  "degraded": false,
   "provenance": [
-    "ECB reference 1.0957 on 2026-11-27 vs Yahoo spot 1.0896",
-    "Bayer ADR ratio check 4.00 ordinary shares"
+    "Nasdaq last sale 129.59 matched",
+    "ECB reference 1.0957 on 2026-11-27 vs Yahoo spot 1.0890",
+    "Bayer ADR ratio check 3.99 ordinary shares"
   ],
   "quotes": {
     "bayn": {
@@ -14,14 +15,14 @@
       "venue": "Frankfurt",
       "currency": "EUR",
       "session": "xetra",
-      "price": 53.34,
+      "price": 53.18,
       "previousClose": 52.86,
-      "change": 0.48,
-      "changePct": 0.9081,
-      "asOf": "2026-11-30T13:36:20Z",
+      "change": 0.32,
+      "changePct": 0.6054,
+      "asOf": "2026-11-30T14:41:00Z",
       "digits": 2,
       "sparkline": [
-        53.26,
+        53.24,
         53.3,
         53.16,
         53.14,
@@ -35,7 +36,7 @@
         53.36,
         53.28,
         53.32,
-        53.3,
+        53.28,
         53.28,
         53.26,
         53.14,
@@ -61,7 +62,6 @@
         52.98,
         53.14,
         53.1,
-        53.12,
         53.04,
         53.08,
         53.12,
@@ -88,7 +88,21 @@
         53.4,
         53.38,
         53.36,
-        53.34
+        53.34,
+        53.38,
+        53.38,
+        53.3,
+        53.28,
+        53.3,
+        53.38,
+        53.48,
+        53.5,
+        53.36,
+        53.28,
+        53.12,
+        53.1,
+        53.2,
+        53.18
       ],
       "sessionDate": "2026-11-30"
     },
@@ -99,11 +113,11 @@
       "venue": "OTC",
       "currency": "USD",
       "session": "us",
-      "price": 14.54,
-      "previousClose": 14.08,
-      "change": 0.46,
-      "changePct": 3.267,
-      "asOf": "2026-11-27T21:00:00Z",
+      "price": 14.5,
+      "previousClose": 14.53,
+      "change": -0.03,
+      "changePct": -0.2065,
+      "asOf": "2026-11-30T14:40:27Z",
       "digits": 2,
       "sparkline": [
         14.41,
@@ -125,7 +139,8 @@
         14.53,
         14.52,
         14.52,
-        14.52
+        14.52,
+        14.5
       ],
       "sessionDate": "2026-11-27"
     },
@@ -136,11 +151,11 @@
       "venue": "NASDAQ",
       "currency": "USD",
       "session": "us",
-      "price": 133.13,
-      "previousClose": 131.94,
-      "change": 1.19,
-      "changePct": 0.9019,
-      "asOf": "2026-11-27T18:00:00Z",
+      "price": 129.59,
+      "previousClose": 133.13,
+      "change": -3.54,
+      "changePct": -2.6591,
+      "asOf": "2026-11-30T14:56:00Z",
       "digits": 2,
       "sparkline": [
         132.03,
@@ -186,7 +201,7 @@
         132.94,
         133.14,
         132.85,
-        133.13
+        129.59
       ],
       "sessionDate": "2026-11-27"
     },
@@ -197,11 +212,11 @@
       "venue": "NASDAQ",
       "currency": "USD",
       "session": "us",
-      "price": 150.49,
-      "previousClose": 149.3,
-      "change": 1.19,
-      "changePct": 0.7971,
-      "asOf": "2026-11-27T18:00:00Z",
+      "price": 148.65,
+      "previousClose": 150.49,
+      "change": -1.84,
+      "changePct": -1.2227,
+      "asOf": "2026-11-30T14:56:04Z",
       "digits": 2,
       "sparkline": [
         147.72,
@@ -247,7 +262,7 @@
         149.24,
         150.62,
         149.85,
-        150.49
+        148.65
       ],
       "sessionDate": "2026-11-27"
     }
@@ -256,38 +271,38 @@
     "sp500": {
       "symbol": "^GSPC",
       "name": "S&P 500",
-      "price": 7297.49,
-      "change": 114.71,
-      "changePct": 1.597,
+      "price": 7334.85,
+      "change": 37.36,
+      "changePct": 0.512,
       "digits": 2,
-      "asOf": "2026-11-27T18:38:39Z"
+      "asOf": "2026-11-30T14:56:04Z"
     },
     "dow": {
       "symbol": "^DJI",
       "name": "DOW",
-      "price": 50774.94,
-      "change": 592.04,
-      "changePct": 1.1798,
+      "price": 50911.17,
+      "change": 136.23,
+      "changePct": 0.2683,
       "digits": 2,
-      "asOf": "2026-11-27T18:38:45Z"
+      "asOf": "2026-11-30T14:56:04Z"
     },
     "dax": {
       "symbol": "^GDAXI",
       "name": "DAX",
-      "price": 25471.72,
-      "change": 30.48,
-      "changePct": 0.1198,
+      "price": 25492.11,
+      "change": 50.87,
+      "changePct": 0.2,
       "digits": 2,
-      "asOf": "2026-11-30T13:36:29Z"
+      "asOf": "2026-11-30T14:41:05Z"
     },
     "eurusd": {
       "symbol": "EURUSD=X",
       "name": "EUR/USD",
-      "price": 1.0896,
-      "change": -0.0043,
-      "changePct": -0.3931,
+      "price": 1.089,
+      "change": -0.0049,
+      "changePct": -0.4479,
       "digits": 4,
-      "asOf": "2026-11-30T13:51:01Z"
+      "asOf": "2026-11-30T14:56:02Z"
     }
   },
   "headlines": {
@@ -320,48 +335,53 @@
         "publishedAt": "2026-11-27T13:56:12Z"
       },
       {
-        "title": "Walmart CEO: We're trying to keep prices as low as possible",
+        "title": "Walmart to cover some GLP-1s, inhalers and insulin for employees at no cost as it expands benefits",
         "source": "CNBC",
-        "publishedAt": "2026-11-19T14:24:00Z"
+        "publishedAt": "2026-10-13T07:00:00Z"
       },
       {
-        "title": "Walmart hikes outlook as CEO tells CNBC retailer aims to keep prices low despite soaring fuel costs",
+        "title": "Two top Walmart executives leave company under new CEO John Furner",
         "source": "CNBC",
-        "publishedAt": "2026-11-19T08:00:00Z"
+        "publishedAt": "2026-05-22T07:00:00Z"
       },
       {
-        "title": "Walmart CEO John Furner on Q3 results: Customers continue to look for value",
-        "source": "CNBC",
-        "publishedAt": "2026-11-19T08:00:00Z"
+        "title": "The 83+ best Walmart deals for Cyber Monday",
+        "source": "NBC News",
+        "publishedAt": "2026-11-30T14:32:33Z"
       }
     ],
     "nvidia": [
       {
+        "title": "Nvidia Announces New \u2018America First\u2019 Export Controls",
+        "source": "Forbes",
+        "publishedAt": "2026-11-30T14:45:53Z"
+      },
+      {
+        "title": "Stock Futures Rise As AI Recovery Extends\u2014But Nvidia Dips Ahead Of CEO Congressional Testimony",
+        "source": "Forbes",
+        "publishedAt": "2026-11-30T14:03:28Z"
+      },
+      {
+        "title": "U.S. Stocks Set to Extend Rally With Nvidia Conference in Focus",
+        "source": "WSJ",
+        "publishedAt": "2026-11-30T13:27:00Z"
+      },
+      {
         "title": "Wanted: Nvidia compliance officer willing to stand up to the boss",
         "source": "Reuters",
         "publishedAt": "2026-11-30T13:01:21Z"
-      },
-      {
-        "title": "Yaki: Nvidia's stock will be impacted, if Jensen pleads the 5th",
-        "source": "CNBC",
-        "publishedAt": "2026-11-30T12:50:41Z"
-      },
-      {
-        "title": "Tech on a tear but Nvidia CEO testimony looms over the AI trade",
-        "source": "CNBC",
-        "publishedAt": "2026-11-30T11:54:51Z"
-      },
-      {
-        "title": "Nvidia\u2019s Jensen Huang heads to Washington facing tough questions",
-        "source": "Financial Times",
-        "publishedAt": "2026-11-30T11:00:04Z"
       }
     ],
     "top": [
       {
         "title": "Schumer seeks to fend off Van Hollen\u2019s Senate leadership challenge as vote looms",
         "source": "The Washington Post",
-        "publishedAt": "2026-11-30T12:32:59Z"
+        "publishedAt": "2026-11-30T14:36:39Z"
+      },
+      {
+        "title": "New Mexico recaptures pregnant inmate who took control of police vehicle",
+        "source": "BBC",
+        "publishedAt": "2026-11-30T12:15:33Z"
       },
       {
         "title": "More than 100 aftershocks so far recorded after Los Angeles earthquake",
@@ -372,11 +392,6 @@
         "title": "Hegseth Is Eager to Bring Back Firing Squads. In 1945, the Army Hid One.",
         "source": "The New York Times",
         "publishedAt": "2026-11-30T10:02:23Z"
-      },
-      {
-        "title": "Powerful Alaska earthquake prompts brief tsunami warning",
-        "source": "BBC",
-        "publishedAt": "2026-11-30T09:52:09Z"
       }
     ]
   },
@@ -471,14 +486,10 @@
       },
       {
         "date": "2026-11-30",
-        "close": 53.34
+        "close": 53.18
       }
     ],
     "bayry": [
-      {
-        "date": "2026-11-06",
-        "close": 15.33
-      },
       {
         "date": "2026-11-09",
         "close": 15.91
@@ -534,6 +545,10 @@
       {
         "date": "2026-11-27",
         "close": 14.54
+      },
+      {
+        "date": "2026-11-30",
+        "close": 14.5
       }
     ],
     "dax": [
@@ -595,7 +610,7 @@
       },
       {
         "date": "2026-11-30",
-        "close": 25471.4902
+        "close": 25489.6309
       }
     ]
   }
