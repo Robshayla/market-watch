@@ -1,10 +1,10 @@
 {
-  "updatedAt": "2026-11-30T14:56:17Z",
+  "updatedAt": "2026-11-30T15:56:17Z",
   "delayNote": "Quotes delayed 15 min",
   "degraded": false,
   "provenance": [
-    "Nasdaq last sale 129.59 matched",
-    "ECB reference 1.0957 on 2026-11-27 vs Yahoo spot 1.0890",
+    "Nasdaq last sale 129.04 matched",
+    "ECB reference 1.0894 on 2026-11-30 vs Yahoo spot 1.0885",
     "Bayer ADR ratio check 3.99 ordinary shares"
   ],
   "quotes": {
@@ -15,11 +15,11 @@
       "venue": "Frankfurt",
       "currency": "EUR",
       "session": "xetra",
-      "price": 53.18,
+      "price": 52.8,
       "previousClose": 52.86,
-      "change": 0.32,
-      "changePct": 0.6054,
-      "asOf": "2026-11-30T14:41:00Z",
+      "change": -0.06,
+      "changePct": -0.1135,
+      "asOf": "2026-11-30T15:40:40Z",
       "digits": 2,
       "sparkline": [
         53.24,
@@ -29,7 +29,6 @@
         53.24,
         53.2,
         53.2,
-        53.26,
         53.3,
         53.38,
         53.44,
@@ -37,33 +36,29 @@
         53.28,
         53.32,
         53.28,
-        53.28,
         53.26,
         53.14,
         53.1,
         53.06,
         53.1,
-        53.08,
         52.98,
         52.96,
         52.9,
         52.92,
         52.92,
         52.9,
-        52.92,
         53.02,
         53.02,
         53.0,
         52.9,
         52.92,
         52.92,
-        52.92,
         52.9,
         52.98,
         53.14,
         53.1,
+        53.12,
         53.04,
-        53.08,
         53.12,
         53.12,
         53.14,
@@ -71,38 +66,42 @@
         53.12,
         53.16,
         53.18,
-        53.2,
         53.34,
         53.46,
         53.54,
         53.6,
         53.5,
         53.5,
-        53.5,
         53.56,
         53.56,
         53.46,
         53.42,
         53.48,
         53.42,
-        53.4,
         53.38,
         53.36,
         53.34,
         53.38,
         53.38,
         53.3,
-        53.28,
         53.3,
         53.38,
         53.48,
         53.5,
         53.36,
         53.28,
+        53.1,
+        53.1,
         53.12,
         53.1,
-        53.2,
-        53.18
+        53.04,
+        53.04,
+        52.88,
+        53.0,
+        52.98,
+        52.78,
+        52.72,
+        52.82
       ],
       "sessionDate": "2026-11-30"
     },
@@ -113,36 +112,25 @@
       "venue": "OTC",
       "currency": "USD",
       "session": "us",
-      "price": 14.5,
+      "price": 14.41,
       "previousClose": 14.53,
-      "change": -0.03,
-      "changePct": -0.2065,
-      "asOf": "2026-11-30T14:40:27Z",
+      "change": -0.12,
+      "changePct": -0.8259,
+      "asOf": "2026-11-30T15:29:23Z",
       "digits": 2,
       "sparkline": [
-        14.41,
-        14.38,
-        14.39,
-        14.41,
-        14.4,
-        14.39,
-        14.4,
-        14.39,
-        14.42,
+        14.5,
+        14.48,
+        14.49,
+        14.47,
         14.44,
-        14.42,
-        14.53,
-        14.52,
-        14.52,
-        14.52,
-        14.52,
-        14.53,
-        14.52,
-        14.52,
-        14.52,
-        14.5
+        14.43,
+        14.45,
+        14.46,
+        14.41,
+        14.41
       ],
-      "sessionDate": "2026-11-27"
+      "sessionDate": "2026-11-30"
     },
     "wmt": {
       "symbol": "WMT",
@@ -151,59 +139,33 @@
       "venue": "NASDAQ",
       "currency": "USD",
       "session": "us",
-      "price": 129.59,
+      "price": 129.01,
       "previousClose": 133.13,
-      "change": -3.54,
-      "changePct": -2.6591,
-      "asOf": "2026-11-30T14:56:00Z",
+      "change": -4.12,
+      "changePct": -3.0947,
+      "asOf": "2026-11-30T15:55:55Z",
       "digits": 2,
       "sparkline": [
-        132.03,
-        132.1,
-        132.11,
-        132.0501,
-        131.935,
-        131.85,
-        132.15,
-        132.16,
-        131.85,
-        131.885,
-        132.01,
-        132.005,
-        132.26,
-        132.24,
-        132.085,
-        132.08,
-        132.08,
-        131.96,
-        132.005,
-        131.95,
-        132.06,
-        132.0899,
-        132.0408,
-        132.06,
-        132.1,
-        132.05,
-        132.31,
-        132.48,
-        132.47,
-        132.41,
-        132.49,
-        132.65,
-        132.65,
-        132.64,
-        132.72,
-        132.72,
-        132.89,
-        132.955,
-        132.94,
-        132.945,
-        132.94,
-        133.14,
-        132.85,
-        129.59
+        130.59,
+        130.47,
+        130.04,
+        130.13,
+        129.38,
+        129.42,
+        129.55,
+        129.45,
+        129.39,
+        129.5401,
+        129.365,
+        129.36,
+        128.87,
+        129.0,
+        129.035,
+        129.09,
+        129.03,
+        129.015
       ],
-      "sessionDate": "2026-11-27"
+      "sessionDate": "2026-11-30"
     },
     "nvda": {
       "symbol": "NVDA",
@@ -212,105 +174,80 @@
       "venue": "NASDAQ",
       "currency": "USD",
       "session": "us",
-      "price": 148.65,
+      "price": 149.68,
       "previousClose": 150.49,
-      "change": -1.84,
-      "changePct": -1.2227,
-      "asOf": "2026-11-30T14:56:04Z",
+      "change": -0.81,
+      "changePct": -0.5382,
+      "asOf": "2026-11-30T15:56:02Z",
       "digits": 2,
       "sparkline": [
-        147.72,
-        147.12,
-        147.575,
-        145.97,
-        146.66,
-        146.33,
-        145.988,
-        146.265,
-        147.21,
-        146.96,
-        146.9401,
-        146.97,
-        146.7,
-        147.895,
-        147.95,
-        147.765,
-        147.29,
-        147.45,
-        148.0401,
-        148.2131,
-        148.0,
-        148.125,
-        148.37,
-        148.7701,
-        149.25,
-        148.59,
-        148.87,
-        148.9831,
-        149.475,
-        148.86,
-        148.38,
-        148.8699,
-        148.91,
-        149.2382,
-        149.4495,
-        149.35,
-        149.165,
-        148.79,
-        149.12,
+        148.62,
+        147.565,
+        148.7,
+        149.15,
+        148.77,
+        148.77,
+        148.65,
+        148.355,
+        147.9557,
+        148.21,
+        148.2999,
+        148.32,
+        148.13,
+        148.71,
         148.84,
-        149.24,
-        150.62,
-        149.85,
-        148.65
+        149.115,
+        149.56,
+        149.71,
+        149.68
       ],
-      "sessionDate": "2026-11-27"
+      "sessionDate": "2026-11-30"
     }
   },
   "ticker": {
     "sp500": {
       "symbol": "^GSPC",
       "name": "S&P 500",
-      "price": 7334.85,
-      "change": 37.36,
-      "changePct": 0.512,
+      "price": 7340.39,
+      "change": 42.9,
+      "changePct": 0.5879,
       "digits": 2,
-      "asOf": "2026-11-30T14:56:04Z"
+      "asOf": "2026-11-30T15:56:02Z"
     },
     "dow": {
       "symbol": "^DJI",
       "name": "DOW",
-      "price": 50911.17,
-      "change": 136.23,
-      "changePct": 0.2683,
+      "price": 50932.35,
+      "change": 157.41,
+      "changePct": 0.31,
       "digits": 2,
-      "asOf": "2026-11-30T14:56:04Z"
+      "asOf": "2026-11-30T15:56:03Z"
     },
     "dax": {
       "symbol": "^GDAXI",
       "name": "DAX",
-      "price": 25492.11,
-      "change": 50.87,
-      "changePct": 0.2,
+      "price": 25415.24,
+      "change": -26.0,
+      "changePct": -0.1022,
       "digits": 2,
-      "asOf": "2026-11-30T14:41:05Z"
+      "asOf": "2026-11-30T15:41:03Z"
     },
     "eurusd": {
       "symbol": "EURUSD=X",
       "name": "EUR/USD",
-      "price": 1.089,
-      "change": -0.0049,
-      "changePct": -0.4479,
+      "price": 1.0885,
+      "change": -0.0054,
+      "changePct": -0.4936,
       "digits": 4,
-      "asOf": "2026-11-30T14:56:02Z"
+      "asOf": "2026-11-30T15:55:04Z"
     }
   },
   "headlines": {
     "bayer": [
       {
-        "title": "Exclusive | Bayer Signals Next Pharma Deals Might Target More Midstage Assets",
-        "source": "WSJ",
-        "publishedAt": "2026-11-30T13:28:32Z"
+        "title": "Bayer commits \u20ac500M to Beijing expansion, ramping up momentum in China",
+        "source": "Fierce Pharma",
+        "publishedAt": "2026-11-30T15:00:02Z"
       },
       {
         "title": "China's Hansoh Pharma strikes drug deal with Bayer unit worth nearly $3.3 billion",
@@ -335,51 +272,56 @@
         "publishedAt": "2026-11-27T13:56:12Z"
       },
       {
-        "title": "Walmart to cover some GLP-1s, inhalers and insulin for employees at no cost as it expands benefits",
+        "title": "Walmart CEO: We're trying to keep prices as low as possible",
         "source": "CNBC",
-        "publishedAt": "2026-10-13T07:00:00Z"
+        "publishedAt": "2026-11-19T14:24:00Z"
       },
       {
-        "title": "Two top Walmart executives leave company under new CEO John Furner",
+        "title": "Walmart hikes outlook as CEO tells CNBC retailer aims to keep prices low despite soaring fuel costs",
         "source": "CNBC",
-        "publishedAt": "2026-05-22T07:00:00Z"
+        "publishedAt": "2026-11-19T08:00:00Z"
       },
       {
-        "title": "The 83+ best Walmart deals for Cyber Monday",
-        "source": "NBC News",
-        "publishedAt": "2026-11-30T14:32:33Z"
+        "title": "Walmart CEO John Furner on Q3 results: Customers continue to look for value",
+        "source": "CNBC",
+        "publishedAt": "2026-11-19T08:00:00Z"
       }
     ],
     "nvidia": [
       {
-        "title": "Nvidia Announces New \u2018America First\u2019 Export Controls",
+        "title": "Nvidia Announces New Chip Export Controls Ahead Of Huang\u2019s Congressional Hearings This Week",
         "source": "Forbes",
         "publishedAt": "2026-11-30T14:45:53Z"
       },
       {
-        "title": "Stock Futures Rise As AI Recovery Extends\u2014But Nvidia Dips Ahead Of CEO Congressional Testimony",
-        "source": "Forbes",
-        "publishedAt": "2026-11-30T14:03:28Z"
+        "title": "Wanted: Nvidia compliance officer willing to stand up to the boss",
+        "source": "Reuters",
+        "publishedAt": "2026-11-30T14:34:25Z"
+      },
+      {
+        "title": "Nvidia to deploy tracking tech, appoint security executives to tighten chip oversight",
+        "source": "Reuters",
+        "publishedAt": "2026-11-30T14:33:48Z"
       },
       {
         "title": "U.S. Stocks Set to Extend Rally With Nvidia Conference in Focus",
         "source": "WSJ",
         "publishedAt": "2026-11-30T13:27:00Z"
-      },
-      {
-        "title": "Wanted: Nvidia compliance officer willing to stand up to the boss",
-        "source": "Reuters",
-        "publishedAt": "2026-11-30T13:01:21Z"
       }
     ],
     "top": [
       {
         "title": "Schumer seeks to fend off Van Hollen\u2019s Senate leadership challenge as vote looms",
         "source": "The Washington Post",
-        "publishedAt": "2026-11-30T14:36:39Z"
+        "publishedAt": "2026-11-30T15:32:59Z"
       },
       {
-        "title": "New Mexico recaptures pregnant inmate who took control of police vehicle",
+        "title": "Map: 7.4-Magnitude Earthquake in Near Alaska Prompts Tsunami Alerts",
+        "source": "The New York Times",
+        "publishedAt": "2026-11-30T14:06:53Z"
+      },
+      {
+        "title": "Pregnant inmate who took police vehicle recaptured in New Mexico",
         "source": "BBC",
         "publishedAt": "2026-11-30T12:15:33Z"
       },
@@ -387,11 +329,6 @@
         "title": "More than 100 aftershocks so far recorded after Los Angeles earthquake",
         "source": "BBC",
         "publishedAt": "2026-11-30T10:37:42Z"
-      },
-      {
-        "title": "Hegseth Is Eager to Bring Back Firing Squads. In 1945, the Army Hid One.",
-        "source": "The New York Times",
-        "publishedAt": "2026-11-30T10:02:23Z"
       }
     ]
   },
@@ -486,7 +423,7 @@
       },
       {
         "date": "2026-11-30",
-        "close": 53.18
+        "close": 52.8
       }
     ],
     "bayry": [
@@ -548,7 +485,7 @@
       },
       {
         "date": "2026-11-30",
-        "close": 14.5
+        "close": 14.41
       }
     ],
     "dax": [
@@ -610,7 +547,7 @@
       },
       {
         "date": "2026-11-30",
-        "close": 25489.6309
+        "close": 25415.2305
       }
     ]
   }
