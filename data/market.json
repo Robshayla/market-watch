@@ -1,11 +1,10 @@
 {
-  "updatedAt": "2026-11-30T08:35:00Z",
+  "updatedAt": "2026-11-30T09:58:06Z",
   "delayNote": "Quotes delayed 15 min",
-  "degraded": false,
+  "degraded": true,
   "provenance": [
-    "Nasdaq last sale 133.13 matched",
-    "ECB reference 1.0957 on 2026-11-27 vs Yahoo spot 1.0925",
-    "Bayer ADR ratio check 3.99 ordinary shares"
+    "ECB reference 1.0957 on 2026-11-27 vs Yahoo spot 1.0902",
+    "Bayer ADR ratio check 3.98 ordinary shares"
   ],
   "quotes": {
     "bayn": {
@@ -15,96 +14,37 @@
       "venue": "Frankfurt",
       "currency": "EUR",
       "session": "xetra",
-      "price": 53.14,
+      "price": 53.04,
       "previousClose": 52.86,
-      "change": 0.28,
-      "changePct": 0.5297,
-      "asOf": "2026-11-30T08:19:31Z",
+      "change": 0.18,
+      "changePct": 0.3405,
+      "asOf": "2026-11-30T09:41:55Z",
       "digits": 2,
       "sparkline": [
-        52.72,
-        52.76,
-        52.74,
-        52.74,
-        52.8,
-        52.84,
-        52.76,
-        52.72,
-        52.74,
-        52.78,
-        52.82,
-        52.86,
-        52.8,
-        52.76,
-        52.74,
-        52.7,
-        52.74,
-        52.84,
-        52.82,
-        52.74,
-        52.76,
-        52.7,
-        52.72,
-        52.8,
-        52.78,
-        52.76,
-        52.84,
-        52.88,
-        52.88,
-        52.9,
-        52.84,
-        52.82,
-        52.84,
-        52.92,
-        52.84,
-        52.88,
-        52.78,
-        52.76,
-        52.82,
-        52.8,
-        52.66,
-        52.66,
-        52.66,
-        52.32,
-        52.42,
-        52.48,
-        52.54,
-        52.62,
-        52.58,
-        52.58,
-        52.54,
-        52.46,
-        52.42,
-        52.48,
-        52.48,
-        52.52,
-        52.54,
-        52.58,
-        52.54,
-        52.52,
-        52.44,
-        52.5,
-        52.38,
-        52.38,
-        52.46,
-        52.42,
-        52.48,
-        52.62,
-        52.56,
-        52.52,
-        52.58,
-        52.58,
-        52.6,
-        52.64,
-        52.6,
-        52.66,
-        52.66,
-        52.54,
-        52.62,
-        52.68,
-        53.14
+        53.24,
+        53.3,
+        53.16,
+        53.14,
+        53.24,
+        53.2,
+        53.2,
+        53.26,
+        53.3,
+        53.38,
+        53.44,
+        53.36,
+        53.28,
+        53.32,
+        53.28,
+        53.28,
+        53.26,
+        53.14,
+        53.1,
+        53.06,
+        53.04,
+        53.04
       ],
-      "sessionDate": "2026-11-27"
+      "sessionDate": "2026-11-30"
     },
     "bayry": {
       "symbol": "BAYRY",
@@ -288,20 +228,20 @@
     "dax": {
       "symbol": "^GDAXI",
       "name": "DAX",
-      "price": 25511.58,
-      "change": 70.34,
-      "changePct": 0.2765,
+      "price": 25451.16,
+      "change": 9.92,
+      "changePct": 0.039,
       "digits": 2,
-      "asOf": "2026-11-30T08:19:49Z"
+      "asOf": "2026-11-30T09:42:55Z"
     },
     "eurusd": {
       "symbol": "EURUSD=X",
       "name": "EUR/USD",
-      "price": 1.0925,
-      "change": -0.0014,
-      "changePct": -0.128,
+      "price": 1.0902,
+      "change": -0.0037,
+      "changePct": -0.3382,
       "digits": 4,
-      "asOf": "2026-11-30T08:34:03Z"
+      "asOf": "2026-11-30T09:57:00Z"
     }
   },
   "headlines": {
@@ -339,17 +279,22 @@
         "publishedAt": "2026-11-25T07:32:00Z"
       },
       {
-        "title": "Walmart to cover some GLP-1s, inhalers and insulin for employees at no cost as it expands benefits",
+        "title": "Walmart CEO: We're trying to keep prices as low as possible",
         "source": "CNBC",
-        "publishedAt": "2026-10-13T07:00:00Z"
+        "publishedAt": "2026-11-19T14:24:00Z"
       },
       {
-        "title": "Two top Walmart executives leave company under new CEO John Furner",
+        "title": "Walmart hikes outlook as CEO tells CNBC retailer aims to keep prices low despite soaring fuel costs",
         "source": "CNBC",
-        "publishedAt": "2026-05-22T07:00:00Z"
+        "publishedAt": "2026-11-19T08:00:00Z"
       }
     ],
     "nvidia": [
+      {
+        "title": "Nvidia-Backed AI Chip Designer MediaTek Seeks $1.4 Billion Loan",
+        "source": "Bloomberg",
+        "publishedAt": "2026-11-30T09:02:55Z"
+      },
       {
         "title": "Nvidia-backed Sakana AI CEO says foundation models are among history\u2019s fastest-depreciating assets",
         "source": "CNBC",
@@ -361,22 +306,12 @@
         "publishedAt": "2026-11-30T06:02:15Z"
       },
       {
-        "title": "GOP House member criticizes Trump intervention for Huang\u2019s Nvidia reinstatement",
-        "source": "The Washington Post",
-        "publishedAt": "2026-11-30T03:30:00Z"
-      },
-      {
         "title": "Asia shares bounce, Nvidia under the microscope",
         "source": "Reuters",
         "publishedAt": "2026-11-30T00:59:00Z"
       }
     ],
     "top": [
-      {
-        "title": "After Delay, Macy\u2019s 100th Parade Finally Floats Down Sixth Avenue",
-        "source": "The New York Times",
-        "publishedAt": "2026-11-30T06:35:37Z"
-      },
       {
         "title": "A magnitude 7.4 earthquake shakes southwestern Alaskan islands but doesn't cause a tsunami",
         "source": "AP News",
@@ -391,6 +326,11 @@
         "title": "Trump\u2019s Immigration Crackdown Is Choking Off a White-Collar Talent Pipeline",
         "source": "WSJ",
         "publishedAt": "2026-11-29T16:57:00Z"
+      },
+      {
+        "title": "Somali Uber Driver Mohamed Yusuf Dies From Injuries 2 Weeks After Attack",
+        "source": "The New York Times",
+        "publishedAt": "2026-11-29T15:16:10Z"
       }
     ]
   },
@@ -399,6 +339,13 @@
       "eventId": "bayer-q3-2026",
       "title": "Earnings call transcript: Bayer Q3 2026 beats outlook, shares jump 7%",
       "source": "Investing",
+      "publishedAt": "2026-11-03T08:00:00Z",
+      "release": true
+    },
+    {
+      "eventId": "bayer-q3-2026",
+      "title": "Bayer Q3 2026 Earnings Call Is Live",
+      "source": "TradingView",
       "publishedAt": "2026-11-03T08:00:00Z",
       "release": true
     },
@@ -413,13 +360,6 @@
       "eventId": "bayer-q3-2026",
       "title": "Bayer Q3 2026 slides: pharma momentum drives outlook upgrade",
       "source": "Investing",
-      "publishedAt": "2026-11-03T08:00:00Z",
-      "release": true
-    },
-    {
-      "eventId": "bayer-q3-2026",
-      "title": "Q3 2026 Bayer AG Earnings Call Transcript",
-      "source": "GuruFocus",
       "publishedAt": "2026-11-03T08:00:00Z",
       "release": true
     }
@@ -485,7 +425,7 @@
       },
       {
         "date": "2026-11-30",
-        "close": 53.14
+        "close": 53.04
       }
     ],
     "bayry": [
@@ -609,7 +549,7 @@
       },
       {
         "date": "2026-11-30",
-        "close": 25513.2891
+        "close": 25448.4492
       }
     ]
   }
