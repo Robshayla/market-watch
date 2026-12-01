@@ -1,11 +1,10 @@
 {
-  "updatedAt": "2026-12-01T17:46:51Z",
+  "updatedAt": "2026-12-01T23:45:40Z",
   "delayNote": "Quotes delayed 15 min",
-  "degraded": false,
+  "degraded": true,
   "provenance": [
-    "Nasdaq last sale 126.92 matched",
     "ECB reference 1.0907 on 2026-12-01 vs Yahoo spot 1.0862",
-    "Bayer ADR ratio check 3.99 ordinary shares"
+    "Bayer ADR ratio check 4.04 ordinary shares"
   ],
   "quotes": {
     "bayn": {
@@ -98,7 +97,7 @@
         53.72,
         53.72,
         53.82,
-        53.78,
+        53.8,
         53.9,
         53.98,
         54.02,
@@ -113,11 +112,11 @@
       "venue": "OTC",
       "currency": "USD",
       "session": "us",
-      "price": 14.77,
+      "price": 14.6,
       "previousClose": 14.43,
-      "change": 0.34,
-      "changePct": 2.3562,
-      "asOf": "2026-12-01T17:00:52Z",
+      "change": 0.17,
+      "changePct": 1.1781,
+      "asOf": "2026-12-01T20:57:53Z",
       "digits": 2,
       "sparkline": [
         14.7,
@@ -140,7 +139,38 @@
         14.75,
         14.78,
         14.77,
-        14.77
+        14.77,
+        14.77,
+        14.77,
+        14.74,
+        14.75,
+        14.74,
+        14.74,
+        14.75,
+        14.75,
+        14.74,
+        14.75,
+        14.74,
+        14.73,
+        14.73,
+        14.72,
+        14.71,
+        14.69,
+        14.69,
+        14.68,
+        14.68,
+        14.68,
+        14.69,
+        14.69,
+        14.68,
+        14.68,
+        14.66,
+        14.67,
+        14.67,
+        14.67,
+        14.65,
+        14.62,
+        14.6
       ],
       "sessionDate": "2026-12-01"
     },
@@ -209,11 +239,11 @@
       "venue": "NASDAQ",
       "currency": "USD",
       "session": "us",
-      "price": 157.41,
+      "price": 156.67,
       "previousClose": 152.55,
-      "change": 4.86,
-      "changePct": 3.1858,
-      "asOf": "2026-12-01T17:46:37Z",
+      "change": 4.12,
+      "changePct": 2.7008,
+      "asOf": "2026-12-01T21:00:00Z",
       "digits": 2,
       "sparkline": [
         157.765,
@@ -225,9 +255,9 @@
         157.775,
         157.425,
         156.54,
-        156.98,
+        156.99,
         157.0,
-        157.249,
+        157.24,
         157.51,
         157.865,
         158.87,
@@ -255,8 +285,46 @@
         156.74,
         157.065,
         157.4023,
-        157.295,
-        157.41
+        157.31,
+        157.33,
+        156.81,
+        156.875,
+        156.63,
+        156.8148,
+        156.66,
+        156.65,
+        156.65,
+        156.725,
+        156.65,
+        155.76,
+        156.0601,
+        156.4266,
+        156.18,
+        156.47,
+        156.1651,
+        156.2,
+        156.695,
+        156.715,
+        156.9388,
+        157.3488,
+        157.16,
+        157.17,
+        157.27,
+        157.62,
+        157.36,
+        157.415,
+        157.2775,
+        157.095,
+        157.17,
+        157.34,
+        157.06,
+        157.56,
+        157.6,
+        157.105,
+        157.24,
+        156.7306,
+        156.635,
+        156.67
       ],
       "sessionDate": "2026-12-01"
     }
@@ -265,20 +333,20 @@
     "sp500": {
       "symbol": "^GSPC",
       "name": "S&P 500",
-      "price": 7402.12,
-      "change": 57.39,
-      "changePct": 0.7814,
+      "price": 7404.2,
+      "change": 59.47,
+      "changePct": 0.8097,
       "digits": 2,
-      "asOf": "2026-12-01T17:46:37Z"
+      "asOf": "2026-12-01T21:50:35Z"
     },
     "dow": {
       "symbol": "^DJI",
       "name": "DOW",
-      "price": 50987.46,
-      "change": 163.73,
-      "changePct": 0.3222,
+      "price": 50935.33,
+      "change": 111.6,
+      "changePct": 0.2196,
       "digits": 2,
-      "asOf": "2026-12-01T17:46:37Z"
+      "asOf": "2026-12-01T21:50:31Z"
     },
     "dax": {
       "symbol": "^GDAXI",
@@ -296,11 +364,16 @@
       "change": -0.0025,
       "changePct": -0.2296,
       "digits": 4,
-      "asOf": "2026-12-01T17:46:04Z"
+      "asOf": "2026-12-01T23:44:32Z"
     }
   },
   "headlines": {
     "bayer": [
+      {
+        "title": "Bayer's Monsanto to pay up to $67 million in Kansas PCB settlement",
+        "source": "Reuters",
+        "publishedAt": "2026-12-01T22:08:06Z"
+      },
       {
         "title": "Bayer commits \u20ac500M to Beijing expansion, ramping up momentum in China",
         "source": "Fierce Pharma",
@@ -315,19 +388,9 @@
         "title": "Bayer becomes latest Big Pharma to head to Hansoh in $3.3B deal for phase 1 ADC",
         "source": "Fierce Biotech",
         "publishedAt": "2026-11-25T15:49:46Z"
-      },
-      {
-        "title": "Bayer Signs Cancer Drug Deal of Up to $3.25 Billion With Hansoh",
-        "source": "Bloomberg",
-        "publishedAt": "2026-11-25T14:37:25Z"
       }
     ],
     "walmart": [
-      {
-        "title": "Walmart\u2019s Cyber Monday Deals Are Here. These Are the Best We\u2019ve Found (So Far).",
-        "source": "The New York Times",
-        "publishedAt": "2026-11-30T11:13:36Z"
-      },
       {
         "title": "Walmart CEO: We're trying to keep prices as low as possible",
         "source": "CNBC",
@@ -342,50 +405,55 @@
         "title": "Walmart CEO John Furner on Q3 results: Customers continue to look for value",
         "source": "CNBC",
         "publishedAt": "2026-11-19T08:00:00Z"
+      },
+      {
+        "title": "Watch CNBC's full interview with Walmart CEO John Furner",
+        "source": "CNBC",
+        "publishedAt": "2026-11-19T08:00:00Z"
       }
     ],
     "nvidia": [
       {
-        "title": "Nvidia and other AI stocks rise and help Wall Street recover more of its sell-off",
-        "source": "AP News",
-        "publishedAt": "2026-12-01T17:02:00Z"
+        "title": "Nvidia CEO Jensen Huang tells lawmakers he did not believe Alice Huang was a Chinese spy",
+        "source": "The Washington Post",
+        "publishedAt": "2026-12-01T23:32:31Z"
       },
       {
-        "title": "Nvidia\u2019s Huang Tells House He Didn\u2019t Share Sensitive Data",
-        "source": "Bloomberg",
-        "publishedAt": "2026-12-01T16:49:40Z"
+        "title": "Nvidia\u2019s Jensen Huang Tells Congress He Doesn\u2019t Think He Revealed Secrets During Affair",
+        "source": "The New York Times",
+        "publishedAt": "2026-12-01T23:23:26Z"
       },
       {
-        "title": "Jensen Huang's family ties to Nvidia: A $9.2 billion foundation, two director-level kids, and a VP son-in-law",
-        "source": "Fortune",
-        "publishedAt": "2026-12-01T16:26:00Z"
-      },
-      {
-        "title": "Nvidia CFO says export curbs, leadership turmoil have not dented growth plans",
+        "title": "Nvidia's Huang denies sharing secrets with suspected China spy as Trump comes to his defense",
         "source": "Reuters",
-        "publishedAt": "2026-12-01T16:10:43Z"
+        "publishedAt": "2026-12-01T22:50:22Z"
+      },
+      {
+        "title": "The New York Times. . How did Nvidia\u2019s A.I. systems get to China, despite the chief executive Jensen Huang\u2019s claim that they were too big to smuggle? Ana Swanson, our trade and international economics reporter, describes what we know. https",
+        "source": "Facebook",
+        "publishedAt": "2026-12-01T21:55:02Z"
       }
     ],
     "top": [
       {
-        "title": "Schumer fends off challenge from Van Hollen for Senate majority leader",
+        "title": "Trump library foundation eyes historic Red Cross property next to White House",
         "source": "The Washington Post",
-        "publishedAt": "2026-12-01T17:32:25Z"
+        "publishedAt": "2026-12-01T23:42:06Z"
       },
       {
-        "title": "FAA leader says ground stop caused by bad installation of new router and flaw in a fiber optic line",
-        "source": "AP News",
-        "publishedAt": "2026-12-01T16:52:00Z"
+        "title": "It\u2019s time for Marco Rubio to resign",
+        "source": "The Washington Post",
+        "publishedAt": "2026-12-01T22:48:03Z"
       },
       {
-        "title": "US Population Poised for Historic Decline Under Trump\u2019s Immigration Crackdown",
-        "source": "Bloomberg",
-        "publishedAt": "2026-12-01T15:09:02Z"
+        "title": "Trump grumbles about Nobel Prize in meeting with Azerbaijani president",
+        "source": "The Washington Post",
+        "publishedAt": "2026-12-01T22:22:03Z"
       },
       {
-        "title": "Will Israel Get a New Prime Minister, or Will There Be New Strikes on Iran?",
-        "source": "The New York Times",
-        "publishedAt": "2026-12-01T12:53:27Z"
+        "title": "US Supreme Court split over Alaska's seizure of man's plane for smuggled beers",
+        "source": "Reuters",
+        "publishedAt": "2026-12-01T22:13:35Z"
       }
     ]
   },
@@ -399,14 +467,14 @@
     },
     {
       "eventId": "bayer-q3-2026",
-      "title": "Earnings call transcript: Bayer Q3 2026 misses EPS but lifts outlook",
+      "title": "Bayer Q3 2026 slides: pharma momentum drives outlook upgrade",
       "source": "Investing",
       "publishedAt": "2026-11-03T08:00:00Z",
       "release": true
     },
     {
       "eventId": "bayer-q3-2026",
-      "title": "Bayer Q3 2026 slides: pharma momentum drives outlook upgrade",
+      "title": "Earnings call transcript: Bayer Q3 2026 misses EPS but lifts outlook",
       "source": "Investing",
       "publishedAt": "2026-11-03T08:00:00Z",
       "release": true
@@ -477,10 +545,6 @@
       {
         "date": "2026-11-30",
         "close": 52.58
-      },
-      {
-        "date": "2026-12-01",
-        "close": 54.32
       }
     ],
     "bayry": [
@@ -542,7 +606,7 @@
       },
       {
         "date": "2026-12-01",
-        "close": 14.77
+        "close": 14.6
       }
     ],
     "dax": [
@@ -601,10 +665,6 @@
       {
         "date": "2026-11-30",
         "close": 25373.6797
-      },
-      {
-        "date": "2026-12-01",
-        "close": 25558.8008
       }
     ]
   }
