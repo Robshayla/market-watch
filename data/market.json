@@ -1,10 +1,11 @@
 {
-  "updatedAt": "2026-12-01T23:45:40Z",
+  "updatedAt": "2026-12-02T14:54:36Z",
   "delayNote": "Quotes delayed 15 min",
-  "degraded": true,
+  "degraded": false,
   "provenance": [
-    "ECB reference 1.0907 on 2026-12-01 vs Yahoo spot 1.0862",
-    "Bayer ADR ratio check 4.04 ordinary shares"
+    "Nasdaq last sale 127.86 matched",
+    "ECB reference 1.0907 on 2026-12-01 vs Yahoo spot 1.0860",
+    "Bayer ADR ratio check 3.99 ordinary shares"
   ],
   "quotes": {
     "bayn": {
@@ -14,96 +15,94 @@
       "venue": "Frankfurt",
       "currency": "EUR",
       "session": "xetra",
-      "price": 54.32,
-      "previousClose": 52.58,
-      "change": 1.74,
-      "changePct": 3.3092,
-      "asOf": "2026-12-01T16:35:11Z",
+      "price": 54.24,
+      "previousClose": 54.32,
+      "change": -0.08,
+      "changePct": -0.1473,
+      "asOf": "2026-12-02T14:39:12Z",
       "digits": 2,
       "sparkline": [
-        53.5,
-        53.5,
-        53.76,
-        53.86,
-        53.7,
-        53.64,
-        53.68,
-        53.78,
-        53.78,
-        53.78,
-        53.84,
-        53.78,
-        53.9,
-        53.94,
-        53.94,
-        53.96,
+        53.98,
+        54.02,
         53.88,
+        53.94,
+        53.98,
+        54.0,
+        53.94,
+        54.1,
+        54.08,
         53.92,
-        53.94,
-        53.94,
-        54.16,
-        54.16,
-        54.16,
-        54.12,
+        54.04,
+        54.24,
+        54.2,
+        54.2,
+        54.2,
+        54.08,
+        54.06,
+        54.06,
+        54.1,
+        54.08,
         54.16,
         54.2,
+        54.22,
+        54.16,
+        54.1,
+        54.1,
+        54.16,
+        54.08,
+        54.12,
         54.14,
-        54.14,
+        54.16,
+        54.18,
+        54.16,
+        54.22,
+        54.22,
+        54.26,
+        54.2,
+        54.18,
+        54.22,
+        54.22,
         54.22,
         54.24,
-        54.3,
-        54.28,
-        54.28,
-        54.3,
-        54.26,
-        54.06,
-        53.92,
-        53.8,
-        53.82,
-        54.08,
-        54.04,
-        54.04,
-        53.92,
-        53.9,
-        53.92,
-        53.98,
-        53.88,
-        53.86,
-        53.82,
-        53.78,
-        53.9,
-        53.92,
-        53.98,
-        54.06,
-        54.06,
-        54.02,
-        54.1,
+        54.32,
+        54.22,
         54.12,
-        54.0,
-        53.9,
-        53.94,
-        53.82,
-        53.9,
-        53.88,
-        53.82,
-        53.8,
-        53.76,
-        53.62,
-        53.52,
-        53.58,
-        53.84,
-        53.8,
-        53.8,
-        53.72,
-        53.72,
-        53.82,
-        53.8,
-        53.9,
-        53.98,
+        54.08,
+        54.12,
+        54.12,
+        54.08,
+        54.06,
+        54.06,
+        54.06,
         54.02,
-        54.32
+        54.04,
+        54.1,
+        54.2,
+        54.26,
+        54.28,
+        54.22,
+        54.24,
+        54.2,
+        54.22,
+        54.14,
+        54.16,
+        54.18,
+        54.3,
+        54.22,
+        54.14,
+        54.14,
+        54.14,
+        54.16,
+        54.24,
+        54.12,
+        54.1,
+        54.08,
+        54.08,
+        54.26,
+        54.24,
+        54.24
       ],
-      "sessionDate": "2026-12-01"
+      "sessionDate": "2026-12-02"
     },
     "bayry": {
       "symbol": "BAYRY",
@@ -112,11 +111,11 @@
       "venue": "OTC",
       "currency": "USD",
       "session": "us",
-      "price": 14.6,
-      "previousClose": 14.43,
-      "change": 0.17,
-      "changePct": 1.1781,
-      "asOf": "2026-12-01T20:57:53Z",
+      "price": 14.75,
+      "previousClose": 14.6,
+      "change": 0.15,
+      "changePct": 1.0274,
+      "asOf": "2026-12-02T14:34:39Z",
       "digits": 2,
       "sparkline": [
         14.7,
@@ -170,7 +169,8 @@
         14.67,
         14.65,
         14.62,
-        14.6
+        14.6,
+        14.75
       ],
       "sessionDate": "2026-12-01"
     },
@@ -181,11 +181,11 @@
       "venue": "NASDAQ",
       "currency": "USD",
       "session": "us",
-      "price": 126.93,
-      "previousClose": 130.03,
-      "change": -3.1,
-      "changePct": -2.3841,
-      "asOf": "2026-12-01T17:46:33Z",
+      "price": 127.86,
+      "previousClose": 127.35,
+      "change": 0.51,
+      "changePct": 0.4005,
+      "asOf": "2026-12-02T14:54:19Z",
       "digits": 2,
       "sparkline": [
         128.975,
@@ -227,8 +227,46 @@
         127.19,
         127.205,
         127.05,
-        126.98,
-        126.93
+        127.13,
+        126.97,
+        126.94,
+        127.115,
+        127.2,
+        127.21,
+        127.175,
+        127.22,
+        127.26,
+        127.06,
+        127.1,
+        127.145,
+        127.1,
+        126.99,
+        126.825,
+        126.95,
+        127.025,
+        127.23,
+        127.265,
+        127.28,
+        127.185,
+        127.1813,
+        127.06,
+        127.0023,
+        127.22,
+        127.055,
+        127.055,
+        127.13,
+        126.97,
+        127.14,
+        127.3,
+        127.15,
+        127.285,
+        127.15,
+        127.18,
+        127.36,
+        127.29,
+        127.37,
+        127.4,
+        127.86
       ],
       "sessionDate": "2026-12-01"
     },
@@ -239,11 +277,11 @@
       "venue": "NASDAQ",
       "currency": "USD",
       "session": "us",
-      "price": 156.67,
-      "previousClose": 152.55,
-      "change": 4.12,
-      "changePct": 2.7008,
-      "asOf": "2026-12-01T21:00:00Z",
+      "price": 151.98,
+      "previousClose": 156.42,
+      "change": -4.44,
+      "changePct": -2.8385,
+      "asOf": "2026-12-02T14:54:24Z",
       "digits": 2,
       "sparkline": [
         157.765,
@@ -255,9 +293,9 @@
         157.775,
         157.425,
         156.54,
-        156.99,
+        156.98,
         157.0,
-        157.24,
+        157.249,
         157.51,
         157.865,
         158.87,
@@ -319,12 +357,12 @@
         157.34,
         157.06,
         157.56,
-        157.6,
+        157.59,
         157.105,
         157.24,
         156.7306,
         156.635,
-        156.67
+        151.98
       ],
       "sessionDate": "2026-12-01"
     }
@@ -333,38 +371,38 @@
     "sp500": {
       "symbol": "^GSPC",
       "name": "S&P 500",
-      "price": 7404.2,
-      "change": 59.47,
-      "changePct": 0.8097,
+      "price": 7422.72,
+      "change": 18.52,
+      "changePct": 0.2501,
       "digits": 2,
-      "asOf": "2026-12-01T21:50:35Z"
+      "asOf": "2026-12-02T14:54:23Z"
     },
     "dow": {
       "symbol": "^DJI",
       "name": "DOW",
-      "price": 50935.33,
-      "change": 111.6,
-      "changePct": 0.2196,
+      "price": 51367.59,
+      "change": 432.26,
+      "changePct": 0.8486,
       "digits": 2,
-      "asOf": "2026-12-01T21:50:31Z"
+      "asOf": "2026-12-02T14:54:23Z"
     },
     "dax": {
       "symbol": "^GDAXI",
       "name": "DAX",
-      "price": 25558.8,
-      "change": 185.12,
-      "changePct": 0.7296,
+      "price": 25731.01,
+      "change": 172.21,
+      "changePct": 0.6738,
       "digits": 2,
-      "asOf": "2026-12-01T17:00:00Z"
+      "asOf": "2026-12-02T14:39:24Z"
     },
     "eurusd": {
       "symbol": "EURUSD=X",
       "name": "EUR/USD",
-      "price": 1.0862,
-      "change": -0.0025,
-      "changePct": -0.2296,
+      "price": 1.086,
+      "change": 0.0,
+      "changePct": 0.0,
       "digits": 4,
-      "asOf": "2026-12-01T23:44:32Z"
+      "asOf": "2026-12-02T14:53:30Z"
     }
   },
   "headlines": {
@@ -392,68 +430,68 @@
     ],
     "walmart": [
       {
-        "title": "Walmart CEO: We're trying to keep prices as low as possible",
-        "source": "CNBC",
-        "publishedAt": "2026-11-19T14:24:00Z"
-      },
-      {
-        "title": "Walmart hikes outlook as CEO tells CNBC retailer aims to keep prices low despite soaring fuel costs",
-        "source": "CNBC",
-        "publishedAt": "2026-11-19T08:00:00Z"
-      },
-      {
         "title": "Walmart CEO John Furner on Q3 results: Customers continue to look for value",
         "source": "CNBC",
         "publishedAt": "2026-11-19T08:00:00Z"
       },
       {
-        "title": "Watch CNBC's full interview with Walmart CEO John Furner",
-        "source": "CNBC",
+        "title": "Walmart Inc (WMT) (Q3 2027) Earnings Call Highlights: Raised Guidance, 23% US E-Commerce Growth ...",
+        "source": "Yahoo Finance",
         "publishedAt": "2026-11-19T08:00:00Z"
+      },
+      {
+        "title": "Walmart to cover some GLP-1s, inhalers and insulin for employees at no cost as it expands benefits",
+        "source": "CNBC",
+        "publishedAt": "2026-10-13T07:00:00Z"
+      },
+      {
+        "title": "Two top Walmart executives leave company under new CEO John Furner",
+        "source": "CNBC",
+        "publishedAt": "2026-05-22T07:00:00Z"
       }
     ],
     "nvidia": [
       {
-        "title": "Nvidia CEO Jensen Huang tells lawmakers he did not believe Alice Huang was a Chinese spy",
-        "source": "The Washington Post",
-        "publishedAt": "2026-12-01T23:32:31Z"
-      },
-      {
-        "title": "Nvidia\u2019s Jensen Huang Tells Congress He Doesn\u2019t Think He Revealed Secrets During Affair",
+        "title": "Silicon Valley\u2019s Spying Problem Goes Beyond Nvidia",
         "source": "The New York Times",
-        "publishedAt": "2026-12-01T23:23:26Z"
-      },
-      {
-        "title": "Nvidia's Huang denies sharing secrets with suspected China spy as Trump comes to his defense",
-        "source": "Reuters",
-        "publishedAt": "2026-12-01T22:50:22Z"
+        "publishedAt": "2026-12-02T14:14:44Z"
       },
       {
         "title": "The New York Times. . How did Nvidia\u2019s A.I. systems get to China, despite the chief executive Jensen Huang\u2019s claim that they were too big to smuggle? Ana Swanson, our trade and international economics reporter, describes what we know. https",
         "source": "Facebook",
-        "publishedAt": "2026-12-01T21:55:02Z"
+        "publishedAt": "2026-12-02T14:14:17Z"
+      },
+      {
+        "title": "Nasdaq Futures Weaken as Investors Parse Nvidia CEO\u2019s Testimony",
+        "source": "WSJ",
+        "publishedAt": "2026-12-02T13:17:00Z"
+      },
+      {
+        "title": "Nvidia has told US government it will cooperate with investigations, Rubio says",
+        "source": "Reuters",
+        "publishedAt": "2026-12-02T13:02:51Z"
       }
     ],
     "top": [
       {
-        "title": "Trump library foundation eyes historic Red Cross property next to White House",
+        "title": "World\u2019s largest wildlife crossing aims to \u2018improve the dating lives\u2019 of cougars",
         "source": "The Washington Post",
-        "publishedAt": "2026-12-01T23:42:06Z"
+        "publishedAt": "2026-12-02T14:01:13Z"
       },
       {
-        "title": "It\u2019s time for Marco Rubio to resign",
-        "source": "The Washington Post",
-        "publishedAt": "2026-12-01T22:48:03Z"
+        "title": "US Stocks Drop as Huang Draws Lawmaker Criticism: Markets Wrap",
+        "source": "Bloomberg",
+        "publishedAt": "2026-12-02T12:38:48Z"
       },
       {
-        "title": "Trump grumbles about Nobel Prize in meeting with Azerbaijani president",
-        "source": "The Washington Post",
-        "publishedAt": "2026-12-01T22:22:03Z"
+        "title": "'Gnarly' storm causes flash flooding and prompts rescues across southern California",
+        "source": "BBC",
+        "publishedAt": "2026-12-02T11:31:35Z"
       },
       {
-        "title": "US Supreme Court split over Alaska's seizure of man's plane for smuggled beers",
-        "source": "Reuters",
-        "publishedAt": "2026-12-01T22:13:35Z"
+        "title": "Rep. Ayanna Pressley is hospitalized after debilitating head pain during House votes",
+        "source": "AP News",
+        "publishedAt": "2026-12-02T11:29:00Z"
       }
     ]
   },
@@ -478,22 +516,11 @@
       "source": "Investing",
       "publishedAt": "2026-11-03T08:00:00Z",
       "release": true
-    },
-    {
-      "eventId": "bayer-q3-2026",
-      "title": "Q3 2026 Bayer AG Earnings Call Transcript",
-      "source": "GuruFocus",
-      "publishedAt": "2026-11-03T08:00:00Z",
-      "release": true
     }
   ],
   "releaseFigures": {},
   "dailyCloses": {
     "bayn": [
-      {
-        "date": "2026-11-11",
-        "close": 56.76
-      },
       {
         "date": "2026-11-12",
         "close": 56.56
@@ -545,13 +572,17 @@
       {
         "date": "2026-11-30",
         "close": 52.58
+      },
+      {
+        "date": "2026-12-01",
+        "close": 54.32
+      },
+      {
+        "date": "2026-12-02",
+        "close": 54.24
       }
     ],
     "bayry": [
-      {
-        "date": "2026-11-10",
-        "close": 15.98
-      },
       {
         "date": "2026-11-11",
         "close": 15.94
@@ -606,14 +637,14 @@
       },
       {
         "date": "2026-12-01",
-        "close": 14.6
+        "close": 14.59
+      },
+      {
+        "date": "2026-12-02",
+        "close": 14.75
       }
     ],
     "dax": [
-      {
-        "date": "2026-11-11",
-        "close": 26662.7695
-      },
       {
         "date": "2026-11-12",
         "close": 26771.8809
@@ -665,6 +696,14 @@
       {
         "date": "2026-11-30",
         "close": 25373.6797
+      },
+      {
+        "date": "2026-12-01",
+        "close": 25558.8008
+      },
+      {
+        "date": "2026-12-02",
+        "close": 25734.1191
       }
     ]
   }
