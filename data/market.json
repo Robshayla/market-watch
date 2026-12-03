@@ -1,11 +1,10 @@
 {
-  "updatedAt": "2026-12-03T17:00:48Z",
+  "updatedAt": "2026-12-03T21:28:43Z",
   "delayNote": "Quotes delayed 15 min",
-  "degraded": false,
+  "degraded": true,
   "provenance": [
-    "Nasdaq last sale 125.86 matched",
     "ECB reference 1.0827 on 2026-12-03 vs Yahoo spot 1.0821",
-    "Bayer ADR ratio check 4.00 ordinary shares"
+    "Bayer ADR ratio check 3.96 ordinary shares"
   ],
   "quotes": {
     "bayn": {
@@ -113,11 +112,11 @@
       "venue": "OTC",
       "currency": "USD",
       "session": "us",
-      "price": 14.78,
+      "price": 14.92,
       "previousClose": 14.78,
-      "change": 0.0,
-      "changePct": 0.0,
-      "asOf": "2026-12-03T16:40:05Z",
+      "change": 0.14,
+      "changePct": 0.9472,
+      "asOf": "2026-12-03T20:59:38Z",
       "digits": 2,
       "sparkline": [
         14.74,
@@ -129,7 +128,30 @@
         14.8,
         14.81,
         14.82,
-        14.78
+        14.78,
+        14.79,
+        14.79,
+        14.81,
+        14.79,
+        14.8,
+        14.81,
+        14.81,
+        14.81,
+        14.81,
+        14.82,
+        14.83,
+        14.84,
+        14.84,
+        14.84,
+        14.84,
+        14.84,
+        14.85,
+        14.85,
+        14.85,
+        14.85,
+        14.84,
+        14.89,
+        14.91
       ],
       "sessionDate": "2026-12-03"
     },
@@ -188,11 +210,11 @@
       "venue": "NASDAQ",
       "currency": "USD",
       "session": "us",
-      "price": 151.25,
+      "price": 150.57,
       "previousClose": 151.72,
-      "change": -0.47,
-      "changePct": -0.3098,
-      "asOf": "2026-12-03T17:00:36Z",
+      "change": -1.15,
+      "changePct": -0.758,
+      "asOf": "2026-12-03T21:00:00Z",
       "digits": 2,
       "sparkline": [
         147.175,
@@ -225,7 +247,55 @@
         151.04,
         150.92,
         150.99,
-        151.245
+        151.27,
+        152.07,
+        151.41,
+        150.82,
+        151.061,
+        150.965,
+        151.38,
+        150.96,
+        151.475,
+        151.71,
+        151.585,
+        151.585,
+        151.44,
+        150.54,
+        150.6,
+        149.57,
+        149.6953,
+        149.5729,
+        149.57,
+        149.565,
+        149.65,
+        150.225,
+        150.03,
+        149.675,
+        149.82,
+        149.7101,
+        149.515,
+        149.77,
+        149.865,
+        149.25,
+        149.25,
+        149.025,
+        149.29,
+        148.52,
+        148.945,
+        148.53,
+        149.175,
+        149.425,
+        149.625,
+        149.615,
+        149.79,
+        149.6984,
+        149.8049,
+        149.5401,
+        149.78,
+        149.8,
+        150.2001,
+        150.47,
+        150.57
       ],
       "sessionDate": "2026-12-03"
     }
@@ -234,20 +304,20 @@
     "sp500": {
       "symbol": "^GSPC",
       "name": "S&P 500",
-      "price": 7410.39,
-      "change": 9.13,
-      "changePct": 0.1234,
+      "price": 7405.98,
+      "change": 4.72,
+      "changePct": 0.0638,
       "digits": 2,
-      "asOf": "2026-12-03T17:00:37Z"
+      "asOf": "2026-12-03T21:20:01Z"
     },
     "dow": {
       "symbol": "^DJI",
       "name": "DOW",
-      "price": 51088.83,
-      "change": -168.49,
-      "changePct": -0.3287,
+      "price": 51156.87,
+      "change": -100.45,
+      "changePct": -0.196,
       "digits": 2,
-      "asOf": "2026-12-03T17:00:36Z"
+      "asOf": "2026-12-03T21:20:01Z"
     },
     "dax": {
       "symbol": "^GDAXI",
@@ -256,7 +326,7 @@
       "change": 11.44,
       "changePct": 0.0443,
       "digits": 2,
-      "asOf": "2026-12-03T16:30:14Z"
+      "asOf": "2026-12-03T17:00:00Z"
     },
     "eurusd": {
       "symbol": "EURUSD=X",
@@ -265,7 +335,7 @@
       "change": -0.0023,
       "changePct": -0.2121,
       "digits": 4,
-      "asOf": "2026-12-03T17:00:33Z"
+      "asOf": "2026-12-03T21:27:34Z"
     }
   },
   "headlines": {
@@ -283,7 +353,7 @@
       {
         "title": "Bayer becomes latest Big Pharma to head to Hansoh in $3.3B deal for phase 1 ADC",
         "source": "Fierce Biotech",
-        "publishedAt": "2026-11-25T15:49:46Z"
+        "publishedAt": "2026-11-25T08:00:00Z"
       },
       {
         "title": "Bayer to invest $2.2 billion in new US pharma site",
@@ -315,46 +385,46 @@
     ],
     "nvidia": [
       {
-        "title": "Huang Admits Affair With Nvidia Executive (Live Updates)",
-        "source": "Forbes",
-        "publishedAt": "2026-12-03T16:56:00Z"
-      },
-      {
-        "title": "Washington Post. . In his opening remarks, Nvidia CEO Jensen Huang said he had made \u201cserious mistakes\u201d in his personal life, having earlier admitted to an affair with Alice Huang, who U.S. officials suspect of being a Chinese spy.\n\nFollow f",
-        "source": "Facebook",
-        "publishedAt": "2026-12-03T16:22:40Z"
-      },
-      {
-        "title": "Elizabeth Warren Accuses Jensen Huang Of Lying About Nvidia Chip Diversion (Live Updates)",
-        "source": "Forbes",
-        "publishedAt": "2026-12-03T16:09:00Z"
-      },
-      {
-        "title": "Senator Warren calls Trump ownership of Nvidia stock 'huge corruption scandal'",
+        "title": "Wall Street ends mixed after US senators grill Nvidia CEO",
         "source": "Reuters",
-        "publishedAt": "2026-12-03T16:05:43Z"
+        "publishedAt": "2026-12-03T21:14:37Z"
+      },
+      {
+        "title": "Washington Post. . Jensen Huang, the reinstated CEO of computer chip giant Nvidia faced three hours of grueling questions Thursday over his company\u2019s business with China and whether his affair with a woman suspected of being a Chinese spy p",
+        "source": "Facebook",
+        "publishedAt": "2026-12-03T21:00:27Z"
+      },
+      {
+        "title": "Nvidia CEO faces ridicule and rebuke from both parties over affair scandal",
+        "source": "Reuters",
+        "publishedAt": "2026-12-03T20:55:41Z"
+      },
+      {
+        "title": "Nvidia CEO said he was not 'in love' with Alice Huang during affair",
+        "source": "Reuters",
+        "publishedAt": "2026-12-03T20:54:16Z"
       }
     ],
     "top": [
       {
-        "title": "Judge will consider halting Washington's voter-approved ban on transgender athletes in girls sports",
+        "title": "Judge is considering halting Washington's voter-approved ban on transgender athletes in girls sports",
         "source": "AP News",
-        "publishedAt": "2026-12-03T15:04:00Z"
+        "publishedAt": "2026-12-03T20:51:00Z"
       },
       {
-        "title": "Jensen Huang testimony focuses on affairs, China chip diversion: Live updates",
-        "source": "CNBC",
-        "publishedAt": "2026-12-03T14:15:00Z"
-      },
-      {
-        "title": "As the ocean warms, these sharks are moving north",
+        "title": "Jared Kushner sues over journalist\u2019s book, calling it \u2018a work of fiction\u2019",
         "source": "The Washington Post",
-        "publishedAt": "2026-12-03T13:01:00Z"
+        "publishedAt": "2026-12-03T20:48:27Z"
       },
       {
         "title": "\u2018We Feel Betrayed\u2019: Native Americans See Permitting Bill as an Affront",
         "source": "The New York Times",
-        "publishedAt": "2026-12-03T10:02:44Z"
+        "publishedAt": "2026-12-03T20:37:57Z"
+      },
+      {
+        "title": "Fort Hood shooter asks Supreme Court to halt execution, set for Saturday",
+        "source": "The Washington Post",
+        "publishedAt": "2026-12-03T20:27:55Z"
       }
     ]
   },
@@ -504,7 +574,7 @@
       },
       {
         "date": "2026-12-03",
-        "close": 14.78
+        "close": 14.92
       }
     ],
     "dax": [
