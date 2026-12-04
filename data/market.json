@@ -1,9 +1,9 @@
 {
-  "updatedAt": "2026-12-04T09:09:57Z",
+  "updatedAt": "2026-12-04T10:59:53Z",
   "delayNote": "Quotes delayed 15 min",
   "degraded": true,
   "provenance": [
-    "ECB reference 1.0827 on 2026-12-03 vs Yahoo spot 1.0807",
+    "ECB reference 1.0827 on 2026-12-03 vs Yahoo spot 1.0799",
     "Bayer ADR ratio check 3.98 ordinary shares"
   ],
   "quotes": {
@@ -14,11 +14,11 @@
       "venue": "Frankfurt",
       "currency": "EUR",
       "session": "xetra",
-      "price": 54.92,
+      "price": 55.06,
       "previousClose": 54.58,
-      "change": 0.34,
-      "changePct": 0.6229,
-      "asOf": "2026-12-04T08:54:36Z",
+      "change": 0.48,
+      "changePct": 0.8794,
+      "asOf": "2026-12-04T10:44:37Z",
       "digits": 2,
       "sparkline": [
         54.84,
@@ -31,8 +31,29 @@
         54.88,
         54.98,
         54.92,
-        54.9,
-        54.92
+        54.92,
+        54.94,
+        55.0,
+        54.98,
+        54.98,
+        54.94,
+        55.1,
+        55.1,
+        55.14,
+        55.2,
+        55.16,
+        55.08,
+        55.08,
+        55.1,
+        55.18,
+        55.2,
+        55.18,
+        55.14,
+        55.12,
+        55.18,
+        55.08,
+        55.08,
+        55.06
       ],
       "sessionDate": "2026-12-04"
     },
@@ -186,7 +207,7 @@
         150.965,
         151.38,
         150.96,
-        151.475,
+        151.48,
         151.71,
         151.585,
         151.585,
@@ -253,20 +274,20 @@
     "dax": {
       "symbol": "^GDAXI",
       "name": "DAX",
-      "price": 25767.17,
-      "change": -45.51,
-      "changePct": -0.1763,
+      "price": 25879.44,
+      "change": 66.76,
+      "changePct": 0.2586,
       "digits": 2,
-      "asOf": "2026-12-04T08:54:45Z"
+      "asOf": "2026-12-04T10:44:41Z"
     },
     "eurusd": {
       "symbol": "EURUSD=X",
       "name": "EUR/USD",
-      "price": 1.0807,
-      "change": -0.0014,
-      "changePct": -0.1294,
+      "price": 1.0799,
+      "change": -0.0022,
+      "changePct": -0.2033,
       "digits": 4,
-      "asOf": "2026-12-04T09:09:30Z"
+      "asOf": "2026-12-04T10:59:32Z"
     }
   },
   "headlines": {
@@ -294,6 +315,11 @@
     ],
     "walmart": [
       {
+        "title": "Walmart cut prices, TJX funded bonuses: How 19 companies are spending their Trump tariff refunds",
+        "source": "Fortune",
+        "publishedAt": "2026-12-04T09:35:00Z"
+      },
+      {
         "title": "Walmart Offers to Buy Flipkart Employees\u2019 Stock as IPO Delayed",
         "source": "Bloomberg",
         "publishedAt": "2026-12-04T05:39:00Z"
@@ -304,39 +330,39 @@
         "publishedAt": "2026-12-03T21:56:13Z"
       },
       {
-        "title": "Walmart's Flipkart names former BlackRock exec as new CEO",
-        "source": "Reuters",
-        "publishedAt": "2026-12-03T07:40:28Z"
-      },
-      {
-        "title": "Walmart names Rohit Bhagat as Flipkart CEO, Bloomberg News reports",
-        "source": "101 WIXX",
-        "publishedAt": "2026-12-03T05:20:20Z"
+        "title": "Walmart taps Rohit Bhagat to lead Flipkart as it eyes listing",
+        "source": "Forbes India",
+        "publishedAt": "2026-12-03T09:41:36Z"
       }
     ],
     "nvidia": [
       {
-        "title": "Takeaways from Nvidia CEO Jensen Huang's grilling by US senators",
-        "source": "Reuters",
-        "publishedAt": "2026-12-04T07:36:14Z"
+        "title": "Trump and Huang Are Both Imperiled by the Nvidia Probes",
+        "source": "Bloomberg",
+        "publishedAt": "2026-12-04T10:00:25Z"
       },
       {
-        "title": "Nvidia's Huang says chips were smuggled to China in Senate committee grilling",
-        "source": "BBC",
-        "publishedAt": "2026-12-04T07:16:32Z"
+        "title": "Under fire in Washington, Nvidia's Huang finds sympathy in China",
+        "source": "Reuters",
+        "publishedAt": "2026-12-04T09:46:38Z"
       },
       {
         "title": "Nvidia CEO faces ridicule and rebuke from both parties over affair scandal",
         "source": "Reuters",
-        "publishedAt": "2026-12-04T05:28:24Z"
+        "publishedAt": "2026-12-04T08:37:29Z"
       },
       {
-        "title": "Trump heads to Arizona to highlight jobs tied to AI boom after a week of bruising Nvidia headlines",
-        "source": "AP News",
-        "publishedAt": "2026-12-04T05:01:00Z"
+        "title": "Senator Warren calls Trump ownership of Nvidia stock 'huge corruption scandal'",
+        "source": "Reuters",
+        "publishedAt": "2026-12-04T08:10:18Z"
       }
     ],
     "top": [
+      {
+        "title": "California attorney general says he will no longer defend the death penalty",
+        "source": "Reuters",
+        "publishedAt": "2026-12-04T10:31:09Z"
+      },
       {
         "title": "Second federal judge blocks Trump's proposed arch, adding another barrier to the contentious project",
         "source": "AP News",
@@ -348,18 +374,20 @@
         "publishedAt": "2026-12-04T07:05:00Z"
       },
       {
-        "title": "Ohio ballot-counting error puts Democrat ahead in race certified for Republican",
-        "source": "The Washington Post",
-        "publishedAt": "2026-12-04T01:30:00Z"
-      },
-      {
-        "title": "Trump administration is investigating 28 US colleges over \u2018affinity\u2019 housing based on race",
+        "title": "Former NASA contractor admits to stealing lunar rover wheel and listing it on Facebook Marketplace",
         "source": "AP News",
-        "publishedAt": "2026-12-04T00:20:00Z"
+        "publishedAt": "2026-12-04T02:57:00Z"
       }
     ]
   },
   "releases": [
+    {
+      "eventId": "bayer-q3-2026",
+      "title": "Bayer Q3 2026 Earnings Call Is Live",
+      "source": "TradingView",
+      "publishedAt": "2026-11-03T08:00:00Z",
+      "release": true
+    },
     {
       "eventId": "bayer-q3-2026",
       "title": "Earnings call transcript: Bayer Q3 2026 beats outlook, shares jump 7%",
@@ -443,7 +471,7 @@
       },
       {
         "date": "2026-12-04",
-        "close": 54.92
+        "close": 55.06
       }
     ],
     "bayry": [
@@ -567,7 +595,7 @@
       },
       {
         "date": "2026-12-04",
-        "close": 25768.0098
+        "close": 25877.9492
       }
     ]
   }
