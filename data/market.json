@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-05T08:48:51Z",
+  "updatedAt": "2026-12-05T21:13:32Z",
   "delayNote": "Quotes delayed 15 min",
   "degraded": false,
   "provenance": [
@@ -388,7 +388,7 @@
       "change": 0.0009,
       "changePct": 0.0832,
       "digits": 4,
-      "asOf": "2026-12-04T22:29:31Z"
+      "asOf": "2026-12-04T22:29:10Z"
     }
   },
   "headlines": {
@@ -438,46 +438,46 @@
     ],
     "nvidia": [
       {
-        "title": "Nvidia delays 10-Q, admits management failings as scrutiny over Huang mounts",
-        "source": "Reuters",
-        "publishedAt": "2026-12-05T07:52:43Z"
+        "title": "Nvidia Updates: Chief Downplayed Affair in Closed-Door Testimony",
+        "source": "The New York Times",
+        "publishedAt": "2026-12-05T19:12:00Z"
       },
       {
-        "title": "Nvidia Flags Taiwan Chip Shipments in US Compliance Review",
+        "title": "Lawyers Suing Nvidia Seize \u2018Gold Mine\u2019 in Huang Senate Testimony",
         "source": "Bloomberg",
-        "publishedAt": "2026-12-05T07:25:00Z"
+        "publishedAt": "2026-12-05T15:15:09Z"
       },
       {
-        "title": "Trump backs Nvidia's Jensen Huang despite bipartisan grilling",
-        "source": "Reuters",
-        "publishedAt": "2026-12-05T02:31:41Z"
+        "title": "Jensen Huang has $120 billion net worth\u2014but fellow Nvidia cofounder Curtis Priem sold out in 2006",
+        "source": "Fortune",
+        "publishedAt": "2026-12-05T14:26:00Z"
       },
       {
-        "title": "Nvidia Should Not Be Too Big to Fail",
-        "source": "WSJ",
-        "publishedAt": "2026-12-05T02:00:00Z"
+        "title": "'There is no escaping': Public pensions have $578 billion riding on AI stocks, and Nvidia is their biggest bet",
+        "source": "Fortune",
+        "publishedAt": "2026-12-05T12:45:00Z"
       }
     ],
     "top": [
       {
-        "title": "US Army prepares to execute Fort Hood shooter Nidal Hasan",
+        "title": "Trump uses Reagan Library speech to defend a foreign policy that's caused him electoral headaches",
+        "source": "AP News",
+        "publishedAt": "2026-12-05T17:31:00Z"
+      },
+      {
+        "title": "Cuba condemns plane dropping leaflets for 'violation' of airspace",
+        "source": "BBC",
+        "publishedAt": "2026-12-05T15:55:50Z"
+      },
+      {
+        "title": "US F-16 pilot in good condition after fighter downed near Iran, US military says",
         "source": "Reuters",
-        "publishedAt": "2026-12-05T07:01:13Z"
+        "publishedAt": "2026-12-05T15:23:42Z"
       },
       {
-        "title": "Trump names Michael Waltz as White House press secretary",
+        "title": "Trump just signed a law to speed up energy projects. What it means for consumers and businesses",
         "source": "CNBC",
-        "publishedAt": "2026-12-05T06:23:33Z"
-      },
-      {
-        "title": "ICE officer shoots a man near a San Antonio strip mall",
-        "source": "AP News",
-        "publishedAt": "2026-12-05T06:03:00Z"
-      },
-      {
-        "title": "Election board in Ohio county with missing votes certifies updated results in state legislative race",
-        "source": "AP News",
-        "publishedAt": "2026-12-05T03:33:00Z"
+        "publishedAt": "2026-12-05T13:54:33Z"
       }
     ]
   },
@@ -498,15 +498,15 @@
     },
     {
       "eventId": "bayer-q3-2026",
-      "title": "Earnings call transcript: Bayer Q3 2026 misses EPS but lifts outlook",
+      "title": "Bayer Q3 2026 slides: pharma momentum drives outlook upgrade",
       "source": "Investing",
       "publishedAt": "2026-11-03T08:00:00Z",
       "release": true
     },
     {
       "eventId": "bayer-q3-2026",
-      "title": "Bayer Q3 2026 slides: pharma momentum drives outlook upgrade By Investing.com",
-      "source": "Investing.com Canada",
+      "title": "Earnings call transcript: Bayer Q3 2026 misses EPS but lifts outlook",
+      "source": "Investing",
       "publishedAt": "2026-11-03T08:00:00Z",
       "release": true
     }
