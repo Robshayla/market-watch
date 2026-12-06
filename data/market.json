@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-05T21:13:32Z",
+  "updatedAt": "2026-12-06T16:55:50Z",
   "delayNote": "Quotes delayed 15 min",
   "degraded": false,
   "provenance": [
@@ -394,6 +394,11 @@
   "headlines": {
     "bayer": [
       {
+        "title": "Big pharma\u2019s consumer health exits a \u201cstrategic mistake\u201d, says Bayer\u2019s Triana",
+        "source": "Fortune India",
+        "publishedAt": "2026-12-06T07:34:36Z"
+      },
+      {
         "title": "Fierce Pharma Asia\u2014Ivonescimab\u2019s landmark win; Bayer\u2019s $3.3B Hansoh ADC deal; Ono\u2019s Alzheimer\u2019s flop",
         "source": "Fierce Pharma",
         "publishedAt": "2026-12-04T14:21:05Z"
@@ -407,11 +412,6 @@
         "title": "Bayer commits \u20ac500M to Beijing expansion, ramping up momentum in China",
         "source": "Fierce Pharma",
         "publishedAt": "2026-11-30T15:00:02Z"
-      },
-      {
-        "title": "Bayer becomes latest Big Pharma to head to Hansoh in $3.3B deal for phase 1 ADC",
-        "source": "Fierce Biotech",
-        "publishedAt": "2026-11-25T08:00:00Z"
       }
     ],
     "walmart": [
@@ -438,46 +438,46 @@
     ],
     "nvidia": [
       {
-        "title": "Nvidia Updates: Chief Downplayed Affair in Closed-Door Testimony",
-        "source": "The New York Times",
-        "publishedAt": "2026-12-05T19:12:00Z"
+        "title": "Why Jensen Huang\u2019s Affair Is Now an Accounting Nightmare for Nvidia",
+        "source": "WSJ",
+        "publishedAt": "2026-12-06T10:30:00Z"
       },
       {
-        "title": "Lawyers Suing Nvidia Seize \u2018Gold Mine\u2019 in Huang Senate Testimony",
+        "title": "Watch Congress Examines Gaps in Nvidia Chip Oversight",
         "source": "Bloomberg",
-        "publishedAt": "2026-12-05T15:15:09Z"
+        "publishedAt": "2026-12-06T00:00:00Z"
       },
       {
-        "title": "Jensen Huang has $120 billion net worth\u2014but fellow Nvidia cofounder Curtis Priem sold out in 2006",
-        "source": "Fortune",
-        "publishedAt": "2026-12-05T14:26:00Z"
+        "title": "Nvidia's 10-Q delay adds to investor anxiety over Huang testimony",
+        "source": "CNBC",
+        "publishedAt": "2026-12-05T20:57:40Z"
       },
       {
-        "title": "'There is no escaping': Public pensions have $578 billion riding on AI stocks, and Nvidia is their biggest bet",
-        "source": "Fortune",
-        "publishedAt": "2026-12-05T12:45:00Z"
+        "title": "Cybersecurity stocks surge, Nvidia sinks, and Salesforce fails to impress",
+        "source": "CNBC",
+        "publishedAt": "2026-12-05T19:16:29Z"
       }
     ],
     "top": [
       {
-        "title": "Trump uses Reagan Library speech to defend a foreign policy that's caused him electoral headaches",
-        "source": "AP News",
-        "publishedAt": "2026-12-05T17:31:00Z"
+        "title": "She works two jobs. To get Medicaid, she struggled for months to prove it.",
+        "source": "The Washington Post",
+        "publishedAt": "2026-12-06T16:36:22Z"
       },
       {
-        "title": "Cuba condemns plane dropping leaflets for 'violation' of airspace",
+        "title": "Democratic Senate leader Chuck Schumer will not seek re-election in 2028",
         "source": "BBC",
-        "publishedAt": "2026-12-05T15:55:50Z"
+        "publishedAt": "2026-12-06T16:08:49Z"
       },
       {
-        "title": "US F-16 pilot in good condition after fighter downed near Iran, US military says",
-        "source": "Reuters",
-        "publishedAt": "2026-12-05T15:23:42Z"
+        "title": "Renaming Santiago Peak and San Bernardino Forest a \u2018Waste of Time\u2019, Some Californians Say",
+        "source": "The New York Times",
+        "publishedAt": "2026-12-06T16:07:29Z"
       },
       {
-        "title": "Trump just signed a law to speed up energy projects. What it means for consumers and businesses",
-        "source": "CNBC",
-        "publishedAt": "2026-12-05T13:54:33Z"
+        "title": "Trump shares rendering of transformed, neoclassical Kennedy Center",
+        "source": "The Washington Post",
+        "publishedAt": "2026-12-06T15:56:47Z"
       }
     ]
   },
