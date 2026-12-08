@@ -1,10 +1,9 @@
 {
-  "updatedAt": "2026-12-07T20:30:10Z",
+  "updatedAt": "2026-12-08T06:52:56Z",
   "delayNote": "Quotes delayed 15 min",
-  "degraded": false,
+  "degraded": true,
   "provenance": [
-    "Nasdaq last sale 125.62 matched",
-    "ECB reference 1.0865 on 2026-12-07 vs Yahoo spot 1.0875",
+    "ECB reference 1.0865 on 2026-12-07 vs Yahoo spot 1.0873",
     "Bayer ADR ratio check 3.98 ordinary shares"
   ],
   "quotes": {
@@ -113,11 +112,11 @@
       "venue": "OTC",
       "currency": "USD",
       "session": "us",
-      "price": 14.97,
+      "price": 14.99,
       "previousClose": 14.97,
-      "change": 0.0,
-      "changePct": 0.0,
-      "asOf": "2026-12-07T20:12:33Z",
+      "change": 0.02,
+      "changePct": 0.1336,
+      "asOf": "2026-12-07T21:00:00Z",
       "digits": 2,
       "sparkline": [
         15.01,
@@ -149,7 +148,11 @@
         14.98,
         14.98,
         14.97,
-        14.97
+        14.97,
+        14.97,
+        15.0,
+        15.0,
+        14.99
       ],
       "sessionDate": "2026-12-07"
     },
@@ -250,11 +253,11 @@
       "venue": "NASDAQ",
       "currency": "USD",
       "session": "us",
-      "price": 130.01,
+      "price": 130.87,
       "previousClose": 138.81,
-      "change": -8.8,
-      "changePct": -6.3396,
-      "asOf": "2026-12-07T20:29:55Z",
+      "change": -7.94,
+      "changePct": -5.72,
+      "asOf": "2026-12-07T21:00:00Z",
       "digits": 2,
       "sparkline": [
         128.1125,
@@ -328,8 +331,14 @@
         130.3195,
         130.27,
         130.1805,
-        130.0,
-        130.008
+        130.025,
+        129.86,
+        129.9776,
+        129.9369,
+        130.26,
+        130.92,
+        130.83,
+        130.87
       ],
       "sessionDate": "2026-12-07"
     }
@@ -338,38 +347,38 @@
     "sp500": {
       "symbol": "^GSPC",
       "name": "S&P 500",
-      "price": 7209.73,
-      "change": -87.34,
-      "changePct": -1.1969,
+      "price": 7222.54,
+      "change": -74.53,
+      "changePct": -1.0214,
       "digits": 2,
-      "asOf": "2026-12-07T20:29:56Z"
+      "asOf": "2026-12-07T21:37:39Z"
     },
     "dow": {
       "symbol": "^DJI",
       "name": "DOW",
-      "price": 50381.18,
-      "change": -379.61,
-      "changePct": -0.7478,
+      "price": 50420.61,
+      "change": -340.19,
+      "changePct": -0.6702,
       "digits": 2,
-      "asOf": "2026-12-07T20:29:56Z"
+      "asOf": "2026-12-07T21:48:23Z"
     },
     "dax": {
       "symbol": "^GDAXI",
       "name": "DAX",
       "price": 25799.36,
-      "change": -117.69,
-      "changePct": -0.4541,
+      "change": -117.74,
+      "changePct": -0.4543,
       "digits": 2,
       "asOf": "2026-12-07T17:00:00Z"
     },
     "eurusd": {
       "symbol": "EURUSD=X",
       "name": "EUR/USD",
-      "price": 1.0875,
-      "change": 0.0045,
-      "changePct": 0.4155,
+      "price": 1.0873,
+      "change": 0.0002,
+      "changePct": 0.0184,
       "digits": 4,
-      "asOf": "2026-12-07T20:29:07Z"
+      "asOf": "2026-12-08T06:52:10Z"
     }
   },
   "headlines": {
@@ -419,46 +428,46 @@
     ],
     "nvidia": [
       {
-        "title": "Nvidia investor sues board for damage caused by rehiring Huang",
+        "title": "Nvidia Pledged Extra $20 Million To White House Ballroom Weeks Before China Chip Sales Approval",
+        "source": "Forbes",
+        "publishedAt": "2026-12-08T06:30:20Z"
+      },
+      {
+        "title": "US senator blasts Nvidia donation for Trump ballroom as 'pay-to-play scheme'",
         "source": "Reuters",
-        "publishedAt": "2026-12-07T20:21:11Z"
+        "publishedAt": "2026-12-08T05:28:42Z"
       },
       {
         "title": "AI & Tech Brief: Nvidia has more pain ahead",
         "source": "The Washington Post",
-        "publishedAt": "2026-12-07T19:57:17Z"
+        "publishedAt": "2026-12-08T04:00:00Z"
       },
       {
-        "title": "Vance: US told Nvidia's Jensen Huang he is not under investigation",
+        "title": "Nvidia directors mull further delay in filing earnings report, Semafor says",
         "source": "Reuters",
-        "publishedAt": "2026-12-07T19:02:10Z"
-      },
-      {
-        "title": "Stocks drop with Tesla, Nvidia; yields and dollar ease ahead of Fed",
-        "source": "Reuters",
-        "publishedAt": "2026-12-07T18:40:49Z"
+        "publishedAt": "2026-12-08T03:46:54Z"
       }
     ],
     "top": [
       {
-        "title": "US soldier faces trial on charges of gambling on Maduro ouster",
+        "title": "Pentagon readies Ukraine aid halt, European troop drawdown if no budget deal in Congress, memo says",
         "source": "Reuters",
-        "publishedAt": "2026-12-07T18:41:30Z"
+        "publishedAt": "2026-12-08T06:25:48Z"
       },
       {
-        "title": "Scores of Arkansas Lawyers With Altered Bar Results Will Lose Licenses",
-        "source": "The New York Times",
-        "publishedAt": "2026-12-07T18:31:54Z"
+        "title": "Nearly two years after DCA crash, lawmakers reach deal on aviation safety bill",
+        "source": "The Washington Post",
+        "publishedAt": "2026-12-08T06:18:30Z"
       },
       {
-        "title": "Democrats\u2019 divisions are already emerging ahead of 2028 even as they celebrate 2026 wins",
-        "source": "AP News",
-        "publishedAt": "2026-12-07T18:22:00Z"
+        "title": "Congress is running out of time for a deal to avoid a government shutdown",
+        "source": "The Washington Post",
+        "publishedAt": "2026-12-08T05:32:18Z"
       },
       {
-        "title": "At Least 8 Charged in A.T.M. Scam Tied to City-Run Youth Jobs Program",
-        "source": "The New York Times",
-        "publishedAt": "2026-12-07T18:09:59Z"
+        "title": "One of the last Navajo code talkers has died. Thomas Begay was 101.",
+        "source": "The Washington Post",
+        "publishedAt": "2026-12-08T04:24:40Z"
       }
     ]
   },
@@ -550,10 +559,6 @@
       {
         "date": "2026-12-04",
         "close": 55.24
-      },
-      {
-        "date": "2026-12-07",
-        "close": 54.82
       }
     ],
     "bayry": [
@@ -615,7 +620,7 @@
       },
       {
         "date": "2026-12-07",
-        "close": 14.97
+        "close": 14.99
       }
     ],
     "dax": [
