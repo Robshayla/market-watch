@@ -1,9 +1,9 @@
 {
-  "updatedAt": "2026-12-08T06:52:56Z",
+  "updatedAt": "2026-12-08T07:35:59Z",
   "delayNote": "Quotes delayed 15 min",
   "degraded": true,
   "provenance": [
-    "ECB reference 1.0865 on 2026-12-07 vs Yahoo spot 1.0873",
+    "ECB reference 1.0865 on 2026-12-07 vs Yahoo spot 1.0874",
     "Bayer ADR ratio check 3.98 ordinary shares"
   ],
   "quotes": {
@@ -374,11 +374,11 @@
     "eurusd": {
       "symbol": "EURUSD=X",
       "name": "EUR/USD",
-      "price": 1.0873,
-      "change": 0.0002,
-      "changePct": 0.0184,
+      "price": 1.0874,
+      "change": 0.0003,
+      "changePct": 0.0276,
       "digits": 4,
-      "asOf": "2026-12-08T06:52:10Z"
+      "asOf": "2026-12-08T07:35:11Z"
     }
   },
   "headlines": {
@@ -428,6 +428,11 @@
     ],
     "nvidia": [
       {
+        "title": "Nvidia lawyer says Megaspeed raised no 'red flags' during customer review",
+        "source": "Reuters",
+        "publishedAt": "2026-12-08T06:51:22Z"
+      },
+      {
         "title": "Nvidia Pledged Extra $20 Million To White House Ballroom Weeks Before China Chip Sales Approval",
         "source": "Forbes",
         "publishedAt": "2026-12-08T06:30:20Z"
@@ -441,14 +446,14 @@
         "title": "AI & Tech Brief: Nvidia has more pain ahead",
         "source": "The Washington Post",
         "publishedAt": "2026-12-08T04:00:00Z"
-      },
-      {
-        "title": "Nvidia directors mull further delay in filing earnings report, Semafor says",
-        "source": "Reuters",
-        "publishedAt": "2026-12-08T03:46:54Z"
       }
     ],
     "top": [
+      {
+        "title": "Schumer sets Democratic agenda: \u2018Economic populism with a middle-American flavor\u2019",
+        "source": "The Washington Post",
+        "publishedAt": "2026-12-08T07:23:31Z"
+      },
       {
         "title": "Pentagon readies Ukraine aid halt, European troop drawdown if no budget deal in Congress, memo says",
         "source": "Reuters",
@@ -460,14 +465,9 @@
         "publishedAt": "2026-12-08T06:18:30Z"
       },
       {
-        "title": "Congress is running out of time for a deal to avoid a government shutdown",
-        "source": "The Washington Post",
-        "publishedAt": "2026-12-08T05:32:18Z"
-      },
-      {
-        "title": "One of the last Navajo code talkers has died. Thomas Begay was 101.",
-        "source": "The Washington Post",
-        "publishedAt": "2026-12-08T04:24:40Z"
+        "title": "EXCLUSIVE: Hasan's remains transferred to aunt, interred after Fort Hood execution, Army official says",
+        "source": "Reuters",
+        "publishedAt": "2026-12-08T06:16:48Z"
       }
     ]
   },
