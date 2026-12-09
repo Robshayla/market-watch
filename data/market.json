@@ -1,9 +1,9 @@
 {
-  "updatedAt": "2026-12-09T04:14:27Z",
+  "updatedAt": "2026-12-09T06:39:13Z",
   "delayNote": "Quotes delayed 15 min",
   "degraded": true,
   "provenance": [
-    "ECB reference 1.0846 on 2026-12-08 vs Yahoo spot 1.0866",
+    "ECB reference 1.0846 on 2026-12-08 vs Yahoo spot 1.0860",
     "Bayer ADR ratio check 3.98 ordinary shares"
   ],
   "quotes": {
@@ -343,7 +343,7 @@
       "change": 34.54,
       "changePct": 0.4782,
       "digits": 2,
-      "asOf": "2026-12-08T21:00:00Z"
+      "asOf": "2026-12-08T21:27:48Z"
     },
     "dow": {
       "symbol": "^DJI",
@@ -352,25 +352,25 @@
       "change": 318.2,
       "changePct": 0.6311,
       "digits": 2,
-      "asOf": "2026-12-08T21:00:00Z"
+      "asOf": "2026-12-08T21:30:37Z"
     },
     "dax": {
       "symbol": "^GDAXI",
       "name": "DAX",
-      "price": 25759.0,
-      "change": -40.4,
+      "price": 25758.99,
+      "change": -40.41,
       "changePct": -0.1566,
       "digits": 2,
-      "asOf": "2026-12-08T16:30:00Z"
+      "asOf": "2026-12-08T17:00:00Z"
     },
     "eurusd": {
       "symbol": "EURUSD=X",
       "name": "EUR/USD",
-      "price": 1.0866,
-      "change": -0.0001,
-      "changePct": -0.0092,
+      "price": 1.086,
+      "change": -0.0007,
+      "changePct": -0.0644,
       "digits": 4,
-      "asOf": "2026-12-09T04:14:07Z"
+      "asOf": "2026-12-09T06:38:10Z"
     }
   },
   "headlines": {
@@ -400,12 +400,7 @@
       {
         "title": "Walmart-backed Indian payments firm PhonePe turns profitable ahead of public debut, filing shows",
         "source": "Reuters",
-        "publishedAt": "2026-12-09T03:44:06Z"
-      },
-      {
-        "title": "Walmart\u2019s PhonePe Said to Plan Update to IPO Filing This Month",
-        "source": "Bloomberg",
-        "publishedAt": "2026-12-08T07:55:00Z"
+        "publishedAt": "2026-12-09T04:29:58Z"
       },
       {
         "title": "Walmart Inc. (WMT) is Attracting Investor Attention: Here is What You Should Know",
@@ -416,18 +411,23 @@
         "title": "Walmart Heiress Poised to Win Bid for Vegas NBA Expansion Team",
         "source": "Bloomberg",
         "publishedAt": "2026-12-04T18:47:32Z"
+      },
+      {
+        "title": "Walmart Offers to Buy Flipkart Employees\u2019 Stock as IPO Delayed",
+        "source": "Bloomberg",
+        "publishedAt": "2026-12-04T15:07:04Z"
       }
     ],
     "nvidia": [
       {
-        "title": "US alleges Chinese CEO worked with Megaspeed to divert Nvidia technology to China",
-        "source": "Reuters",
-        "publishedAt": "2026-12-09T02:44:48Z"
+        "title": "Nvidia Faces Fresh Scrutiny Over Alleged Chip Smuggling",
+        "source": "Bloomberg",
+        "publishedAt": "2026-12-09T06:18:00Z"
       },
       {
         "title": "Asian shares dip on tech losses as Nvidia, Fed jitters weigh",
         "source": "Reuters",
-        "publishedAt": "2026-12-09T02:30:19Z"
+        "publishedAt": "2026-12-09T04:06:29Z"
       },
       {
         "title": "Nvidia\u2019s Auditor, PwC, Now Holds the Real Power Over Jensen Huang",
@@ -444,17 +444,17 @@
       {
         "title": "Congress rejects Trump\u2019s \u2018Department of War\u2019 rebrand in Pentagon policy bill",
         "source": "The Washington Post",
-        "publishedAt": "2026-12-09T04:00:00Z"
+        "publishedAt": "2026-12-09T05:48:00Z"
       },
       {
         "title": "Democrats say they\u2019re close to deal with White House to stop funding Iran war",
         "source": "The Washington Post",
-        "publishedAt": "2026-12-09T03:42:49Z"
+        "publishedAt": "2026-12-09T05:05:13Z"
       },
       {
         "title": "Netanyahu-backed proposal cut from Pentagon policy bill",
         "source": "The Washington Post",
-        "publishedAt": "2026-12-09T02:40:12Z"
+        "publishedAt": "2026-12-09T03:58:00Z"
       },
       {
         "title": "NYC Mayor Zohran Mamdani wants to \u2018tax the rich.\u2019 Here\u2019s how he would do it",
