@@ -1,9 +1,9 @@
 {
-  "updatedAt": "2026-12-10T23:45:29Z",
+  "updatedAt": "2026-12-11T11:31:37Z",
   "delayNote": "Quotes delayed 15 min",
   "degraded": true,
   "provenance": [
-    "ECB reference 1.0855 on 2026-12-10 vs Yahoo spot 1.0769",
+    "ECB reference 1.0855 on 2026-12-10 vs Yahoo spot 1.0831",
     "Bayer ADR ratio check 4.02 ordinary shares"
   ],
   "quotes": {
@@ -14,96 +14,55 @@
       "venue": "Frankfurt",
       "currency": "EUR",
       "session": "xetra",
-      "price": 53.86,
-      "previousClose": 54.9,
-      "change": -1.04,
-      "changePct": -1.8944,
-      "asOf": "2026-12-10T16:37:56Z",
+      "price": 53.44,
+      "previousClose": 53.86,
+      "change": -0.42,
+      "changePct": -0.7798,
+      "asOf": "2026-12-11T11:15:21Z",
       "digits": 2,
       "sparkline": [
-        54.66,
-        54.82,
-        54.62,
-        54.78,
-        54.52,
-        54.42,
-        54.34,
-        54.32,
-        54.4,
-        54.52,
-        54.66,
-        54.74,
-        54.8,
-        54.82,
-        54.8,
-        54.74,
-        54.82,
-        54.84,
-        54.82,
-        54.72,
-        54.74,
-        54.62,
-        54.56,
-        54.48,
-        54.42,
-        54.48,
-        54.4,
-        54.5,
-        54.54,
-        54.56,
-        54.6,
-        54.64,
-        54.58,
-        54.42,
-        54.44,
-        54.38,
-        54.38,
-        54.28,
-        54.24,
-        54.14,
-        54.14,
-        54.14,
-        54.1,
-        54.04,
-        54.1,
-        54.1,
-        54.2,
-        53.88,
-        53.98,
-        53.96,
-        54.08,
-        54.24,
-        54.18,
-        54.34,
-        54.42,
-        54.52,
-        54.42,
-        54.68,
-        54.64,
-        54.7,
-        54.7,
-        54.68,
-        54.58,
-        54.5,
-        54.4,
-        54.38,
-        54.34,
-        54.4,
-        54.28,
-        54.28,
-        54.2,
-        54.18,
-        54.18,
-        54.14,
-        54.14,
-        54.0,
-        53.94,
-        53.92,
-        53.9,
-        53.88,
-        53.86
+        52.58,
+        52.78,
+        52.8,
+        52.7,
+        52.48,
+        52.4,
+        52.48,
+        52.5,
+        52.3,
+        52.26,
+        52.28,
+        52.22,
+        52.14,
+        52.22,
+        52.24,
+        52.32,
+        52.46,
+        52.44,
+        52.62,
+        52.58,
+        52.74,
+        52.72,
+        52.74,
+        52.94,
+        52.88,
+        52.94,
+        53.02,
+        53.0,
+        53.08,
+        53.0,
+        52.98,
+        52.96,
+        53.14,
+        53.28,
+        53.42,
+        53.42,
+        53.46,
+        53.44,
+        53.42,
+        53.44
       ],
-      "sessionDate": "2026-12-10"
+      "sessionDate": "2026-12-11"
     },
     "bayry": {
       "symbol": "BAYRY",
@@ -112,11 +71,11 @@
       "venue": "OTC",
       "currency": "USD",
       "session": "us",
-      "price": 14.43,
+      "price": 14.41,
       "previousClose": 15.0,
-      "change": -0.57,
-      "changePct": -3.8,
-      "asOf": "2026-12-10T20:59:56Z",
+      "change": -0.59,
+      "changePct": -3.9333,
+      "asOf": "2026-12-10T21:00:00Z",
       "digits": 2,
       "sparkline": [
         14.82,
@@ -171,7 +130,8 @@
         14.47,
         14.46,
         14.45,
-        14.43
+        14.43,
+        14.41
       ],
       "sessionDate": "2026-12-10"
     },
@@ -381,7 +341,7 @@
       "symbol": "^DJI",
       "name": "DOW",
       "price": 49148.59,
-      "change": -1586.58,
+      "change": -1586.61,
       "changePct": -3.1272,
       "digits": 2,
       "asOf": "2026-12-10T21:31:14Z"
@@ -389,20 +349,20 @@
     "dax": {
       "symbol": "^GDAXI",
       "name": "DAX",
-      "price": 25605.05,
-      "change": -370.21,
-      "changePct": -1.4252,
+      "price": 25133.74,
+      "change": -471.31,
+      "changePct": -1.8407,
       "digits": 2,
-      "asOf": "2026-12-10T17:00:00Z"
+      "asOf": "2026-12-11T11:16:21Z"
     },
     "eurusd": {
       "symbol": "EURUSD=X",
       "name": "EUR/USD",
-      "price": 1.0769,
-      "change": -0.0127,
-      "changePct": -1.1656,
+      "price": 1.0831,
+      "change": 0.0062,
+      "changePct": 0.5757,
       "digits": 4,
-      "asOf": "2026-12-10T23:45:10Z"
+      "asOf": "2026-12-11T11:31:10Z"
     }
   },
   "headlines": {
@@ -432,66 +392,66 @@
       {
         "title": "Walmart-backed Indian payments firm PhonePe turns profitable ahead of public debut, filing shows",
         "source": "Reuters",
-        "publishedAt": "2026-12-09T08:56:08Z"
+        "publishedAt": "2026-12-09T04:35:34Z"
       },
       {
-        "title": "Walmart\u2019s PhonePe Said to Plan Update to IPO Filing This Month",
+        "title": "Walmart Offers to Buy Flipkart Employees\u2019 Stock as IPO Delayed",
         "source": "Bloomberg",
-        "publishedAt": "2026-12-08T07:55:00Z"
-      },
-      {
-        "title": "Walmart Inc. (WMT) is Attracting Investor Attention: Here is What You Should Know",
-        "source": "Yahoo Finance",
-        "publishedAt": "2026-12-07T13:00:05Z"
+        "publishedAt": "2026-12-04T15:07:04Z"
       },
       {
         "title": "Disney Names Former Walmart CEO Doug McMillon to Board",
         "source": "Bloomberg",
         "publishedAt": "2026-12-03T21:56:13Z"
+      },
+      {
+        "title": "Walmart CEO John Furner Has a Blunt Message for Leaders Frustrated by Employee Pushback",
+        "source": "Inc",
+        "publishedAt": "2026-12-02T08:00:00Z"
       }
     ],
     "nvidia": [
       {
-        "title": "Jensen Huang Pledges to Remake Nvidia\u2019s Chip Business to Prevent Smuggling",
-        "source": "The New York Times",
-        "publishedAt": "2026-12-10T23:03:46Z"
+        "title": "Nvidia Stock Gives Up Its 'Huang Premium' -- WSJ",
+        "source": "Moomoo",
+        "publishedAt": "2026-12-11T10:40:00Z"
       },
       {
-        "title": "U.S. Stocks Slide on Inflation, Nvidia, AI Funding Fears",
+        "title": "What Past CEO Scandals Say About Nvidia\u2019s Future",
         "source": "WSJ",
-        "publishedAt": "2026-12-10T22:45:00Z"
+        "publishedAt": "2026-12-11T10:31:23Z"
       },
       {
-        "title": "Nvidia\u2019s Stock Erases Gains Since Jensen Huang\u2019s Return",
-        "source": "The New York Times",
-        "publishedAt": "2026-12-10T22:39:27Z"
+        "title": "US lawmakers blast Nvidia despite new move to fight chip smuggling",
+        "source": "Reuters",
+        "publishedAt": "2026-12-11T08:23:16Z"
       },
       {
-        "title": "Nvidia Overhauls Overseas Business in Response to Alice Huang Scandal",
-        "source": "WSJ",
-        "publishedAt": "2026-12-10T22:33:00Z"
+        "title": "Watch AI Fears Hit Global Stock Markets, Nvidia Tightens Chip Controls",
+        "source": "Bloomberg",
+        "publishedAt": "2026-12-11T08:01:43Z"
       }
     ],
     "top": [
       {
-        "title": "As government shutdown clock ticks, Senate lawmakers shift focus to narrow spending bill",
-        "source": "Reuters",
-        "publishedAt": "2026-12-10T23:18:12Z"
-      },
-      {
-        "title": "Man wearing red is arrested after being rescued from California chimney",
-        "source": "The Washington Post",
-        "publishedAt": "2026-12-10T23:01:22Z"
-      },
-      {
         "title": "Democrats pull unusual move to get farm bill to House floor",
         "source": "The Washington Post",
-        "publishedAt": "2026-12-10T21:46:30Z"
+        "publishedAt": "2026-12-11T07:15:00Z"
       },
       {
-        "title": "Basement Fire in Former Pfizer Building Injures Three",
-        "source": "The New York Times",
-        "publishedAt": "2026-12-10T21:45:31Z"
+        "title": "Trump seeks adult prosecution of minors for violent crimes in new executive order",
+        "source": "Reuters",
+        "publishedAt": "2026-12-11T07:11:48Z"
+      },
+      {
+        "title": "Defense policy bill would block Trump\u2019s \u2018Department of War\u2019 rebranding and push for Iran war details",
+        "source": "AP News",
+        "publishedAt": "2026-12-11T07:11:00Z"
+      },
+      {
+        "title": "Senate lawmakers shift focus to narrow spending bill as shutdown clock ticks",
+        "source": "Reuters",
+        "publishedAt": "2026-12-11T06:38:58Z"
       }
     ]
   },
@@ -528,10 +488,6 @@
   "releaseFigures": {},
   "dailyCloses": {
     "bayn": [
-      {
-        "date": "2026-11-20",
-        "close": 53.36
-      },
       {
         "date": "2026-11-23",
         "close": 52.98
@@ -583,6 +539,14 @@
       {
         "date": "2026-12-09",
         "close": 54.9
+      },
+      {
+        "date": "2026-12-10",
+        "close": 53.86
+      },
+      {
+        "date": "2026-12-11",
+        "close": 53.44
       }
     ],
     "bayry": [
@@ -644,14 +608,10 @@
       },
       {
         "date": "2026-12-10",
-        "close": 14.43
+        "close": 14.41
       }
     ],
     "dax": [
-      {
-        "date": "2026-11-20",
-        "close": 24802.7793
-      },
       {
         "date": "2026-11-23",
         "close": 25337.2695
@@ -703,6 +663,14 @@
       {
         "date": "2026-12-09",
         "close": 25975.2598
+      },
+      {
+        "date": "2026-12-10",
+        "close": 25605.0508
+      },
+      {
+        "date": "2026-12-11",
+        "close": 25138.2891
       }
     ]
   }
