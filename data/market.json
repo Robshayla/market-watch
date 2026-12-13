@@ -1,10 +1,10 @@
 {
-  "updatedAt": "2026-12-12T23:54:29Z",
+  "updatedAt": "2026-12-13T23:38:44Z",
   "delayNote": "Quotes delayed 15 min",
   "degraded": false,
   "provenance": [
     "Nasdaq last sale 124.18 matched",
-    "ECB reference 1.0820 on 2026-12-11 vs Yahoo spot 1.0791",
+    "ECB reference 1.0820 on 2026-12-11 vs Yahoo spot 1.0787",
     "Bayer ADR ratio check 4.00 ordinary shares"
   ],
   "quotes": {
@@ -395,11 +395,11 @@
     "eurusd": {
       "symbol": "EURUSD=X",
       "name": "EUR/USD",
-      "price": 1.0791,
-      "change": 0.0022,
-      "changePct": 0.2043,
+      "price": 1.0787,
+      "change": 0.0018,
+      "changePct": 0.1671,
       "digits": 4,
-      "asOf": "2026-12-11T22:29:45Z"
+      "asOf": "2026-12-13T23:37:43Z"
     }
   },
   "headlines": {
@@ -449,9 +449,14 @@
     ],
     "nvidia": [
       {
-        "title": "\u201cAlmost 80% or More of the Cuts\u201d Came From GPU Volumes, per Bloomberg Intelligence. Nvidia Absorbs Most of the Downgrade",
+        "title": "Opinion: \u201cThe U.S. Economy Is Basically an AI Economy,\u201d per a CNBC Guest. Nvidia\u2019s Slide Is Everyone\u2019s Problem Now",
         "source": "Yahoo Finance",
-        "publishedAt": "2026-12-12T19:44:18Z"
+        "publishedAt": "2026-12-13T23:27:45Z"
+      },
+      {
+        "title": "The One-Millisecond Test Designed to Keep Nvidia AI Chips Out of China",
+        "source": "WSJ",
+        "publishedAt": "2026-12-13T17:00:00Z"
       },
       {
         "title": "Nscale\u2019s Anthropic data center stall exposes the weakest link in Nvidia\u2019s AI financing empire",
@@ -462,33 +467,28 @@
         "title": "Huang Is Turning Nvidia Into World\u2019s Gatekeeper of AI Computing",
         "source": "Bloomberg",
         "publishedAt": "2026-12-12T04:55:00Z"
-      },
-      {
-        "title": "Nvidia is giving newer hires extra stock after its shares plunged",
-        "source": "Business Insider",
-        "publishedAt": "2026-12-11T21:29:00Z"
       }
     ],
     "top": [
       {
-        "title": "Vance doubles down on populist agenda as Republicans try to chart path forward",
+        "title": "Putin will join G-20 on Zoom, Trump says",
         "source": "The Washington Post",
-        "publishedAt": "2026-12-12T23:17:26Z"
+        "publishedAt": "2026-12-13T22:30:00Z"
       },
       {
-        "title": "The Final Midterms: What to Know About Louisiana\u2019s House Runoffs on Saturday.",
+        "title": "Size of Democrats\u2019 historic House majority is set after final midterm races",
+        "source": "The Washington Post",
+        "publishedAt": "2026-12-13T22:00:00Z"
+      },
+      {
+        "title": "Democrats Choose Philadelphia to Host 2028 National Convention",
         "source": "The New York Times",
-        "publishedAt": "2026-12-12T21:23:59Z"
+        "publishedAt": "2026-12-13T21:47:42Z"
       },
       {
-        "title": "JD Vance declares end of globalism as he hones populist pitch",
-        "source": "Financial Times",
-        "publishedAt": "2026-12-12T20:41:44Z"
-      },
-      {
-        "title": "Social Security Administration cuts off some computer connections from states amid cyberattacks",
+        "title": "Judge blocks Trump\u2019s DC golf course redo in latest setback for the president\u2019s Washington revamp",
         "source": "AP News",
-        "publishedAt": "2026-12-12T20:25:00Z"
+        "publishedAt": "2026-12-13T20:46:00Z"
       }
     ]
   },
