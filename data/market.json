@@ -1,10 +1,9 @@
 {
-  "updatedAt": "2026-12-16T17:46:30Z",
+  "updatedAt": "2026-12-16T23:45:35Z",
   "delayNote": "Quotes delayed 15 min",
-  "degraded": false,
+  "degraded": true,
   "provenance": [
-    "Nasdaq last sale 120.38 matched",
-    "ECB reference 1.0704 on 2026-12-16 vs Yahoo spot 1.0675",
+    "ECB reference 1.0704 on 2026-12-16 vs Yahoo spot 1.0673",
     "Bayer ADR ratio check 3.98 ordinary shares"
   ],
   "quotes": {
@@ -113,11 +112,11 @@
       "venue": "OTC",
       "currency": "USD",
       "session": "us",
-      "price": 14.75,
+      "price": 14.76,
       "previousClose": 14.97,
-      "change": -0.22,
-      "changePct": -1.4696,
-      "asOf": "2026-12-16T17:23:25Z",
+      "change": -0.21,
+      "changePct": -1.4028,
+      "asOf": "2026-12-16T20:59:59Z",
       "digits": 2,
       "sparkline": [
         14.85,
@@ -133,7 +132,27 @@
         14.74,
         14.75,
         14.75,
-        14.75
+        14.74,
+        14.75,
+        14.78,
+        14.78,
+        14.76,
+        14.75,
+        14.77,
+        14.78,
+        14.77,
+        14.76,
+        14.76,
+        14.77,
+        14.77,
+        14.77,
+        14.77,
+        14.77,
+        14.775,
+        14.76,
+        14.75,
+        14.75,
+        14.76
       ],
       "sessionDate": "2026-12-16"
     },
@@ -202,11 +221,11 @@
       "venue": "NASDAQ",
       "currency": "USD",
       "session": "us",
-      "price": 120.12,
+      "price": 123.28,
       "previousClose": 119.22,
-      "change": 0.9,
-      "changePct": 0.7549,
-      "asOf": "2026-12-16T17:46:15Z",
+      "change": 4.06,
+      "changePct": 3.4055,
+      "asOf": "2026-12-16T21:00:00Z",
       "digits": 2,
       "sparkline": [
         123.155,
@@ -248,8 +267,46 @@
         119.845,
         120.07,
         120.17,
-        120.21,
-        120.12
+        120.3,
+        120.045,
+        119.985,
+        119.9741,
+        119.92,
+        120.2511,
+        120.11,
+        120.3089,
+        120.375,
+        120.46,
+        121.01,
+        121.0585,
+        122.66,
+        122.35,
+        122.42,
+        121.83,
+        122.105,
+        122.165,
+        121.86,
+        121.9195,
+        122.415,
+        122.49,
+        122.3,
+        122.285,
+        122.705,
+        122.76,
+        123.085,
+        123.17,
+        122.965,
+        122.98,
+        123.2,
+        123.49,
+        123.68,
+        123.36,
+        123.694,
+        123.34,
+        123.381,
+        123.695,
+        123.06,
+        123.28
       ],
       "sessionDate": "2026-12-16"
     }
@@ -258,20 +315,20 @@
     "sp500": {
       "symbol": "^GSPC",
       "name": "S&P 500",
-      "price": 6947.66,
-      "change": 54.2,
-      "changePct": 0.7863,
+      "price": 6974.08,
+      "change": 80.62,
+      "changePct": 1.1695,
       "digits": 2,
-      "asOf": "2026-12-16T17:46:15Z"
+      "asOf": "2026-12-16T21:36:38Z"
     },
     "dow": {
       "symbol": "^DJI",
       "name": "DOW",
-      "price": 47922.73,
-      "change": 209.22,
-      "changePct": 0.4385,
+      "price": 47916.42,
+      "change": 202.91,
+      "changePct": 0.4253,
       "digits": 2,
-      "asOf": "2026-12-16T17:46:16Z"
+      "asOf": "2026-12-16T21:36:46Z"
     },
     "dax": {
       "symbol": "^GDAXI",
@@ -285,34 +342,34 @@
     "eurusd": {
       "symbol": "EURUSD=X",
       "name": "EUR/USD",
-      "price": 1.0675,
-      "change": -0.0092,
-      "changePct": -0.8545,
+      "price": 1.0673,
+      "change": -0.0094,
+      "changePct": -0.873,
       "digits": 4,
-      "asOf": "2026-12-16T17:45:45Z"
+      "asOf": "2026-12-16T23:44:42Z"
     }
   },
   "headlines": {
     "bayer": [
+      {
+        "title": "China's Suzhou Ribo, Bayer sign $1.1 billion deal for heart-targeted RNA therapy",
+        "source": "Reuters",
+        "publishedAt": "2026-12-16T16:44:39Z"
+      },
+      {
+        "title": "Bayer Partners With China\u2019s Ribo in Up to $1 Billion Deal for Heart Drugs",
+        "source": "WSJ",
+        "publishedAt": "2026-12-16T08:46:00Z"
+      },
       {
         "title": "Bayer Signs Drug Accord With China\u2019s Ribo for Up to \u20ac1 Billion",
         "source": "Bloomberg",
         "publishedAt": "2026-12-16T08:16:31Z"
       },
       {
-        "title": "China's Suzhou Ribo, Bayer sign $1.1 billion deal for heart-targeted RNA therapy",
-        "source": "Reuters",
-        "publishedAt": "2026-12-16T00:45:00Z"
-      },
-      {
         "title": "BAYER AG S/ADR (BAYRY) Stock Price and Data",
         "source": "Business Insider",
         "publishedAt": "2026-12-09T15:44:55Z"
-      },
-      {
-        "title": "Bayer Says Gene-Edited Seeds Likely to Hit Market in Next Decade",
-        "source": "Bloomberg",
-        "publishedAt": "2026-12-08T12:00:00Z"
       }
     ],
     "walmart": [
@@ -322,63 +379,63 @@
         "publishedAt": "2026-12-16T12:01:10Z"
       },
       {
-        "title": "India court pauses probe of Walmart's Myntra after potential $535 million penalty warning",
-        "source": "Reuters",
-        "publishedAt": "2026-12-15T16:26:51Z"
-      },
-      {
         "title": "A Smart Ring CEO Raised Nearly $2 Million and Sold Just 6 Rings on Walmart.com. Now She's Going to Prison",
         "source": "Inc",
         "publishedAt": "2026-12-14T22:18:23Z"
       },
       {
-        "title": "EXCLUSIVE: India warns Walmart unit Myntra, Tiger Global of penalties in e-commerce probe",
-        "source": "Reuters",
-        "publishedAt": "2026-12-14T12:31:32Z"
+        "title": "Disney Names Former Walmart CEO Doug McMillon to Board",
+        "source": "Bloomberg",
+        "publishedAt": "2026-12-03T08:00:00Z"
+      },
+      {
+        "title": "Walmart hikes outlook as CEO tells CNBC retailer aims to keep prices low despite soaring fuel costs",
+        "source": "CNBC",
+        "publishedAt": "2026-11-19T08:00:00Z"
       }
     ],
     "nvidia": [
       {
-        "title": "New York\u2019s attorney general is investigating AI chipmaker Nvidia, a source tells AP",
-        "source": "WTOP News",
-        "publishedAt": "2026-12-16T17:15:30Z"
-      },
-      {
-        "title": "The New York attorney general is investigating Nvidia, a source tells AP",
-        "source": "Yahoo Finance",
-        "publishedAt": "2026-12-16T17:14:38Z"
-      },
-      {
-        "title": "Anthropic in talks for $17 billion financing to buy Nvidia chips, Bloomberg News reports",
+        "title": "Anthropic in talks for $17 billion financing to buy Nvidia chips, source says",
         "source": "Reuters",
-        "publishedAt": "2026-12-16T17:02:51Z"
+        "publishedAt": "2026-12-16T22:58:44Z"
       },
       {
-        "title": "$200 million worth of Nvidia chips found in stolen tractor-trailers in California",
-        "source": "CNBC",
-        "publishedAt": "2026-12-16T16:55:36Z"
+        "title": "Inside the Commerce Dept. as it fast-tracked Nvidia while delaying others",
+        "source": "The Washington Post",
+        "publishedAt": "2026-12-16T22:34:41Z"
+      },
+      {
+        "title": "Watch Lutnick to Face Senate Panel on Nvidia; AI Buildout\u2019s 2027 Outlook",
+        "source": "Bloomberg",
+        "publishedAt": "2026-12-16T22:20:37Z"
+      },
+      {
+        "title": "China\u2019s DeepSeek Releases AI Model Upgrade Trained on Nvidia, Huawei Chips",
+        "source": "WSJ",
+        "publishedAt": "2026-12-16T22:20:11Z"
       }
     ],
     "top": [
       {
-        "title": "Supreme Court Will Review Bans on High-Capacity Gun Magazines",
-        "source": "The New York Times",
-        "publishedAt": "2026-12-16T17:13:28Z"
-      },
-      {
         "title": "Baby dies after raccoon attack at unlicensed Florida day care",
         "source": "The Washington Post",
-        "publishedAt": "2026-12-16T17:12:47Z"
+        "publishedAt": "2026-12-16T22:59:29Z"
       },
       {
-        "title": "Brazil rejects G-20 declaration, as Lula confronts Trump on climate policy",
-        "source": "The Washington Post",
-        "publishedAt": "2026-12-16T17:08:23Z"
+        "title": "Trump tells Reuters he is open to AI safeguards if China agrees; trade truce uncertain",
+        "source": "Reuters",
+        "publishedAt": "2026-12-16T22:56:01Z"
       },
       {
-        "title": "Police recover an estimated $200M in stolen Nvidia chips after pursuing a fleeing tractor-trailer",
+        "title": "Minnesota faces obstacles to prosecuting the immigration officer charged in Alex Pretti\u2019s death",
         "source": "AP News",
-        "publishedAt": "2026-12-16T14:00:20Z"
+        "publishedAt": "2026-12-16T22:50:00Z"
+      },
+      {
+        "title": "They\u2019re No Longer Bowing Before Trump at Home or Abroad",
+        "source": "The New York Times",
+        "publishedAt": "2026-12-16T22:41:31Z"
       }
     ]
   },
@@ -463,10 +520,6 @@
       {
         "date": "2026-12-15",
         "close": 56.48
-      },
-      {
-        "date": "2026-12-16",
-        "close": 55.06
       }
     ],
     "bayry": [
@@ -528,7 +581,7 @@
       },
       {
         "date": "2026-12-16",
-        "close": 14.75
+        "close": 14.76
       }
     ],
     "dax": [
@@ -587,10 +640,6 @@
       {
         "date": "2026-12-15",
         "close": 25141.7695
-      },
-      {
-        "date": "2026-12-16",
-        "close": 24823.3691
       }
     ]
   }
