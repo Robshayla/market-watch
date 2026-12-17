@@ -1,10 +1,10 @@
 {
-  "updatedAt": "2026-12-17T02:16:27Z",
+  "updatedAt": "2026-12-17T13:58:35Z",
   "delayNote": "Quotes delayed 15 min",
   "degraded": true,
   "provenance": [
-    "ECB reference 1.0704 on 2026-12-16 vs Yahoo spot 1.0685",
-    "Bayer ADR ratio check 3.91 ordinary shares"
+    "ECB reference 1.0704 on 2026-12-16 vs Yahoo spot 1.0705",
+    "Bayer ADR ratio check 3.89 ordinary shares"
   ],
   "quotes": {
     "bayn": {
@@ -14,96 +14,85 @@
       "venue": "Frankfurt",
       "currency": "EUR",
       "session": "xetra",
-      "price": 55.06,
-      "previousClose": 56.48,
-      "change": -1.42,
-      "changePct": -2.5142,
-      "asOf": "2026-12-16T16:35:22Z",
+      "price": 53.62,
+      "previousClose": 55.06,
+      "change": -1.44,
+      "changePct": -2.6153,
+      "asOf": "2026-12-17T13:42:51Z",
       "digits": 2,
       "sparkline": [
-        56.22,
-        56.32,
-        56.18,
-        56.3,
-        56.38,
-        56.22,
-        56.12,
-        56.14,
-        56.24,
-        56.14,
-        56.1,
-        55.94,
-        55.9,
-        55.82,
-        55.72,
-        55.7,
-        55.62,
-        55.58,
-        55.56,
-        55.64,
-        55.74,
-        55.7,
-        55.78,
-        55.88,
-        55.88,
-        55.98,
-        55.86,
-        55.92,
-        55.98,
-        55.86,
-        55.84,
-        55.86,
-        55.92,
-        55.94,
-        55.94,
-        55.94,
-        55.92,
-        55.78,
-        55.72,
-        55.66,
-        55.62,
-        55.64,
-        55.7,
-        55.76,
-        55.8,
-        55.82,
-        55.82,
-        55.88,
-        55.86,
-        55.74,
-        55.74,
-        55.62,
-        55.38,
-        55.38,
-        55.46,
-        55.46,
-        55.48,
-        55.48,
-        55.48,
-        55.7,
-        55.7,
-        55.62,
-        55.46,
-        55.34,
-        55.34,
-        55.14,
-        55.26,
-        55.16,
-        55.08,
-        55.16,
-        55.24,
-        55.14,
-        55.16,
-        55.34,
-        55.2,
-        55.16,
-        55.18,
-        55.12,
-        55.08,
-        55.2,
-        55.06
+        54.64,
+        54.78,
+        54.9,
+        54.78,
+        54.8,
+        54.7,
+        54.72,
+        54.84,
+        54.98,
+        54.86,
+        54.7,
+        54.68,
+        54.48,
+        54.6,
+        54.6,
+        54.42,
+        54.34,
+        54.24,
+        54.3,
+        54.24,
+        54.22,
+        54.26,
+        54.24,
+        54.26,
+        54.32,
+        54.26,
+        54.3,
+        54.22,
+        54.08,
+        54.0,
+        53.94,
+        54.02,
+        54.02,
+        53.88,
+        53.88,
+        53.88,
+        53.84,
+        53.72,
+        53.74,
+        53.8,
+        53.82,
+        53.8,
+        53.76,
+        53.7,
+        53.56,
+        53.76,
+        53.8,
+        53.74,
+        53.68,
+        53.74,
+        53.86,
+        53.84,
+        53.98,
+        53.86,
+        53.82,
+        53.78,
+        53.76,
+        53.74,
+        53.7,
+        53.72,
+        53.78,
+        53.88,
+        53.88,
+        53.84,
+        53.78,
+        53.78,
+        53.86,
+        53.68,
+        53.64,
+        53.62
       ],
-      "sessionDate": "2026-12-16"
+      "sessionDate": "2026-12-17"
     },
     "bayry": {
       "symbol": "BAYRY",
@@ -112,11 +101,11 @@
       "venue": "OTC",
       "currency": "USD",
       "session": "us",
-      "price": 15.05,
+      "price": 14.77,
       "previousClose": 14.97,
-      "change": 0.08,
-      "changePct": 0.5344,
-      "asOf": "2026-12-15T21:00:00Z",
+      "change": -0.2,
+      "changePct": -1.336,
+      "asOf": "2026-12-17T13:33:22Z",
       "digits": 2,
       "sparkline": [
         14.85,
@@ -152,8 +141,7 @@
         14.76,
         14.75,
         14.75,
-        14.76,
-        15.05
+        14.76
       ],
       "sessionDate": "2026-12-16"
     },
@@ -334,43 +322,43 @@
     "dax": {
       "symbol": "^GDAXI",
       "name": "DAX",
-      "price": 24823.37,
-      "change": -534.93,
-      "changePct": -2.1095,
+      "price": 25047.09,
+      "change": 223.72,
+      "changePct": 0.9012,
       "digits": 2,
-      "asOf": "2026-12-16T17:00:00Z"
+      "asOf": "2026-12-17T13:43:22Z"
     },
     "eurusd": {
       "symbol": "EURUSD=X",
       "name": "EUR/USD",
-      "price": 1.0685,
-      "change": 0.001,
-      "changePct": 0.0937,
+      "price": 1.0705,
+      "change": 0.003,
+      "changePct": 0.281,
       "digits": 4,
-      "asOf": "2026-12-17T02:15:45Z"
+      "asOf": "2026-12-17T13:57:44Z"
     }
   },
   "headlines": {
     "bayer": [
-      {
-        "title": "China's Suzhou Ribo, Bayer sign $1.1 billion deal for heart-targeted RNA therapy",
-        "source": "Reuters",
-        "publishedAt": "2026-12-16T16:44:39Z"
-      },
-      {
-        "title": "Bayer Partners With China\u2019s Ribo in Up to $1 Billion Deal for Heart Drugs",
-        "source": "WSJ",
-        "publishedAt": "2026-12-16T08:46:00Z"
-      },
       {
         "title": "Bayer Signs Drug Accord With China\u2019s Ribo for Up to \u20ac1 Billion",
         "source": "Bloomberg",
         "publishedAt": "2026-12-16T08:16:31Z"
       },
       {
-        "title": "BAYER AG S/ADR (BAYRY) Stock Price and Data",
-        "source": "Business Insider",
-        "publishedAt": "2026-12-09T15:44:55Z"
+        "title": "China's Suzhou Ribo, Bayer sign $1.1 billion deal for heart-targeted RNA therapy",
+        "source": "Reuters",
+        "publishedAt": "2026-12-16T00:43:00Z"
+      },
+      {
+        "title": "Bayer Says Gene-Edited Seeds Likely to Hit Market in Next Decade",
+        "source": "Bloomberg",
+        "publishedAt": "2026-12-08T08:00:00Z"
+      },
+      {
+        "title": "Bayer commits \u20ac500M to Beijing expansion, ramping up momentum in China",
+        "source": "Fierce Pharma",
+        "publishedAt": "2026-11-30T08:00:00Z"
       }
     ],
     "walmart": [
@@ -397,46 +385,46 @@
     ],
     "nvidia": [
       {
-        "title": "California police chase uncovers more than $200M worth of stolen Nvidia chips",
-        "source": "AP News",
-        "publishedAt": "2026-12-17T01:38:00Z"
-      },
-      {
-        "title": "Inside the Commerce Dept. as it fast-tracked Nvidia while delaying others",
-        "source": "The Washington Post",
-        "publishedAt": "2026-12-17T00:15:44Z"
-      },
-      {
-        "title": "Anthropic in talks for $17 billion financing to buy Nvidia chips, source says",
+        "title": "EXCLUSIVE: US Senate panel to seek testimony from Nvidia board chair, directors, aide says",
         "source": "Reuters",
-        "publishedAt": "2026-12-16T22:58:44Z"
+        "publishedAt": "2026-12-17T12:24:57Z"
       },
       {
-        "title": "Letitia James, NY Attorney General, Opens Nvidia Investigation",
-        "source": "The New York Times",
-        "publishedAt": "2026-12-16T21:30:46Z"
+        "title": "Is Nvidia shielding executives from its recent stock price decline with one-time equity grants?",
+        "source": "Fortune",
+        "publishedAt": "2026-12-17T12:00:00Z"
+      },
+      {
+        "title": "Senators to press Commerce Secretary over Nvidia chip smuggling",
+        "source": "Reuters",
+        "publishedAt": "2026-12-17T11:37:36Z"
+      },
+      {
+        "title": "Chip stocks rally ahead of Lutnick's Nvidia grilling",
+        "source": "CNBC",
+        "publishedAt": "2026-12-17T11:30:09Z"
       }
     ],
     "top": [
       {
-        "title": "California police chase uncovers more than $200M worth of stolen Nvidia chips",
+        "title": "What's in the new Epstein bill and why is Trump trying to block it?",
+        "source": "BBC",
+        "publishedAt": "2026-12-17T10:59:20Z"
+      },
+      {
+        "title": "Oklahoma man who had 3 \u2018last meals\u2019 on death row is back in court and hopes to stay free",
         "source": "AP News",
-        "publishedAt": "2026-12-17T01:38:00Z"
+        "publishedAt": "2026-12-17T10:48:00Z"
       },
       {
-        "title": "Trump tells Reuters he is open to AI safeguards if China agrees; trade truce uncertain",
-        "source": "Reuters",
-        "publishedAt": "2026-12-17T00:15:25Z"
+        "title": "Mitch McConnell portrait unveiled as veteran senator bows out of politics",
+        "source": "BBC",
+        "publishedAt": "2026-12-17T10:12:48Z"
       },
       {
-        "title": "Shrews you can use: First new land mammal discovered in U.S. in decades",
-        "source": "The Washington Post",
-        "publishedAt": "2026-12-17T00:13:29Z"
-      },
-      {
-        "title": "Prosecutors Use Federal Law to Intervene in Subway Attacks, Following Jacky Liang\u2019s Death",
+        "title": "Lutnick Seen to Have Stalled Chip Smuggling Crackdowns Before Nvidia Scandal",
         "source": "The New York Times",
-        "publishedAt": "2026-12-16T23:57:19Z"
+        "publishedAt": "2026-12-17T10:04:18Z"
       }
     ]
   },
@@ -466,10 +454,6 @@
   "releaseFigures": {},
   "dailyCloses": {
     "bayn": [
-      {
-        "date": "2026-11-26",
-        "close": 52.82
-      },
       {
         "date": "2026-11-27",
         "close": 52.86
@@ -521,6 +505,14 @@
       {
         "date": "2026-12-15",
         "close": 56.48
+      },
+      {
+        "date": "2026-12-16",
+        "close": 55.06
+      },
+      {
+        "date": "2026-12-17",
+        "close": 53.62
       }
     ],
     "bayry": [
@@ -579,13 +571,17 @@
       {
         "date": "2026-12-15",
         "close": 15.05
+      },
+      {
+        "date": "2026-12-16",
+        "close": 14.77
+      },
+      {
+        "date": "2026-12-17",
+        "close": 14.77
       }
     ],
     "dax": [
-      {
-        "date": "2026-11-26",
-        "close": 25215.5195
-      },
       {
         "date": "2026-11-27",
         "close": 25441.2402
@@ -637,6 +633,14 @@
       {
         "date": "2026-12-15",
         "close": 25141.7695
+      },
+      {
+        "date": "2026-12-16",
+        "close": 24823.3691
+      },
+      {
+        "date": "2026-12-17",
+        "close": 25047.3008
       }
     ]
   }
