@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-18T01:27:04Z",
+  "updatedAt": "2026-12-18T13:40:26Z",
   "delayNote": "Quotes delayed 15 min",
   "degraded": false,
   "provenance": [
     "nasdaq check skipped",
-    "ECB reference 1.0711 on 2026-12-17 vs Yahoo spot 1.0740",
-    "Bayer ADR ratio check 3.99 ordinary shares"
+    "ECB reference 1.0711 on 2026-12-17 vs Yahoo spot 1.0700",
+    "Bayer ADR ratio check 4.00 ordinary shares"
   ],
   "quotes": {
     "bayn": {
@@ -15,96 +15,81 @@
       "venue": "Frankfurt",
       "currency": "EUR",
       "session": "xetra",
-      "price": 54.16,
-      "previousClose": 55.06,
-      "change": -0.9,
-      "changePct": -1.6346,
-      "asOf": "2026-12-17T16:36:54Z",
+      "price": 54.44,
+      "previousClose": 54.16,
+      "change": 0.28,
+      "changePct": 0.517,
+      "asOf": "2026-12-18T13:23:01Z",
       "digits": 2,
       "sparkline": [
-        54.64,
-        54.78,
-        54.9,
-        54.78,
-        54.7,
-        54.72,
-        54.84,
-        54.98,
-        54.7,
-        54.68,
+        54.66,
+        54.66,
         54.48,
+        54.72,
+        54.62,
+        54.74,
+        54.74,
+        54.84,
+        54.92,
+        54.98,
+        54.9,
+        54.84,
+        54.84,
+        54.86,
+        54.92,
+        54.94,
+        55.16,
+        55.18,
+        55.16,
+        55.24,
+        55.24,
+        55.32,
+        55.24,
+        55.28,
+        55.2,
+        55.12,
+        55.02,
+        54.94,
+        54.92,
+        54.9,
+        54.98,
+        55.0,
+        55.04,
+        55.0,
+        54.78,
+        54.72,
         54.6,
+        54.72,
+        54.8,
+        54.8,
+        54.76,
+        54.76,
+        54.74,
+        54.8,
+        54.76,
+        54.8,
+        54.78,
+        54.84,
+        54.84,
+        54.82,
+        54.74,
+        54.72,
+        54.74,
+        54.76,
+        54.78,
+        54.72,
+        54.7,
+        54.66,
+        54.52,
+        54.36,
+        54.32,
         54.42,
-        54.34,
-        54.24,
-        54.24,
-        54.22,
-        54.26,
-        54.24,
-        54.32,
-        54.26,
-        54.3,
-        54.08,
-        54.0,
-        53.94,
-        54.02,
-        53.88,
-        53.88,
-        53.88,
-        53.84,
-        53.74,
-        53.8,
-        53.82,
-        53.76,
-        53.7,
-        53.56,
-        53.76,
-        53.74,
-        53.68,
-        53.74,
-        53.84,
-        53.98,
-        53.86,
-        53.82,
-        53.76,
-        53.74,
-        53.7,
-        53.72,
-        53.88,
-        53.88,
-        53.84,
-        53.78,
-        53.86,
-        53.68,
-        53.62,
-        53.54,
-        53.5,
-        53.64,
-        53.74,
-        53.76,
-        53.7,
-        53.72,
-        53.72,
-        53.82,
-        53.9,
-        53.9,
-        54.0,
-        54.04,
-        54.18,
-        54.2,
-        54.28,
-        54.32,
-        54.24,
-        54.2,
-        54.18,
-        54.14,
-        54.16,
-        54.12,
-        54.2,
-        54.2,
-        54.16
+        54.42,
+        54.46,
+        54.44,
+        54.44
       ],
-      "sessionDate": "2026-12-17"
+      "sessionDate": "2026-12-18"
     },
     "bayry": {
       "symbol": "BAYRY",
@@ -113,11 +98,11 @@
       "venue": "OTC",
       "currency": "USD",
       "session": "us",
-      "price": 14.57,
-      "previousClose": 14.76,
-      "change": -0.19,
-      "changePct": -1.2873,
-      "asOf": "2026-12-17T21:00:05Z",
+      "price": 14.55,
+      "previousClose": 14.77,
+      "change": -0.22,
+      "changePct": -1.4895,
+      "asOf": "2026-12-17T21:00:00Z",
       "digits": 2,
       "sparkline": [
         14.36,
@@ -329,7 +314,7 @@
         137.88,
         137.73,
         137.582,
-        137.949,
+        137.97,
         137.77
       ],
       "sessionDate": "2026-12-17"
@@ -349,7 +334,7 @@
       "symbol": "^DJI",
       "name": "DOW",
       "price": 48973.79,
-      "change": 1057.37,
+      "change": 1057.39,
       "changePct": 2.2067,
       "digits": 2,
       "asOf": "2026-12-17T22:04:58Z"
@@ -357,43 +342,43 @@
     "dax": {
       "symbol": "^GDAXI",
       "name": "DAX",
-      "price": 25175.51,
-      "change": 352.14,
-      "changePct": 1.4186,
+      "price": 25297.33,
+      "change": 121.82,
+      "changePct": 0.4839,
       "digits": 2,
-      "asOf": "2026-12-17T17:00:00Z"
+      "asOf": "2026-12-18T13:25:14Z"
     },
     "eurusd": {
       "symbol": "EURUSD=X",
       "name": "EUR/USD",
-      "price": 1.074,
-      "change": 0.0009,
-      "changePct": 0.0839,
+      "price": 1.07,
+      "change": -0.0031,
+      "changePct": -0.2889,
       "digits": 4,
-      "asOf": "2026-12-18T01:26:43Z"
+      "asOf": "2026-12-18T13:39:44Z"
     }
   },
   "headlines": {
     "bayer": [
+      {
+        "title": "Alembic Pharma gets USFDA nod for generic version of Bayer's \u20ac745 million drug - CNBC TV18",
+        "source": "LinkedIn",
+        "publishedAt": "2026-12-18T12:32:58Z"
+      },
+      {
+        "title": "Alembic Pharma gets USFDA nod for generic version of Bayer's \u20ac745 million drug",
+        "source": "CNBC TV18",
+        "publishedAt": "2026-12-18T12:24:18Z"
+      },
       {
         "title": "China's Suzhou Ribo, Bayer sign $1.1 billion deal for heart-targeted RNA therapy",
         "source": "Reuters",
         "publishedAt": "2026-12-16T16:44:39Z"
       },
       {
-        "title": "Bayer Partners With China\u2019s Ribo in Up to $1 Billion Deal for Heart Drugs",
-        "source": "WSJ",
-        "publishedAt": "2026-12-16T08:46:00Z"
-      },
-      {
         "title": "Bayer Signs Drug Accord With China\u2019s Ribo for Up to \u20ac1 Billion",
         "source": "Bloomberg",
         "publishedAt": "2026-12-16T08:16:31Z"
-      },
-      {
-        "title": "Bayer Says Gene-Edited Seeds Likely to Hit Market in Next Decade",
-        "source": "Bloomberg",
-        "publishedAt": "2026-12-08T08:00:00Z"
       }
     ],
     "walmart": [
@@ -420,46 +405,46 @@
     ],
     "nvidia": [
       {
-        "title": "Lutnick lays blame over Nvidia scandal elsewhere as senators demand answers",
-        "source": "The Washington Post",
-        "publishedAt": "2026-12-18T01:04:06Z"
+        "title": "Nvidia is making AI cloud providers police their customers\u2019 customer, documents show",
+        "source": "CNBC",
+        "publishedAt": "2026-12-18T13:21:41Z"
       },
       {
-        "title": "Nvidia's H200 is most advanced chip US will sell to China but limit will rise, Bessent says",
-        "source": "Reuters",
-        "publishedAt": "2026-12-17T23:36:09Z"
-      },
-      {
-        "title": "What smart people are saying about Howard Lutnick's Senate grilling over Nvidia chip smuggling",
-        "source": "Business Insider",
-        "publishedAt": "2026-12-17T22:45:00Z"
-      },
-      {
-        "title": "Lutnick Faults Bessent, Greer at Nvidia Chip Hearing",
+        "title": "Watch Nvidia Chip Scandal Reveals Deepening Rifts in Trump\u2019s Cabinet",
         "source": "Bloomberg",
-        "publishedAt": "2026-12-17T21:34:46Z"
+        "publishedAt": "2026-12-18T12:15:54Z"
+      },
+      {
+        "title": "Lutnick Points Fingers, Intensifies Pressure on Nvidia Over Chip Smuggling",
+        "source": "Bloomberg",
+        "publishedAt": "2026-12-18T12:07:14Z"
+      },
+      {
+        "title": "What\u2019s next for Nvidia after Lutnick\u2019s grilling in Congress",
+        "source": "CNBC",
+        "publishedAt": "2026-12-18T12:00:01Z"
       }
     ],
     "top": [
       {
+        "title": "What Howard Lutnick Won\u2019t Say About Sending Chips to China",
+        "source": "The New York Times",
+        "publishedAt": "2026-12-18T10:01:29Z"
+      },
+      {
+        "title": "US says China inaccurately quoted Trump on Taiwan",
+        "source": "Reuters",
+        "publishedAt": "2026-12-18T07:40:04Z"
+      },
+      {
         "title": "No known fraud in Minnesota, FEMA officials say after Trump halts aid",
         "source": "The Washington Post",
-        "publishedAt": "2026-12-18T00:14:02Z"
+        "publishedAt": "2026-12-18T06:42:02Z"
       },
       {
-        "title": "Blanche says in interview DOJ will fight Epstein legislation in court",
-        "source": "The Washington Post",
-        "publishedAt": "2026-12-18T00:08:09Z"
-      },
-      {
-        "title": "Police said man made up story of attack by Black assailant to hide college graduation lie",
-        "source": "AP News",
-        "publishedAt": "2026-12-17T23:53:00Z"
-      },
-      {
-        "title": "The US population grew at the slowest rate ever recorded amid Trump's immigration crackdown",
-        "source": "AP News",
-        "publishedAt": "2026-12-17T23:34:00Z"
+        "title": "Democrats Say Homeland Security Steered $1.4 Billion to Insider\u2019s Firms",
+        "source": "The New York Times",
+        "publishedAt": "2026-12-18T06:03:57Z"
       }
     ]
   },
@@ -489,10 +474,6 @@
   "releaseFigures": {},
   "dailyCloses": {
     "bayn": [
-      {
-        "date": "2026-11-27",
-        "close": 52.86
-      },
       {
         "date": "2026-11-30",
         "close": 52.58
@@ -544,6 +525,14 @@
       {
         "date": "2026-12-16",
         "close": 55.06
+      },
+      {
+        "date": "2026-12-17",
+        "close": 54.16
+      },
+      {
+        "date": "2026-12-18",
+        "close": 54.3
       }
     ],
     "bayry": [
@@ -605,14 +594,10 @@
       },
       {
         "date": "2026-12-17",
-        "close": 14.57
+        "close": 14.55
       }
     ],
     "dax": [
-      {
-        "date": "2026-11-27",
-        "close": 25441.2402
-      },
       {
         "date": "2026-11-30",
         "close": 25373.6797
@@ -664,6 +649,14 @@
       {
         "date": "2026-12-16",
         "close": 24823.3691
+      },
+      {
+        "date": "2026-12-17",
+        "close": 25175.5098
+      },
+      {
+        "date": "2026-12-18",
+        "close": 25298.5
       }
     ]
   }
