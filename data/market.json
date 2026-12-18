@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-18T18:25:43Z",
+  "updatedAt": "2026-12-18T22:18:54Z",
   "delayNote": "Quotes delayed 15 min",
   "degraded": false,
   "provenance": [
     "nasdaq check skipped",
-    "ECB reference 1.0711 on 2026-12-17 vs Yahoo spot 1.0689",
-    "Bayer ADR ratio check 4.00 ordinary shares"
+    "ECB reference 1.0704 on 2026-12-18 vs Yahoo spot 1.0671",
+    "Bayer ADR ratio check 4.01 ordinary shares"
   ],
   "quotes": {
     "bayn": {
@@ -35,7 +35,7 @@
         54.84,
         54.92,
         54.94,
-        55.16,
+        55.14,
         55.18,
         55.24,
         55.24,
@@ -113,11 +113,11 @@
       "venue": "OTC",
       "currency": "USD",
       "session": "us",
-      "price": 14.53,
+      "price": 14.48,
       "previousClose": 14.57,
-      "change": -0.04,
-      "changePct": -0.2745,
-      "asOf": "2026-12-18T18:02:15Z",
+      "change": -0.09,
+      "changePct": -0.6177,
+      "asOf": "2026-12-18T20:58:44Z",
       "digits": 2,
       "sparkline": [
         14.52,
@@ -137,7 +137,15 @@
         14.52,
         14.52,
         14.53,
-        14.53
+        14.53,
+        14.53,
+        14.52,
+        14.53,
+        14.53,
+        14.54,
+        14.52,
+        14.52,
+        14.48
       ],
       "sessionDate": "2026-12-18"
     },
@@ -148,11 +156,11 @@
       "venue": "NASDAQ",
       "currency": "USD",
       "session": "us",
-      "price": 121.76,
+      "price": 121.78,
       "previousClose": 120.12,
-      "change": 1.64,
-      "changePct": 1.3653,
-      "asOf": "2026-12-18T18:24:03Z",
+      "change": 1.66,
+      "changePct": 1.382,
+      "asOf": "2026-12-18T21:00:00Z",
       "digits": 2,
       "sparkline": [
         120.705,
@@ -201,8 +209,38 @@
         121.87,
         121.85,
         121.78,
+        121.78,
+        121.835,
+        121.81,
+        121.735,
+        121.71,
+        121.7,
+        121.71,
         121.76,
-        121.76
+        121.72,
+        121.635,
+        121.59,
+        121.605,
+        121.55,
+        121.565,
+        121.665,
+        121.72,
+        121.67,
+        121.65,
+        121.705,
+        121.6,
+        121.68,
+        121.45,
+        121.4,
+        121.44,
+        121.45,
+        121.53,
+        121.54,
+        121.68,
+        121.675,
+        121.84,
+        121.72,
+        121.78
       ],
       "sessionDate": "2026-12-18"
     },
@@ -213,17 +251,17 @@
       "venue": "NASDAQ",
       "currency": "USD",
       "session": "us",
-      "price": 139.23,
+      "price": 141.22,
       "previousClose": 137.77,
-      "change": 1.46,
-      "changePct": 1.0597,
-      "asOf": "2026-12-18T18:25:28Z",
+      "change": 3.45,
+      "changePct": 2.5042,
+      "asOf": "2026-12-18T21:00:01Z",
       "digits": 2,
       "sparkline": [
-        135.9914,
+        135.95,
         136.14,
         136.3356,
-        135.56,
+        135.57,
         135.52,
         135.76,
         135.51,
@@ -267,7 +305,37 @@
         139.095,
         139.23,
         139.17,
-        139.23
+        139.16,
+        139.2,
+        138.92,
+        139.03,
+        138.8964,
+        138.95,
+        139.21,
+        139.11,
+        138.925,
+        138.78,
+        138.76,
+        138.86,
+        139.2,
+        139.19,
+        139.2,
+        139.335,
+        139.37,
+        139.54,
+        139.91,
+        140.1,
+        140.235,
+        140.1818,
+        139.83,
+        139.9601,
+        140.105,
+        140.1112,
+        140.015,
+        139.87,
+        139.89,
+        140.47,
+        141.23
       ],
       "sessionDate": "2026-12-18"
     }
@@ -276,20 +344,20 @@
     "sp500": {
       "symbol": "^GSPC",
       "name": "S&P 500",
-      "price": 7291.97,
-      "change": 95.37,
-      "changePct": 1.3252,
+      "price": 7301.33,
+      "change": 104.73,
+      "changePct": 1.4553,
       "digits": 2,
-      "asOf": "2026-12-18T18:25:29Z"
+      "asOf": "2026-12-18T21:40:32Z"
     },
     "dow": {
       "symbol": "^DJI",
       "name": "DOW",
-      "price": 49591.37,
-      "change": 617.58,
-      "changePct": 1.261,
+      "price": 49574.63,
+      "change": 600.84,
+      "changePct": 1.2269,
       "digits": 2,
-      "asOf": "2026-12-18T18:25:28Z"
+      "asOf": "2026-12-18T21:40:41Z"
     },
     "dax": {
       "symbol": "^GDAXI",
@@ -303,11 +371,11 @@
     "eurusd": {
       "symbol": "EURUSD=X",
       "name": "EUR/USD",
-      "price": 1.0689,
-      "change": -0.0042,
-      "changePct": -0.3914,
+      "price": 1.0671,
+      "change": -0.006,
+      "changePct": -0.5591,
       "digits": 4,
-      "asOf": "2026-12-18T18:24:45Z"
+      "asOf": "2026-12-18T22:17:45Z"
     }
   },
   "headlines": {
@@ -335,7 +403,7 @@
     ],
     "walmart": [
       {
-        "title": "Senate Democrat Calls on Amazon, Walmart, Nike, Gap Inc. to Tariff Refunds to Consumers",
+        "title": "Senate Democrat Calls on Amazon, Walmart, Nike, Gap Inc. to Refund Tariffs to Consumers",
         "source": "Yahoo Finance",
         "publishedAt": "2026-12-18T13:38:28Z"
       },
@@ -359,44 +427,44 @@
       {
         "title": "Lutnick Points Fingers, Intensifies Pressure on Nvidia Over Chip Smuggling",
         "source": "Bloomberg",
-        "publishedAt": "2026-12-18T18:03:09Z"
-      },
-      {
-        "title": "Nvidia\u2019s Board Tells Congress It Had to Bring Jensen Huang Back",
-        "source": "The New York Times",
-        "publishedAt": "2026-12-18T16:52:29Z"
+        "publishedAt": "2026-12-18T21:03:09Z"
       },
       {
         "title": "EXCLUSIVE: DOJ tried to question Commerce official on role in Nvidia chip smuggling probe",
         "source": "Reuters",
-        "publishedAt": "2026-12-18T16:37:40Z"
+        "publishedAt": "2026-12-18T20:50:42Z"
       },
       {
         "title": "From AI euphoria to anxiety: Nvidia's turbulent 2026 in five charts",
         "source": "Reuters",
         "publishedAt": "2026-12-18T16:18:40Z"
+      },
+      {
+        "title": "Nvidia is making AI cloud providers police their customers\u2019 customers, documents show",
+        "source": "CNBC",
+        "publishedAt": "2026-12-18T13:21:41Z"
       }
     ],
     "top": [
       {
-        "title": "Live Updates: Mamdani and Hochul Attend Jacky Liang\u2019s Funeral in Brooklyn",
-        "source": "The New York Times",
-        "publishedAt": "2026-12-18T18:18:00Z"
-      },
-      {
-        "title": "Famed golf architect no longer working on Trump\u2019s D.C. course redesign",
+        "title": "U.S. life expectancy surpasses 79 years, setting record",
         "source": "The Washington Post",
-        "publishedAt": "2026-12-18T17:57:28Z"
+        "publishedAt": "2026-12-18T21:47:09Z"
       },
       {
-        "title": "US State Department disputes China\u2019s account of Trump\u2019s Taiwan remarks at dinner with Xi",
-        "source": "AP News",
-        "publishedAt": "2026-12-18T17:17:00Z"
+        "title": "D.C. sues to stop special meeting intended to rush Trump projects",
+        "source": "The Washington Post",
+        "publishedAt": "2026-12-18T21:32:05Z"
       },
       {
-        "title": "Arkansas Supreme Court chief justice challenges suspension amid bar exam scandal",
+        "title": "Indiana appeals court overturns convictions and 130-year sentence in Delphi teen murders",
         "source": "AP News",
-        "publishedAt": "2026-12-18T16:51:00Z"
+        "publishedAt": "2026-12-18T21:24:00Z"
+      },
+      {
+        "title": "Mamdani pays tribute to subway beating victim Jacky Liang at funeral",
+        "source": "The Washington Post",
+        "publishedAt": "2026-12-18T20:40:27Z"
       }
     ]
   },
@@ -546,7 +614,7 @@
       },
       {
         "date": "2026-12-18",
-        "close": 14.53
+        "close": 14.48
       }
     ],
     "dax": [
