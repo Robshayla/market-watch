@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T22:18:54Z",
+  "updatedAt": "2026-12-19T01:13:21Z",
   "delayNote": "Quotes delayed 15 min",
   "degraded": false,
   "provenance": [
@@ -375,7 +375,7 @@
       "change": -0.006,
       "changePct": -0.5591,
       "digits": 4,
-      "asOf": "2026-12-18T22:17:45Z"
+      "asOf": "2026-12-18T22:29:45Z"
     }
   },
   "headlines": {
@@ -403,6 +403,11 @@
     ],
     "walmart": [
       {
+        "title": "Kroger to hire former Walmart executive as chief merchant officer, WSJ reports",
+        "source": "Yahoo Finance",
+        "publishedAt": "2026-12-18T22:36:40Z"
+      },
+      {
         "title": "Senate Democrat Calls on Amazon, Walmart, Nike, Gap Inc. to Refund Tariffs to Consumers",
         "source": "Yahoo Finance",
         "publishedAt": "2026-12-18T13:38:28Z"
@@ -416,55 +421,50 @@
         "title": "Disney Names Former Walmart CEO Doug McMillon to Board",
         "source": "Bloomberg",
         "publishedAt": "2026-12-03T08:00:00Z"
-      },
-      {
-        "title": "Walmart hikes outlook as CEO tells CNBC retailer aims to keep prices low despite soaring fuel costs",
-        "source": "CNBC",
-        "publishedAt": "2026-11-19T08:00:00Z"
       }
     ],
     "nvidia": [
       {
-        "title": "Lutnick Points Fingers, Intensifies Pressure on Nvidia Over Chip Smuggling",
-        "source": "Bloomberg",
-        "publishedAt": "2026-12-18T21:03:09Z"
+        "title": "Howard Lutnick\u2019s Nvidia Chip Diversions",
+        "source": "WSJ",
+        "publishedAt": "2026-12-18T23:39:47Z"
       },
       {
-        "title": "EXCLUSIVE: DOJ tried to question Commerce official on role in Nvidia chip smuggling probe",
-        "source": "Reuters",
-        "publishedAt": "2026-12-18T20:50:42Z"
+        "title": "Howard Lutnick wants Nvidia to install the equivalent of GPS in its AI chips and shut them down if they reach China",
+        "source": "Fortune",
+        "publishedAt": "2026-12-18T22:33:00Z"
+      },
+      {
+        "title": "Nvidia\u2019s Board Tells Congress It Had to Bring Jensen Huang Back",
+        "source": "The New York Times",
+        "publishedAt": "2026-12-18T20:11:03Z"
       },
       {
         "title": "From AI euphoria to anxiety: Nvidia's turbulent 2026 in five charts",
         "source": "Reuters",
         "publishedAt": "2026-12-18T16:18:40Z"
-      },
-      {
-        "title": "Nvidia is making AI cloud providers police their customers\u2019 customers, documents show",
-        "source": "CNBC",
-        "publishedAt": "2026-12-18T13:21:41Z"
       }
     ],
     "top": [
       {
         "title": "U.S. life expectancy surpasses 79 years, setting record",
         "source": "The Washington Post",
-        "publishedAt": "2026-12-18T21:47:09Z"
+        "publishedAt": "2026-12-19T00:47:09Z"
       },
       {
-        "title": "D.C. sues to stop special meeting intended to rush Trump projects",
+        "title": "Soldier Accused of Betting on Maduro Capture Acquitted of Most Charges",
+        "source": "The New York Times",
+        "publishedAt": "2026-12-19T00:28:40Z"
+      },
+      {
+        "title": "Judge demands DOJ explain special Dec. 31 meeting on Trump\u2019s projects",
         "source": "The Washington Post",
-        "publishedAt": "2026-12-18T21:32:05Z"
+        "publishedAt": "2026-12-18T23:47:52Z"
       },
       {
-        "title": "Indiana appeals court overturns convictions and 130-year sentence in Delphi teen murders",
-        "source": "AP News",
-        "publishedAt": "2026-12-18T21:24:00Z"
-      },
-      {
-        "title": "Mamdani pays tribute to subway beating victim Jacky Liang at funeral",
+        "title": "Ethics panel refers Rep. Cory Mills to DOJ over mysterious payments after inquiry",
         "source": "The Washington Post",
-        "publishedAt": "2026-12-18T20:40:27Z"
+        "publishedAt": "2026-12-18T23:28:29Z"
       }
     ]
   },
@@ -549,10 +549,6 @@
       {
         "date": "2026-12-17",
         "close": 54.16
-      },
-      {
-        "date": "2026-12-18",
-        "close": 54.4
       }
     ],
     "bayry": [
@@ -673,10 +669,6 @@
       {
         "date": "2026-12-17",
         "close": 25175.5098
-      },
-      {
-        "date": "2026-12-18",
-        "close": 25464.8809
       }
     ]
   }
