@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T13:59:31Z",
+  "updatedAt": "2026-12-19T21:05:58Z",
   "delayNote": "Quotes delayed 15 min",
   "degraded": false,
   "provenance": [
@@ -35,7 +35,7 @@
         54.84,
         54.92,
         54.94,
-        55.16,
+        55.14,
         55.18,
         55.24,
         55.24,
@@ -259,10 +259,10 @@
       "asOf": "2026-12-18T21:00:01Z",
       "digits": 2,
       "sparkline": [
-        135.9914,
+        135.95,
         136.14,
         136.3356,
-        135.56,
+        135.57,
         135.52,
         135.76,
         135.51,
@@ -376,7 +376,7 @@
       "change": -0.0062,
       "changePct": -0.5778,
       "digits": 4,
-      "asOf": "2026-12-19T05:34:42Z"
+      "asOf": "2026-12-19T05:35:08Z"
     }
   },
   "headlines": {
@@ -387,19 +387,19 @@
         "publishedAt": "2026-12-18T14:38:54Z"
       },
       {
-        "title": "Alembic Pharma gets USFDA nod for generic version of Bayer's \u20ac745 million drug - CNBC TV18",
-        "source": "LinkedIn",
-        "publishedAt": "2026-12-18T12:32:58Z"
+        "title": "Bayer Signs Drug Accord With China\u2019s Ribo for Up to \u20ac1 Billion",
+        "source": "Bloomberg",
+        "publishedAt": "2026-12-16T08:16:31Z"
       },
       {
         "title": "China's Suzhou Ribo, Bayer sign $1.1 billion deal for heart-targeted RNA therapy",
         "source": "Reuters",
-        "publishedAt": "2026-12-16T16:44:39Z"
+        "publishedAt": "2026-12-16T00:48:33Z"
       },
       {
-        "title": "Bayer Signs Drug Accord With China\u2019s Ribo for Up to \u20ac1 Billion",
+        "title": "Bayer Says Gene-Edited Seeds Likely to Hit Market in Next Decade",
         "source": "Bloomberg",
-        "publishedAt": "2026-12-16T08:16:31Z"
+        "publishedAt": "2026-12-08T08:00:00Z"
       }
     ],
     "walmart": [
@@ -419,53 +419,53 @@
         "publishedAt": "2026-12-18T22:36:40Z"
       },
       {
-        "title": "Walmart is tapping creators to help it get a bigger slice of ad budgets",
-        "source": "Business Insider",
-        "publishedAt": "2026-12-17T13:00:00Z"
+        "title": "The Walmart Heiress Paying $13 Billion to Expand a Sports Empire",
+        "source": "WSJ",
+        "publishedAt": "2026-12-17T17:27:00Z"
       }
     ],
     "nvidia": [
       {
-        "title": "Howard Lutnick\u2019s Nvidia Chip Diversions",
-        "source": "WSJ",
-        "publishedAt": "2026-12-19T12:28:40Z"
+        "title": "Nvidia jumped almost 12%, its best day since Nov. 23, and the 16 largest U.S.-listed chipmakers added roughly $900 billion in market value. See link below \u2b07\ufe0f\n\n\ud83d\udcf8 Andrew Kelly, REUTERS",
+        "source": "Facebook",
+        "publishedAt": "2026-12-19T18:30:08Z"
       },
       {
-        "title": "Nvidia\u2019s Margin Beats Leaned on Provision Releases. In Three of Four Quarters It \u201cWould Have Missed the Midpoint,\u201d WSJ Says",
-        "source": "Yahoo Finance",
-        "publishedAt": "2026-12-19T11:39:17Z"
+        "title": "Nvidia is making AI cloud providers police their customers\u2019 customers, documents show",
+        "source": "CNBC",
+        "publishedAt": "2026-12-18T13:21:41Z"
       },
       {
-        "title": "EXCLUSIVE: DOJ tried to question Commerce official on role in Nvidia chip smuggling probe",
-        "source": "Reuters",
-        "publishedAt": "2026-12-19T00:21:18Z"
+        "title": "What\u2019s next for Nvidia after Lutnick\u2019s grilling in Congress",
+        "source": "CNBC",
+        "publishedAt": "2026-12-18T12:00:01Z"
       },
       {
-        "title": "From AI euphoria to anxiety: Nvidia's turbulent 2026 in five charts",
-        "source": "Reuters",
-        "publishedAt": "2026-12-18T16:18:40Z"
+        "title": "Why Nvidia's biggest bear is betting its stock will bounce back",
+        "source": "Business Insider",
+        "publishedAt": "2026-12-18T11:26:00Z"
       }
     ],
     "top": [
       {
-        "title": "Secret Supreme Court Memo Shows Battle With Justice Dept. Over Dobbs Leak Inquiry",
-        "source": "The New York Times",
-        "publishedAt": "2026-12-19T10:01:00Z"
+        "title": "Critics slam Flock plan to erase records that helped expose police abuse",
+        "source": "The Washington Post",
+        "publishedAt": "2026-12-19T20:22:16Z"
       },
       {
-        "title": "Judge forbids Trump administration from sending immigrants to Guant\u00e1namo Bay",
-        "source": "The Washington Post",
-        "publishedAt": "2026-12-19T07:06:28Z"
+        "title": "Top Democrat 'outraged' by US plan to ship $6bn in arms to Israel",
+        "source": "BBC",
+        "publishedAt": "2026-12-19T19:12:38Z"
       },
       {
-        "title": "Judge demands DOJ explain special Dec. 31 meeting on Trump\u2019s projects",
-        "source": "The Washington Post",
-        "publishedAt": "2026-12-19T06:15:36Z"
+        "title": "A massive storm threatens travel ahead of Christmas across the Eastern half of the US",
+        "source": "AP News",
+        "publishedAt": "2026-12-19T18:51:00Z"
       },
       {
-        "title": "Florida officials to revisit decision not to file charges in death of camper",
-        "source": "The Washington Post",
-        "publishedAt": "2026-12-19T06:01:21Z"
+        "title": "Rubio Targets Somali Refugees for Deportation",
+        "source": "WSJ",
+        "publishedAt": "2026-12-19T17:43:00Z"
       }
     ]
   },
