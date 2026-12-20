@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T21:05:58Z",
+  "updatedAt": "2026-12-20T14:15:16Z",
   "delayNote": "Quotes delayed 15 min",
   "degraded": false,
   "provenance": [
@@ -35,7 +35,7 @@
         54.84,
         54.92,
         54.94,
-        55.14,
+        55.16,
         55.18,
         55.24,
         55.24,
@@ -259,10 +259,10 @@
       "asOf": "2026-12-18T21:00:01Z",
       "digits": 2,
       "sparkline": [
-        135.95,
+        135.9914,
         136.14,
         136.3356,
-        135.57,
+        135.56,
         135.52,
         135.76,
         135.51,
@@ -406,12 +406,7 @@
       {
         "title": "German Makeup Firm Bets on Walmart to Crack US Beauty Market",
         "source": "Bloomberg",
-        "publishedAt": "2026-12-19T06:15:26Z"
-      },
-      {
-        "title": "Form 4 Walmart Inc: John R. Furner (Director, President & CEO) For: 17 December",
-        "source": "Investing.com UK",
-        "publishedAt": "2026-12-19T04:06:00Z"
+        "publishedAt": "2026-12-19T06:00:00Z"
       },
       {
         "title": "Kroger to hire former Walmart executive as chief merchant officer, WSJ reports",
@@ -422,14 +417,14 @@
         "title": "The Walmart Heiress Paying $13 Billion to Expand a Sports Empire",
         "source": "WSJ",
         "publishedAt": "2026-12-17T17:27:00Z"
+      },
+      {
+        "title": "Disney Names Former Walmart CEO Doug McMillon to Board",
+        "source": "Bloomberg",
+        "publishedAt": "2026-12-03T08:00:00Z"
       }
     ],
     "nvidia": [
-      {
-        "title": "Nvidia jumped almost 12%, its best day since Nov. 23, and the 16 largest U.S.-listed chipmakers added roughly $900 billion in market value. See link below \u2b07\ufe0f\n\n\ud83d\udcf8 Andrew Kelly, REUTERS",
-        "source": "Facebook",
-        "publishedAt": "2026-12-19T18:30:08Z"
-      },
       {
         "title": "Nvidia is making AI cloud providers police their customers\u2019 customers, documents show",
         "source": "CNBC",
@@ -444,28 +439,33 @@
         "title": "Why Nvidia's biggest bear is betting its stock will bounce back",
         "source": "Business Insider",
         "publishedAt": "2026-12-18T11:26:00Z"
+      },
+      {
+        "title": "Did Bessent Let Slip Trump\u2019s Endgame For Nvidia Stock?",
+        "source": "Forbes",
+        "publishedAt": "2026-12-18T09:02:30Z"
       }
     ],
     "top": [
       {
-        "title": "Critics slam Flock plan to erase records that helped expose police abuse",
-        "source": "The Washington Post",
-        "publishedAt": "2026-12-19T20:22:16Z"
-      },
-      {
-        "title": "Top Democrat 'outraged' by US plan to ship $6bn in arms to Israel",
-        "source": "BBC",
-        "publishedAt": "2026-12-19T19:12:38Z"
-      },
-      {
-        "title": "A massive storm threatens travel ahead of Christmas across the Eastern half of the US",
+        "title": "Senate refuses to confirm Trump\u2019s nominee for critical watchdog agency",
         "source": "AP News",
-        "publishedAt": "2026-12-19T18:51:00Z"
+        "publishedAt": "2026-12-20T12:23:00Z"
       },
       {
-        "title": "Rubio Targets Somali Refugees for Deportation",
+        "title": "The Push for Americans to Buy Homes on Israel\u2019s Most Contested Land",
         "source": "WSJ",
-        "publishedAt": "2026-12-19T17:43:00Z"
+        "publishedAt": "2026-12-20T10:30:00Z"
+      },
+      {
+        "title": "The MAGA Bubble on the Beach, Where Trumpism Lives On",
+        "source": "The New York Times",
+        "publishedAt": "2026-12-20T10:01:23Z"
+      },
+      {
+        "title": "How Black Voters Drove Astonishing Wins in the South",
+        "source": "The New York Times",
+        "publishedAt": "2026-12-20T10:00:50Z"
       }
     ]
   },
