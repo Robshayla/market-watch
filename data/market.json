@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T14:15:16Z",
+  "updatedAt": "2026-12-20T21:22:52Z",
   "delayNote": "Quotes delayed 15 min",
   "degraded": false,
   "provenance": [
@@ -414,69 +414,62 @@
         "publishedAt": "2026-12-18T22:36:40Z"
       },
       {
-        "title": "The Walmart Heiress Paying $13 Billion to Expand a Sports Empire",
-        "source": "WSJ",
-        "publishedAt": "2026-12-17T17:27:00Z"
-      },
-      {
         "title": "Disney Names Former Walmart CEO Doug McMillon to Board",
         "source": "Bloomberg",
         "publishedAt": "2026-12-03T08:00:00Z"
+      },
+      {
+        "title": "Walmart hikes outlook as CEO tells CNBC retailer aims to keep prices low despite soaring fuel costs",
+        "source": "CNBC",
+        "publishedAt": "2026-11-19T08:00:00Z"
       }
     ],
     "nvidia": [
       {
-        "title": "Nvidia is making AI cloud providers police their customers\u2019 customers, documents show",
+        "title": "US Senate passes export-control legislation amid Nvidia concerns",
+        "source": "Reuters",
+        "publishedAt": "2026-12-20T19:57:59Z"
+      },
+      {
+        "title": "Congress rushes to tighten AI export controls in aftermath of Nvidia investigations",
+        "source": "AP News",
+        "publishedAt": "2026-12-20T19:53:00Z"
+      },
+      {
+        "title": "Nvidia to help develop research centre with Israel's Sheba medical center",
+        "source": "Reuters",
+        "publishedAt": "2026-12-20T18:34:09Z"
+      },
+      {
+        "title": "Senate approves AI chip export control bills amid Nvidia scandal, sends to House",
         "source": "CNBC",
-        "publishedAt": "2026-12-18T13:21:41Z"
-      },
-      {
-        "title": "What\u2019s next for Nvidia after Lutnick\u2019s grilling in Congress",
-        "source": "CNBC",
-        "publishedAt": "2026-12-18T12:00:01Z"
-      },
-      {
-        "title": "Why Nvidia's biggest bear is betting its stock will bounce back",
-        "source": "Business Insider",
-        "publishedAt": "2026-12-18T11:26:00Z"
-      },
-      {
-        "title": "Did Bessent Let Slip Trump\u2019s Endgame For Nvidia Stock?",
-        "source": "Forbes",
-        "publishedAt": "2026-12-18T09:02:30Z"
+        "publishedAt": "2026-12-20T17:39:54Z"
       }
     ],
     "top": [
       {
-        "title": "Senate refuses to confirm Trump\u2019s nominee for critical watchdog agency",
+        "title": "South Africa\u2019s U.S. Ambassador Dismisses Trump\u2019s White Genocide Claims as \u2018Nonsense\u2019",
+        "source": "The New York Times",
+        "publishedAt": "2026-12-20T18:55:42Z"
+      },
+      {
+        "title": "Senate declines to vote on Trump nominee who stirred controversy over pregnancy rights",
         "source": "AP News",
-        "publishedAt": "2026-12-20T12:23:00Z"
+        "publishedAt": "2026-12-20T18:52:00Z"
       },
       {
-        "title": "The Push for Americans to Buy Homes on Israel\u2019s Most Contested Land",
-        "source": "WSJ",
-        "publishedAt": "2026-12-20T10:30:00Z"
+        "title": "US defense spending bill stalls in Senate, leaving it for Democratic-controlled Congress",
+        "source": "Reuters",
+        "publishedAt": "2026-12-20T18:43:18Z"
       },
       {
-        "title": "The MAGA Bubble on the Beach, Where Trumpism Lives On",
-        "source": "The New York Times",
-        "publishedAt": "2026-12-20T10:01:23Z"
-      },
-      {
-        "title": "How Black Voters Drove Astonishing Wins in the South",
-        "source": "The New York Times",
-        "publishedAt": "2026-12-20T10:00:50Z"
+        "title": "Senate confirms more than 100 Trump nominees in one of the Republican majority's final acts",
+        "source": "AP News",
+        "publishedAt": "2026-12-20T17:57:00Z"
       }
     ]
   },
   "releases": [
-    {
-      "eventId": "bayer-q3-2026",
-      "title": "Bayer Q3 2026 Earnings Call Is Live",
-      "source": "TradingView",
-      "publishedAt": "2026-11-03T08:00:00Z",
-      "release": true
-    },
     {
       "eventId": "bayer-q3-2026",
       "title": "Earnings call transcript: Bayer Q3 2026 beats outlook, shares jump 7%",
