@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-21T16:39:16Z",
+  "updatedAt": "2026-12-21T23:17:31Z",
   "delayNote": "Quotes delayed 15 min",
   "degraded": false,
   "provenance": [
     "nasdaq check skipped",
-    "ECB reference 1.0707 on 2026-12-21 vs Yahoo spot 1.0702",
-    "Bayer ADR ratio check 4.01 ordinary shares"
+    "ECB reference 1.0707 on 2026-12-21 vs Yahoo spot 1.0707",
+    "Bayer ADR ratio check 4.00 ordinary shares"
   ],
   "quotes": {
     "bayn": {
@@ -15,11 +15,11 @@
       "venue": "Frankfurt",
       "currency": "EUR",
       "session": "xetra",
-      "price": 54.4,
+      "price": 54.6,
       "previousClose": 54.4,
-      "change": 0.0,
-      "changePct": 0.0,
-      "asOf": "2026-12-21T16:22:32Z",
+      "change": 0.2,
+      "changePct": 0.3676,
+      "asOf": "2026-12-21T16:37:18Z",
       "digits": 2,
       "sparkline": [
         54.38,
@@ -45,7 +45,7 @@
         53.78,
         53.82,
         53.84,
-        53.78,
+        53.98,
         53.96,
         54.0,
         54.02,
@@ -57,52 +57,52 @@
         54.04,
         54.04,
         54.08,
-        54.04,
+        54.02,
         54.06,
         54.06,
         54.08,
-        54.1,
+        54.18,
         54.22,
+        54.16,
         54.16,
         54.18,
         54.16,
         54.16,
-        54.16,
-        54.12,
         54.02,
+        54.08,
         54.22,
         54.18,
-        54.16,
         54.2,
+        54.06,
         54.1,
         54.16,
-        54.18,
         54.08,
+        54.06,
         54.04,
-        54.0,
         54.0,
         54.06,
+        54.06,
         54.08,
-        54.1,
         53.96,
         53.96,
-        54.04,
+        53.9,
         54.04,
         54.1,
         54.1,
-        54.16,
+        54.12,
         54.16,
         54.2,
         54.26,
-        54.32,
         54.38,
+        54.32,
         54.4,
         54.4,
         54.42,
         54.42,
         54.34,
         54.32,
-        54.4
+        54.38,
+        54.6
       ],
       "sessionDate": "2026-12-21"
     },
@@ -113,11 +113,11 @@
       "venue": "OTC",
       "currency": "USD",
       "session": "us",
-      "price": 14.53,
+      "price": 14.6,
       "previousClose": 14.48,
-      "change": 0.05,
-      "changePct": 0.3453,
-      "asOf": "2026-12-21T16:17:23Z",
+      "change": 0.12,
+      "changePct": 0.8287,
+      "asOf": "2026-12-21T20:55:09Z",
       "digits": 2,
       "sparkline": [
         14.48,
@@ -130,7 +130,31 @@
         14.57,
         14.57,
         14.57,
-        14.53
+        14.53,
+        14.58,
+        14.58,
+        14.58,
+        14.59,
+        14.59,
+        14.6,
+        14.6,
+        14.61,
+        14.61,
+        14.61,
+        14.61,
+        14.61,
+        14.61,
+        14.61,
+        14.61,
+        14.62,
+        14.61,
+        14.6,
+        14.6,
+        14.6,
+        14.6,
+        14.6,
+        14.6,
+        14.6
       ],
       "sessionDate": "2026-12-21"
     },
@@ -141,11 +165,11 @@
       "venue": "NASDAQ",
       "currency": "USD",
       "session": "us",
-      "price": 120.81,
+      "price": 121.66,
       "previousClose": 121.78,
-      "change": -0.97,
-      "changePct": -0.7965,
-      "asOf": "2026-12-21T16:37:40Z",
+      "change": -0.12,
+      "changePct": -0.0985,
+      "asOf": "2026-12-21T21:00:01Z",
       "digits": 2,
       "sparkline": [
         120.75,
@@ -173,8 +197,60 @@
         120.67,
         120.73,
         120.76,
-        120.77,
-        120.81
+        120.75,
+        120.66,
+        120.629,
+        120.6301,
+        120.56,
+        120.87,
+        120.8011,
+        120.79,
+        120.88,
+        120.91,
+        120.92,
+        120.905,
+        120.95,
+        120.795,
+        120.76,
+        120.86,
+        120.87,
+        120.99,
+        120.92,
+        120.98,
+        121.02,
+        121.09,
+        121.08,
+        121.26,
+        121.16,
+        121.225,
+        121.29,
+        121.355,
+        121.345,
+        121.54,
+        121.5461,
+        121.6401,
+        121.775,
+        121.7,
+        121.8478,
+        121.92,
+        122.015,
+        122.07,
+        122.15,
+        122.04,
+        122.03,
+        121.97,
+        122.07,
+        122.01,
+        122.04,
+        121.955,
+        121.85,
+        121.83,
+        121.83,
+        121.78,
+        121.75,
+        121.75,
+        121.6,
+        121.66
       ],
       "sessionDate": "2026-12-21"
     },
@@ -185,11 +261,11 @@
       "venue": "NASDAQ",
       "currency": "USD",
       "session": "us",
-      "price": 141.56,
+      "price": 141.44,
       "previousClose": 141.22,
-      "change": 0.34,
-      "changePct": 0.2408,
-      "asOf": "2026-12-21T16:39:03Z",
+      "change": 0.22,
+      "changePct": 0.1558,
+      "asOf": "2026-12-21T21:00:00Z",
       "digits": 2,
       "sparkline": [
         144.27,
@@ -217,8 +293,60 @@
         141.4298,
         141.615,
         141.27,
-        141.565,
-        141.565
+        141.728,
+        141.41,
+        141.6,
+        141.465,
+        141.48,
+        141.815,
+        141.595,
+        141.175,
+        141.23,
+        141.4,
+        141.49,
+        141.525,
+        141.845,
+        141.9799,
+        142.0748,
+        142.11,
+        142.02,
+        142.02,
+        142.0097,
+        141.935,
+        141.93,
+        142.08,
+        141.84,
+        141.8301,
+        141.66,
+        141.815,
+        141.635,
+        141.5291,
+        141.485,
+        141.135,
+        141.2105,
+        140.9699,
+        141.095,
+        140.84,
+        140.67,
+        140.95,
+        140.3,
+        140.415,
+        140.645,
+        140.7901,
+        140.62,
+        140.5399,
+        141.02,
+        141.03,
+        141.115,
+        141.295,
+        141.16,
+        140.8564,
+        141.035,
+        141.38,
+        141.05,
+        140.38,
+        141.475,
+        141.44
       ],
       "sessionDate": "2026-12-21"
     }
@@ -227,38 +355,38 @@
     "sp500": {
       "symbol": "^GSPC",
       "name": "S&P 500",
-      "price": 7335.63,
-      "change": 34.3,
-      "changePct": 0.4698,
+      "price": 7349.16,
+      "change": 47.83,
+      "changePct": 0.6551,
       "digits": 2,
-      "asOf": "2026-12-21T16:39:02Z"
+      "asOf": "2026-12-21T21:43:54Z"
     },
     "dow": {
       "symbol": "^DJI",
       "name": "DOW",
-      "price": 49777.16,
-      "change": 202.53,
-      "changePct": 0.4085,
+      "price": 49799.83,
+      "change": 225.2,
+      "changePct": 0.4543,
       "digits": 2,
-      "asOf": "2026-12-21T16:39:03Z"
+      "asOf": "2026-12-21T21:43:59Z"
     },
     "dax": {
       "symbol": "^GDAXI",
       "name": "DAX",
-      "price": 25782.36,
-      "change": 317.48,
-      "changePct": 1.2467,
+      "price": 25786.97,
+      "change": 322.09,
+      "changePct": 1.2648,
       "digits": 2,
-      "asOf": "2026-12-21T16:24:03Z"
+      "asOf": "2026-12-21T17:00:00Z"
     },
     "eurusd": {
       "symbol": "EURUSD=X",
       "name": "EUR/USD",
-      "price": 1.0702,
-      "change": 0.0031,
-      "changePct": 0.2905,
+      "price": 1.0707,
+      "change": 0.0036,
+      "changePct": 0.3374,
       "digits": 4,
-      "asOf": "2026-12-21T16:38:11Z"
+      "asOf": "2026-12-21T23:15:09Z"
     }
   },
   "headlines": {
@@ -286,6 +414,16 @@
     ],
     "walmart": [
       {
+        "title": "Kroger taps ex-Walmart executive to run merchandising as CEO Greg Foran adds to his roster",
+        "source": "The Business Journals",
+        "publishedAt": "2026-12-21T17:51:00Z"
+      },
+      {
+        "title": "FCL-X Fire & Safety Inc. Expands E-Commerce Distribution to Walmart Marketplace for Lithium-Ion Battery Fire Extinguishers (TSXV:FCLX)",
+        "source": "Yahoo Finance",
+        "publishedAt": "2026-12-21T13:00:19Z"
+      },
+      {
         "title": "The Walmart Heiress Paying $13 Billion to Expand a Sports Empire",
         "source": "WSJ",
         "publishedAt": "2026-12-17T17:27:00Z"
@@ -294,60 +432,50 @@
         "title": "Disney Names Former Walmart CEO Doug McMillon to Board",
         "source": "Bloomberg",
         "publishedAt": "2026-12-03T08:00:00Z"
-      },
-      {
-        "title": "Walmart hikes outlook as CEO tells CNBC retailer aims to keep prices low despite soaring fuel costs",
-        "source": "CNBC",
-        "publishedAt": "2026-11-19T08:00:00Z"
-      },
-      {
-        "title": "Walmart raises its outlook for the year for the 3rd time after a solid quarter, fuled by e-commerce",
-        "source": "AP News",
-        "publishedAt": "2026-11-19T08:00:00Z"
       }
     ],
     "nvidia": [
       {
-        "title": "Nvidia\u2019s Political Problems Complicate a Drive to Make A.I. a Commodity",
-        "source": "The New York Times",
-        "publishedAt": "2026-12-21T15:54:44Z"
+        "title": "US Congress passes AI chip export restrictions in wake of Nvidia scandal",
+        "source": "BBC",
+        "publishedAt": "2026-12-21T22:52:24Z"
       },
       {
-        "title": "Nvidia's troubles spur shareholder push for boardroom changes",
-        "source": "Reuters",
-        "publishedAt": "2026-12-21T15:11:17Z"
+        "title": "AI Chip Curbs Passed by Congress in Backlash to Nvidia Scandal",
+        "source": "Bloomberg",
+        "publishedAt": "2026-12-21T22:51:55Z"
       },
       {
-        "title": "Top Democrats warn Nvidia\u2019s $13 billion deal could cement its AI dominance",
-        "source": "The Washington Post",
-        "publishedAt": "2026-12-21T14:31:52Z"
-      },
-      {
-        "title": "EU Officials Set to Review Nvidia\u2019s $13 Billion Hugging Face Deal",
+        "title": "House Votes 331-0 to Restrict Chip Exports After Nvidia Scandal",
         "source": "WSJ",
-        "publishedAt": "2026-12-21T13:36:00Z"
+        "publishedAt": "2026-12-21T22:44:00Z"
+      },
+      {
+        "title": "US Senator Warren urges DOJ scrutiny of Nvidia's $13 billion Hugging Face acquisition",
+        "source": "Reuters",
+        "publishedAt": "2026-12-21T21:54:06Z"
       }
     ],
     "top": [
       {
-        "title": "Inside Trump\u2019s rush to invest billions of taxpayer dollars in private companies",
+        "title": "Trump posts cartoon graveyard of Republican critics",
         "source": "The Washington Post",
-        "publishedAt": "2026-12-21T16:08:35Z"
+        "publishedAt": "2026-12-21T22:44:33Z"
       },
       {
-        "title": "Klobuchar to Appoint Rep. Kelly Morrison as Her Senate Replacement in Minnesota",
-        "source": "The New York Times",
-        "publishedAt": "2026-12-21T14:59:32Z"
+        "title": "Former Trump aide tests if online popularity can support a presidential bid",
+        "source": "The Washington Post",
+        "publishedAt": "2026-12-21T22:36:02Z"
       },
       {
-        "title": "US defense spending bill stalls in Senate, leaving it for Democratic-controlled Congress",
+        "title": "Iraq PM says drone hit vehicle after report of US strike targeting Iranians",
         "source": "Reuters",
-        "publishedAt": "2026-12-21T14:45:43Z"
+        "publishedAt": "2026-12-21T22:19:23Z"
       },
       {
-        "title": "How hostility toward Vance is affecting the GOP\u2019s debates",
-        "source": "The Washington Post",
-        "publishedAt": "2026-12-21T14:31:45Z"
+        "title": "Ron DeSantis Suspends Elected Prosecutor in Orlando for a Second Time",
+        "source": "The New York Times",
+        "publishedAt": "2026-12-21T20:45:19Z"
       }
     ]
   },
@@ -439,10 +567,6 @@
       {
         "date": "2026-12-18",
         "close": 54.4
-      },
-      {
-        "date": "2026-12-21",
-        "close": 54.4
       }
     ],
     "bayry": [
@@ -504,7 +628,7 @@
       },
       {
         "date": "2026-12-21",
-        "close": 14.58
+        "close": 14.6
       }
     ],
     "dax": [
@@ -563,10 +687,6 @@
       {
         "date": "2026-12-18",
         "close": 25464.8809
-      },
-      {
-        "date": "2026-12-21",
-        "close": 25780.8398
       }
     ]
   }
