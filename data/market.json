@@ -1,10 +1,10 @@
 {
-  "updatedAt": "2026-12-21T23:17:31Z",
+  "updatedAt": "2026-12-22T03:17:11Z",
   "delayNote": "Quotes delayed 15 min",
   "degraded": false,
   "provenance": [
     "nasdaq check skipped",
-    "ECB reference 1.0707 on 2026-12-21 vs Yahoo spot 1.0707",
+    "ECB reference 1.0707 on 2026-12-21 vs Yahoo spot 1.0691",
     "Bayer ADR ratio check 4.00 ordinary shares"
   ],
   "quotes": {
@@ -269,7 +269,7 @@
       "digits": 2,
       "sparkline": [
         144.27,
-        141.75,
+        141.7559,
         141.955,
         141.055,
         141.26,
@@ -299,7 +299,7 @@
         141.465,
         141.48,
         141.815,
-        141.595,
+        141.6,
         141.175,
         141.23,
         141.4,
@@ -337,12 +337,12 @@
         140.5399,
         141.02,
         141.03,
-        141.115,
+        141.1164,
         141.295,
         141.16,
         140.8564,
         141.035,
-        141.38,
+        141.375,
         141.05,
         140.38,
         141.475,
@@ -382,11 +382,11 @@
     "eurusd": {
       "symbol": "EURUSD=X",
       "name": "EUR/USD",
-      "price": 1.0707,
-      "change": 0.0036,
-      "changePct": 0.3374,
+      "price": 1.0691,
+      "change": -0.0018,
+      "changePct": -0.1681,
       "digits": 4,
-      "asOf": "2026-12-21T23:15:09Z"
+      "asOf": "2026-12-22T03:16:08Z"
     }
   },
   "headlines": {
@@ -424,21 +424,26 @@
         "publishedAt": "2026-12-21T13:00:19Z"
       },
       {
-        "title": "The Walmart Heiress Paying $13 Billion to Expand a Sports Empire",
-        "source": "WSJ",
-        "publishedAt": "2026-12-17T17:27:00Z"
-      },
-      {
         "title": "Disney Names Former Walmart CEO Doug McMillon to Board",
         "source": "Bloomberg",
         "publishedAt": "2026-12-03T08:00:00Z"
+      },
+      {
+        "title": "Walmart hikes outlook as CEO tells CNBC retailer aims to keep prices low despite soaring fuel costs",
+        "source": "CNBC",
+        "publishedAt": "2026-11-19T08:00:00Z"
       }
     ],
     "nvidia": [
       {
+        "title": "Chinese regulator to penalise fintech company over how it disclosed Nvidia chip purchase",
+        "source": "Reuters",
+        "publishedAt": "2026-12-22T02:05:22Z"
+      },
+      {
         "title": "US Congress passes AI chip export restrictions in wake of Nvidia scandal",
         "source": "BBC",
-        "publishedAt": "2026-12-21T22:52:24Z"
+        "publishedAt": "2026-12-22T01:35:15Z"
       },
       {
         "title": "AI Chip Curbs Passed by Congress in Backlash to Nvidia Scandal",
@@ -449,33 +454,28 @@
         "title": "House Votes 331-0 to Restrict Chip Exports After Nvidia Scandal",
         "source": "WSJ",
         "publishedAt": "2026-12-21T22:44:00Z"
-      },
-      {
-        "title": "US Senator Warren urges DOJ scrutiny of Nvidia's $13 billion Hugging Face acquisition",
-        "source": "Reuters",
-        "publishedAt": "2026-12-21T21:54:06Z"
       }
     ],
     "top": [
       {
-        "title": "Trump posts cartoon graveyard of Republican critics",
+        "title": "Trump administration signs deal to sell Red Cross headquarters to president\u2019s library foundation",
         "source": "The Washington Post",
-        "publishedAt": "2026-12-21T22:44:33Z"
+        "publishedAt": "2026-12-22T03:01:12Z"
       },
       {
-        "title": "Former Trump aide tests if online popularity can support a presidential bid",
+        "title": "Ex-Olympian arrested at Reflecting Pool prepares to sue Trump administration",
         "source": "The Washington Post",
-        "publishedAt": "2026-12-21T22:36:02Z"
+        "publishedAt": "2026-12-22T02:58:12Z"
       },
       {
-        "title": "Iraq PM says drone hit vehicle after report of US strike targeting Iranians",
-        "source": "Reuters",
-        "publishedAt": "2026-12-21T22:19:23Z"
+        "title": "Top Democrat says a US invasion of Cuba would be an 'invitation to disaster'",
+        "source": "BBC",
+        "publishedAt": "2026-12-22T01:42:32Z"
       },
       {
-        "title": "Ron DeSantis Suspends Elected Prosecutor in Orlando for a Second Time",
+        "title": "President Trump Watched John McEntee\u2019s Speech At Turning Point. Then He Called Him.",
         "source": "The New York Times",
-        "publishedAt": "2026-12-21T20:45:19Z"
+        "publishedAt": "2026-12-22T01:26:43Z"
       }
     ]
   },
@@ -687,6 +687,10 @@
       {
         "date": "2026-12-18",
         "close": 25464.8809
+      },
+      {
+        "date": "2026-12-21",
+        "close": 25786.9707
       }
     ]
   }
