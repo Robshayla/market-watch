@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-22T20:42:32Z",
+  "updatedAt": "2026-12-23T00:48:12Z",
   "delayNote": "Quotes delayed 15 min",
   "degraded": false,
   "provenance": [
     "nasdaq check skipped",
     "ECB reference 1.0690 on 2026-12-22 vs Yahoo spot 1.0704",
-    "Bayer ADR ratio check 4.00 ordinary shares"
+    "Bayer ADR ratio check 4.07 ordinary shares"
   ],
   "quotes": {
     "bayn": {
@@ -113,11 +113,11 @@
       "venue": "OTC",
       "currency": "USD",
       "session": "us",
-      "price": 14.85,
+      "price": 14.59,
       "previousClose": 14.5,
-      "change": 0.35,
-      "changePct": 2.4138,
-      "asOf": "2026-12-22T20:22:21Z",
+      "change": 0.09,
+      "changePct": 0.6207,
+      "asOf": "2026-12-21T21:00:00Z",
       "digits": 2,
       "sparkline": [
         14.91,
@@ -157,7 +157,11 @@
         14.84,
         14.84,
         14.84,
-        14.85
+        14.85,
+        14.85,
+        14.85,
+        14.85,
+        14.59
       ],
       "sessionDate": "2026-12-22"
     },
@@ -168,11 +172,11 @@
       "venue": "NASDAQ",
       "currency": "USD",
       "session": "us",
-      "price": 122.69,
+      "price": 122.94,
       "previousClose": 121.66,
-      "change": 1.03,
-      "changePct": 0.8466,
-      "asOf": "2026-12-22T20:40:53Z",
+      "change": 1.28,
+      "changePct": 1.0521,
+      "asOf": "2026-12-22T21:00:01Z",
       "digits": 2,
       "sparkline": [
         122.64,
@@ -249,7 +253,10 @@
         122.625,
         122.6225,
         122.6599,
-        122.69
+        122.765,
+        122.91,
+        122.82,
+        122.93
       ],
       "sessionDate": "2026-12-22"
     },
@@ -260,11 +267,11 @@
       "venue": "NASDAQ",
       "currency": "USD",
       "session": "us",
-      "price": 134.79,
+      "price": 134.93,
       "previousClose": 141.44,
-      "change": -6.65,
-      "changePct": -4.7016,
-      "asOf": "2026-12-22T20:42:17Z",
+      "change": -6.51,
+      "changePct": -4.6027,
+      "asOf": "2026-12-22T21:00:00Z",
       "digits": 2,
       "sparkline": [
         135.025,
@@ -341,8 +348,10 @@
         135.055,
         135.081,
         134.805,
-        134.895,
-        134.795
+        134.875,
+        135.1,
+        134.775,
+        134.91
       ],
       "sessionDate": "2026-12-22"
     }
@@ -351,20 +360,20 @@
     "sp500": {
       "symbol": "^GSPC",
       "name": "S&P 500",
-      "price": 7312.12,
-      "change": -37.04,
-      "changePct": -0.504,
+      "price": 7349.16,
+      "change": 47.83,
+      "changePct": 0.6551,
       "digits": 2,
-      "asOf": "2026-12-22T20:42:17Z"
+      "asOf": "2026-12-21T21:00:00Z"
     },
     "dow": {
       "symbol": "^DJI",
       "name": "DOW",
-      "price": 49784.07,
-      "change": -15.76,
-      "changePct": -0.0316,
+      "price": 49799.8,
+      "change": 225.2,
+      "changePct": 0.4543,
       "digits": 2,
-      "asOf": "2026-12-22T20:42:17Z"
+      "asOf": "2026-12-21T21:00:00Z"
     },
     "dax": {
       "symbol": "^GDAXI",
@@ -379,14 +388,19 @@
       "symbol": "EURUSD=X",
       "name": "EUR/USD",
       "price": 1.0704,
-      "change": -0.0005,
-      "changePct": -0.0467,
+      "change": -0.0001,
+      "changePct": -0.0093,
       "digits": 4,
-      "asOf": "2026-12-22T20:42:10Z"
+      "asOf": "2026-12-23T00:47:10Z"
     }
   },
   "headlines": {
     "bayer": [
+      {
+        "title": "Trump administration backs antitrust challenge to Bayer's corn seed practices",
+        "source": "Reuters",
+        "publishedAt": "2026-12-22T23:28:22Z"
+      },
       {
         "title": "Fierce Pharma Asia\u2014Takeda\u2019s refocus; Eisai\u2019s new CEO; Bayer\u2019s $1B siRNA deal",
         "source": "Fierce Pharma",
@@ -401,11 +415,6 @@
         "title": "Bayer Says Gene-Edited Seeds Likely to Hit Market in Next Decade",
         "source": "Bloomberg",
         "publishedAt": "2026-12-08T08:00:00Z"
-      },
-      {
-        "title": "Fierce Pharma Asia\u2014Ivonescimab\u2019s landmark win; Bayer\u2019s $3.3B Hansoh ADC deal; Ono\u2019s Alzheimer\u2019s flop",
-        "source": "Fierce Pharma",
-        "publishedAt": "2026-12-04T08:00:00Z"
       }
     ],
     "walmart": [
@@ -420,58 +429,58 @@
         "publishedAt": "2026-12-21T17:51:00Z"
       },
       {
-        "title": "The Walmart Heiress Paying $13 Billion to Expand a Sports Empire",
-        "source": "WSJ",
-        "publishedAt": "2026-12-17T17:27:00Z"
-      },
-      {
         "title": "Disney Names Former Walmart CEO Doug McMillon to Board",
         "source": "Bloomberg",
         "publishedAt": "2026-12-03T08:00:00Z"
+      },
+      {
+        "title": "Walmart hikes outlook as CEO tells CNBC retailer aims to keep prices low despite soaring fuel costs",
+        "source": "CNBC",
+        "publishedAt": "2026-11-19T08:00:00Z"
       }
     ],
     "nvidia": [
       {
-        "title": "Chinese regulator to penalise fintech company over how it disclosed Nvidia chip purchase",
+        "title": "China\u2019s Scrappy AI Industry Rewires for a World Without Nvidia Chips",
+        "source": "Bloomberg",
+        "publishedAt": "2026-12-22T22:00:00Z"
+      },
+      {
+        "title": "S&P 500, Nasdaq end lower on chip-export curbs, Nvidia downgrade",
         "source": "Reuters",
-        "publishedAt": "2026-12-22T20:09:09Z"
+        "publishedAt": "2026-12-22T21:27:42Z"
       },
       {
-        "title": "Nvidia Downgrade, Chip-Trade Restrictions Weigh on Tech Stocks",
-        "source": "WSJ",
-        "publishedAt": "2026-12-22T19:45:00Z"
+        "title": "What To Watch Before Buying Nvidia Stock In 2027",
+        "source": "Forbes",
+        "publishedAt": "2026-12-22T21:16:08Z"
       },
       {
-        "title": "Drops for Nvidia and other chip stocks threaten Wall Street\u2019s 4-day winning streak",
-        "source": "AP News",
-        "publishedAt": "2026-12-22T19:42:00Z"
-      },
-      {
-        "title": "Nvidia forms interim team to keep firm running in a crisis, CEO Huang says",
+        "title": "S&P downgrades Nvidia by one notch amid governance concerns, export scrutiny",
         "source": "Reuters",
-        "publishedAt": "2026-12-22T19:35:37Z"
+        "publishedAt": "2026-12-22T21:15:11Z"
       }
     ],
     "top": [
       {
-        "title": "Severe storms threaten to snarl holiday travel as Seattle faces lingering power outages",
+        "title": "Former Kansas mayor, who isn't a US citizen and illegally voted, is pardoned by outgoing governor",
         "source": "AP News",
-        "publishedAt": "2026-12-22T18:19:00Z"
-      },
-      {
-        "title": "SantaCon Organizer Pleads Guilty to a Tax Crime. But the Party Goes On.",
-        "source": "The New York Times",
-        "publishedAt": "2026-12-22T18:12:46Z"
-      },
-      {
-        "title": "AI firms seek to shape US rules before Democrats take control of Congress",
-        "source": "Reuters",
-        "publishedAt": "2026-12-22T18:10:15Z"
+        "publishedAt": "2026-12-22T21:40:00Z"
       },
       {
         "title": "U.S. Ramps Up Planning for Possible Strikes on Cuba",
         "source": "The New York Times",
-        "publishedAt": "2026-12-22T17:45:24Z"
+        "publishedAt": "2026-12-22T21:33:57Z"
+      },
+      {
+        "title": "Trump says his library foundation is buying Red Cross headquarters, a deal Democrats call corrupt",
+        "source": "AP News",
+        "publishedAt": "2026-12-22T21:19:00Z"
+      },
+      {
+        "title": "Corey Lewandowski Under Scrutiny for Showing D.H.S. Badge at Hotel After Leaving Government",
+        "source": "The New York Times",
+        "publishedAt": "2026-12-22T20:26:27Z"
       }
     ]
   },
@@ -563,10 +572,6 @@
       {
         "date": "2026-12-21",
         "close": 54.6
-      },
-      {
-        "date": "2026-12-22",
-        "close": 55.44
       }
     ],
     "bayry": [
@@ -625,10 +630,6 @@
       {
         "date": "2026-12-21",
         "close": 14.59
-      },
-      {
-        "date": "2026-12-22",
-        "close": 14.85
       }
     ],
     "dax": [
@@ -687,10 +688,6 @@
       {
         "date": "2026-12-21",
         "close": 25786.9707
-      },
-      {
-        "date": "2026-12-22",
-        "close": 25939.9297
       }
     ]
   }
