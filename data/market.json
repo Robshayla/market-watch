@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-23T02:11:06Z",
+  "updatedAt": "2026-12-23T14:40:30Z",
   "delayNote": "Quotes delayed 15 min",
   "degraded": false,
   "provenance": [
     "nasdaq check skipped",
-    "ECB reference 1.0690 on 2026-12-22 vs Yahoo spot 1.0700",
-    "Bayer ADR ratio check 4.07 ordinary shares"
+    "ECB reference 1.0690 on 2026-12-22 vs Yahoo spot 1.0672",
+    "Bayer ADR ratio check 4.09 ordinary shares"
   ],
   "quotes": {
     "bayn": {
@@ -15,96 +15,93 @@
       "venue": "Frankfurt",
       "currency": "EUR",
       "session": "xetra",
-      "price": 55.44,
-      "previousClose": 54.6,
-      "change": 0.84,
-      "changePct": 1.5385,
-      "asOf": "2026-12-22T16:36:42Z",
+      "price": 55.94,
+      "previousClose": 55.44,
+      "change": 0.5,
+      "changePct": 0.9019,
+      "asOf": "2026-12-23T14:23:07Z",
       "digits": 2,
       "sparkline": [
-        55.36,
+        55.48,
+        55.7,
+        55.66,
+        55.62,
+        55.7,
+        55.58,
+        55.68,
+        55.58,
+        55.58,
+        55.6,
+        55.64,
+        55.66,
+        55.68,
+        55.7,
+        55.76,
+        55.82,
+        55.82,
+        55.82,
+        55.76,
+        55.76,
+        55.82,
+        55.82,
+        55.84,
+        55.82,
+        55.9,
         55.92,
-        56.04,
+        55.92,
         55.94,
         55.96,
-        55.94,
-        56.06,
-        56.12,
-        56.14,
-        56.08,
-        55.92,
-        55.98,
-        55.92,
-        55.92,
-        55.82,
-        55.82,
-        55.78,
+        55.88,
         55.86,
-        55.8,
-        55.7,
-        55.64,
-        55.58,
-        55.62,
-        55.66,
-        55.76,
+        55.86,
         55.82,
+        55.88,
+        55.84,
         55.76,
+        55.78,
+        55.82,
+        55.88,
+        55.84,
+        55.9,
+        55.88,
+        55.96,
+        55.96,
+        56.0,
+        56.02,
+        55.98,
+        55.94,
+        55.94,
+        56.0,
+        55.94,
+        55.94,
+        55.98,
+        55.94,
+        55.94,
+        55.88,
+        55.9,
+        55.92,
+        55.88,
+        55.92,
+        55.9,
+        55.92,
+        55.84,
+        55.8,
+        55.76,
+        55.78,
+        55.78,
+        55.78,
         55.76,
         55.8,
         55.82,
-        55.74,
-        55.76,
-        55.76,
         55.8,
-        55.78,
-        55.76,
-        55.72,
-        55.76,
-        55.78,
-        55.76,
-        55.76,
-        55.78,
-        55.74,
-        55.66,
-        55.7,
-        55.7,
-        55.74,
-        55.64,
-        55.5,
-        55.54,
-        55.64,
-        55.72,
-        55.68,
-        55.76,
-        55.56,
-        55.6,
-        55.68,
-        55.74,
-        55.76,
-        55.6,
-        55.68,
-        55.59,
-        55.5,
-        55.56,
-        55.54,
-        55.48,
-        55.42,
-        55.5,
-        55.5,
-        55.58,
-        55.46,
-        55.44,
-        55.34,
-        55.3,
-        55.34,
-        55.4,
-        55.34,
-        55.24,
-        55.22,
-        55.14,
-        55.44
+        55.86,
+        55.86,
+        55.88,
+        55.84,
+        55.94,
+        55.94
       ],
-      "sessionDate": "2026-12-22"
+      "sessionDate": "2026-12-23"
     },
     "bayry": {
       "symbol": "BAYRY",
@@ -120,50 +117,43 @@
       "asOf": "2026-12-21T21:00:00Z",
       "digits": 2,
       "sparkline": [
-        14.91,
-        14.88,
-        14.88,
-        14.86,
-        14.82,
-        14.85,
-        14.87,
-        14.85,
-        14.83,
-        14.81,
-        14.8,
-        14.8,
-        14.81,
-        14.8,
-        14.76,
-        14.75,
-        14.73,
-        14.75,
-        14.79,
-        14.78,
-        14.79,
-        14.78,
-        14.78,
-        14.78,
-        14.79,
-        14.8,
-        14.81,
-        14.82,
-        14.83,
-        14.81,
-        14.81,
-        14.81,
-        14.83,
-        14.83,
-        14.84,
-        14.84,
-        14.84,
-        14.85,
-        14.85,
-        14.85,
-        14.85,
-        14.59
+        14.48,
+        14.47,
+        14.45,
+        14.5,
+        14.54,
+        14.51,
+        14.55,
+        14.57,
+        14.57,
+        14.57,
+        14.53,
+        14.58,
+        14.58,
+        14.58,
+        14.59,
+        14.59,
+        14.6,
+        14.6,
+        14.61,
+        14.61,
+        14.61,
+        14.61,
+        14.61,
+        14.61,
+        14.61,
+        14.61,
+        14.62,
+        14.61,
+        14.6,
+        14.6,
+        14.6,
+        14.6,
+        14.6,
+        14.6,
+        14.6
       ],
-      "sessionDate": "2026-12-22"
+      "sessionDate": "2026-12-21"
     },
     "wmt": {
       "symbol": "WMT",
@@ -172,11 +162,11 @@
       "venue": "NASDAQ",
       "currency": "USD",
       "session": "us",
-      "price": 122.94,
-      "previousClose": 121.66,
-      "change": 1.28,
-      "changePct": 1.0521,
-      "asOf": "2026-12-22T21:00:01Z",
+      "price": 123.07,
+      "previousClose": 122.94,
+      "change": 0.13,
+      "changePct": 0.1057,
+      "asOf": "2026-12-23T14:38:46Z",
       "digits": 2,
       "sparkline": [
         122.64,
@@ -256,7 +246,8 @@
         122.765,
         122.91,
         122.82,
-        122.93
+        122.93,
+        123.07
       ],
       "sessionDate": "2026-12-22"
     },
@@ -267,11 +258,11 @@
       "venue": "NASDAQ",
       "currency": "USD",
       "session": "us",
-      "price": 134.93,
-      "previousClose": 141.44,
-      "change": -6.51,
-      "changePct": -4.6027,
-      "asOf": "2026-12-22T21:00:00Z",
+      "price": 135.03,
+      "previousClose": 134.93,
+      "change": 0.1,
+      "changePct": 0.0741,
+      "asOf": "2026-12-23T14:40:14Z",
       "digits": 2,
       "sparkline": [
         135.025,
@@ -351,7 +342,8 @@
         134.875,
         135.1,
         134.775,
-        134.91
+        134.91,
+        135.03
       ],
       "sessionDate": "2026-12-22"
     }
@@ -360,38 +352,38 @@
     "sp500": {
       "symbol": "^GSPC",
       "name": "S&P 500",
-      "price": 7318.07,
-      "change": 16.74,
-      "changePct": 0.2293,
+      "price": 7323.01,
+      "change": 4.94,
+      "changePct": 0.0675,
       "digits": 2,
-      "asOf": "2026-12-22T21:36:55Z"
+      "asOf": "2026-12-23T14:40:13Z"
     },
     "dow": {
       "symbol": "^DJI",
       "name": "DOW",
-      "price": 49781.23,
-      "change": 206.63,
-      "changePct": 0.4168,
+      "price": 49918.46,
+      "change": 137.23,
+      "changePct": 0.2757,
       "digits": 2,
-      "asOf": "2026-12-22T21:37:04Z"
+      "asOf": "2026-12-23T14:40:14Z"
     },
     "dax": {
       "symbol": "^GDAXI",
       "name": "DAX",
-      "price": 25939.93,
-      "change": 475.03,
-      "changePct": 1.8654,
+      "price": 26332.17,
+      "change": 392.24,
+      "changePct": 1.5121,
       "digits": 2,
-      "asOf": "2026-12-22T17:00:00Z"
+      "asOf": "2026-12-23T14:25:14Z"
     },
     "eurusd": {
       "symbol": "EURUSD=X",
       "name": "EUR/USD",
-      "price": 1.07,
-      "change": -0.0005,
-      "changePct": -0.0467,
+      "price": 1.0672,
+      "change": -0.0033,
+      "changePct": -0.3083,
       "digits": 4,
-      "asOf": "2026-12-23T02:10:07Z"
+      "asOf": "2026-12-23T14:40:07Z"
     }
   },
   "headlines": {
@@ -429,58 +421,58 @@
         "publishedAt": "2026-12-21T17:51:00Z"
       },
       {
-        "title": "Disney Names Former Walmart CEO Doug McMillon to Board",
-        "source": "Bloomberg",
-        "publishedAt": "2026-12-03T08:00:00Z"
-      },
-      {
         "title": "Walmart hikes outlook as CEO tells CNBC retailer aims to keep prices low despite soaring fuel costs",
         "source": "CNBC",
+        "publishedAt": "2026-11-19T08:00:00Z"
+      },
+      {
+        "title": "Walmart raises its outlook for the year for the 3rd time after a solid quarter, fuled by e-commerce",
+        "source": "AP News",
         "publishedAt": "2026-11-19T08:00:00Z"
       }
     ],
     "nvidia": [
       {
-        "title": "S&P 500, Nasdaq end lower on chip-export curbs, Nvidia downgrade",
-        "source": "Reuters",
-        "publishedAt": "2026-12-23T00:22:05Z"
-      },
-      {
-        "title": "China\u2019s Scrappy AI Industry Rewires for a World Without Nvidia Chips",
-        "source": "Bloomberg",
-        "publishedAt": "2026-12-22T22:00:00Z"
-      },
-      {
-        "title": "S&P Lowers Nvidia\u2019s Credit Rating",
+        "title": "Nvidia Downgrade, Chip-Trade Restrictions Weigh on Tech Stocks",
         "source": "WSJ",
-        "publishedAt": "2026-12-22T21:45:00Z"
+        "publishedAt": "2026-12-23T11:28:22Z"
       },
       {
-        "title": "What To Watch Before Buying Nvidia Stock In 2027",
+        "title": "Nvidia salary data reveals a vice president of legal can make up to $661,250",
+        "source": "Business Insider",
+        "publishedAt": "2026-12-23T10:00:00Z"
+      },
+      {
+        "title": "Trump\u2019s Plan B For Nvidia Stock",
         "source": "Forbes",
-        "publishedAt": "2026-12-22T21:16:08Z"
+        "publishedAt": "2026-12-23T08:18:33Z"
+      },
+      {
+        "title": "Nvidia\u2019s $70 billion investment spree in 2026 deepens AI companies\u2019 reliance on chipmaker",
+        "source": "CNBC",
+        "publishedAt": "2026-12-23T06:00:01Z"
       }
     ],
     "top": [
       {
-        "title": "Federal Officials Investigate Maine Wreath Company After 3 Workers\u2019 Deaths",
-        "source": "The New York Times",
-        "publishedAt": "2026-12-22T23:31:22Z"
-      },
-      {
-        "title": "Judge Frees Woman Arrested by ICE in Struggle at Seattle Airport",
-        "source": "The New York Times",
-        "publishedAt": "2026-12-22T23:07:00Z"
-      },
-      {
-        "title": "Advocates file lawsuit challenging Trump administration\u2019s plan to deport Somali refugees",
+        "title": "Democrats who campaigned on affordability lay out 2027 plans on wages, childcare and housing",
         "source": "AP News",
-        "publishedAt": "2026-12-22T22:55:00Z"
+        "publishedAt": "2026-12-23T12:00:00Z"
       },
       {
-        "title": "Former Kansas mayor who illegally voted as a noncitizen is pardoned by the governor",
-        "source": "AP News",
-        "publishedAt": "2026-12-22T22:52:00Z"
+        "title": "The U.S. Takeover of Venezuela: Backroom Deals and Democracy Deferred",
+        "source": "The New York Times",
+        "publishedAt": "2026-12-23T11:00:21Z"
+      },
+      {
+        "title": "Former Oakland Mayor Sheng Thao Is Found Guilty of Corruption",
+        "source": "The New York Times",
+        "publishedAt": "2026-12-23T03:58:02Z"
+      },
+      {
+        "title": "Exclusive | Commerce Balked on Blacklisting Dozens of Firms Including Megaspeed",
+        "source": "WSJ",
+        "publishedAt": "2026-12-23T02:01:07Z"
       }
     ]
   },
@@ -517,10 +509,6 @@
   "releaseFigures": {},
   "dailyCloses": {
     "bayn": [
-      {
-        "date": "2026-12-02",
-        "close": 54.58
-      },
       {
         "date": "2026-12-03",
         "close": 54.58
@@ -572,13 +560,17 @@
       {
         "date": "2026-12-21",
         "close": 54.6
+      },
+      {
+        "date": "2026-12-22",
+        "close": 55.44
+      },
+      {
+        "date": "2026-12-23",
+        "close": 55.94
       }
     ],
     "bayry": [
-      {
-        "date": "2026-12-02",
-        "close": 14.8
-      },
       {
         "date": "2026-12-03",
         "close": 14.93
@@ -634,10 +626,6 @@
     ],
     "dax": [
       {
-        "date": "2026-12-02",
-        "close": 25801.2402
-      },
-      {
         "date": "2026-12-03",
         "close": 25812.6797
       },
@@ -688,6 +676,10 @@
       {
         "date": "2026-12-21",
         "close": 25786.9707
+      },
+      {
+        "date": "2026-12-23",
+        "close": 26335.3203
       }
     ]
   }
