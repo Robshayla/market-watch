@@ -1,10 +1,10 @@
 {
-  "updatedAt": "2026-12-23T00:48:12Z",
+  "updatedAt": "2026-12-23T02:11:06Z",
   "delayNote": "Quotes delayed 15 min",
   "degraded": false,
   "provenance": [
     "nasdaq check skipped",
-    "ECB reference 1.0690 on 2026-12-22 vs Yahoo spot 1.0704",
+    "ECB reference 1.0690 on 2026-12-22 vs Yahoo spot 1.0700",
     "Bayer ADR ratio check 4.07 ordinary shares"
   ],
   "quotes": {
@@ -335,7 +335,7 @@
         135.415,
         135.37,
         135.325,
-        135.55,
+        135.555,
         135.52,
         135.29,
         135.285,
@@ -360,20 +360,20 @@
     "sp500": {
       "symbol": "^GSPC",
       "name": "S&P 500",
-      "price": 7349.16,
-      "change": 47.83,
-      "changePct": 0.6551,
+      "price": 7318.07,
+      "change": 16.74,
+      "changePct": 0.2293,
       "digits": 2,
-      "asOf": "2026-12-21T21:00:00Z"
+      "asOf": "2026-12-22T21:36:55Z"
     },
     "dow": {
       "symbol": "^DJI",
       "name": "DOW",
-      "price": 49799.8,
-      "change": 225.2,
-      "changePct": 0.4543,
+      "price": 49781.23,
+      "change": 206.63,
+      "changePct": 0.4168,
       "digits": 2,
-      "asOf": "2026-12-21T21:00:00Z"
+      "asOf": "2026-12-22T21:37:04Z"
     },
     "dax": {
       "symbol": "^GDAXI",
@@ -387,11 +387,11 @@
     "eurusd": {
       "symbol": "EURUSD=X",
       "name": "EUR/USD",
-      "price": 1.0704,
-      "change": -0.0001,
-      "changePct": -0.0093,
+      "price": 1.07,
+      "change": -0.0005,
+      "changePct": -0.0467,
       "digits": 4,
-      "asOf": "2026-12-23T00:47:10Z"
+      "asOf": "2026-12-23T02:10:07Z"
     }
   },
   "headlines": {
@@ -441,46 +441,46 @@
     ],
     "nvidia": [
       {
+        "title": "S&P 500, Nasdaq end lower on chip-export curbs, Nvidia downgrade",
+        "source": "Reuters",
+        "publishedAt": "2026-12-23T00:22:05Z"
+      },
+      {
         "title": "China\u2019s Scrappy AI Industry Rewires for a World Without Nvidia Chips",
         "source": "Bloomberg",
         "publishedAt": "2026-12-22T22:00:00Z"
       },
       {
-        "title": "S&P 500, Nasdaq end lower on chip-export curbs, Nvidia downgrade",
-        "source": "Reuters",
-        "publishedAt": "2026-12-22T21:27:42Z"
+        "title": "S&P Lowers Nvidia\u2019s Credit Rating",
+        "source": "WSJ",
+        "publishedAt": "2026-12-22T21:45:00Z"
       },
       {
         "title": "What To Watch Before Buying Nvidia Stock In 2027",
         "source": "Forbes",
         "publishedAt": "2026-12-22T21:16:08Z"
-      },
-      {
-        "title": "S&P downgrades Nvidia by one notch amid governance concerns, export scrutiny",
-        "source": "Reuters",
-        "publishedAt": "2026-12-22T21:15:11Z"
       }
     ],
     "top": [
       {
-        "title": "Former Kansas mayor, who isn't a US citizen and illegally voted, is pardoned by outgoing governor",
-        "source": "AP News",
-        "publishedAt": "2026-12-22T21:40:00Z"
-      },
-      {
-        "title": "U.S. Ramps Up Planning for Possible Strikes on Cuba",
+        "title": "Federal Officials Investigate Maine Wreath Company After 3 Workers\u2019 Deaths",
         "source": "The New York Times",
-        "publishedAt": "2026-12-22T21:33:57Z"
+        "publishedAt": "2026-12-22T23:31:22Z"
       },
       {
-        "title": "Trump says his library foundation is buying Red Cross headquarters, a deal Democrats call corrupt",
-        "source": "AP News",
-        "publishedAt": "2026-12-22T21:19:00Z"
-      },
-      {
-        "title": "Corey Lewandowski Under Scrutiny for Showing D.H.S. Badge at Hotel After Leaving Government",
+        "title": "Judge Frees Woman Arrested by ICE in Struggle at Seattle Airport",
         "source": "The New York Times",
-        "publishedAt": "2026-12-22T20:26:27Z"
+        "publishedAt": "2026-12-22T23:07:00Z"
+      },
+      {
+        "title": "Advocates file lawsuit challenging Trump administration\u2019s plan to deport Somali refugees",
+        "source": "AP News",
+        "publishedAt": "2026-12-22T22:55:00Z"
+      },
+      {
+        "title": "Former Kansas mayor who illegally voted as a noncitizen is pardoned by the governor",
+        "source": "AP News",
+        "publishedAt": "2026-12-22T22:52:00Z"
       }
     ]
   },
