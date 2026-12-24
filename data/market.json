@@ -1,10 +1,10 @@
 {
-  "updatedAt": "2026-12-24T00:26:18Z",
+  "updatedAt": "2026-12-24T02:27:58Z",
   "delayNote": "Quotes delayed 15 min",
   "degraded": false,
   "provenance": [
     "nasdaq check skipped",
-    "ECB reference 1.0678 on 2026-12-23 vs Yahoo spot 1.0678",
+    "ECB reference 1.0678 on 2026-12-23 vs Yahoo spot 1.0695",
     "Bayer ADR ratio check 4.01 ordinary shares"
   ],
   "quotes": {
@@ -385,11 +385,11 @@
     "eurusd": {
       "symbol": "EURUSD=X",
       "name": "EUR/USD",
-      "price": 1.0678,
-      "change": -0.0002,
-      "changePct": -0.0187,
+      "price": 1.0695,
+      "change": 0.0015,
+      "changePct": 0.1404,
       "digits": 4,
-      "asOf": "2026-12-24T00:25:09Z"
+      "asOf": "2026-12-24T02:27:11Z"
     }
   },
   "headlines": {
@@ -441,7 +441,7 @@
       {
         "title": "Wall St ends higher on Nvidia but trade choppy as inflation data spurs caution",
         "source": "Reuters",
-        "publishedAt": "2026-12-23T21:31:43Z"
+        "publishedAt": "2026-12-24T00:33:24Z"
       },
       {
         "title": "How Jensen Huang\u2019s Affair Magnified the Battle for Nvidia\u2019s A.I. Chips",
@@ -461,24 +461,24 @@
     ],
     "top": [
       {
-        "title": "Trump Signs Sweeping Farm Bill Into Law With SNAP Cuts Delayed",
-        "source": "The New York Times",
-        "publishedAt": "2026-12-24T00:07:48Z"
-      },
-      {
-        "title": "House Democrats tap high-powered lawyer on brink of Trump probes",
+        "title": "Trump administration extends China trade truce",
         "source": "The Washington Post",
-        "publishedAt": "2026-12-24T00:02:01Z"
+        "publishedAt": "2026-12-24T01:34:44Z"
       },
       {
         "title": "US judge temporarily blocks Trump effort to deport Somali refugees",
         "source": "Reuters",
-        "publishedAt": "2026-12-23T23:07:12Z"
+        "publishedAt": "2026-12-24T01:12:15Z"
       },
       {
-        "title": "Trump administration extends China trade truce",
-        "source": "The Washington Post",
-        "publishedAt": "2026-12-23T22:57:24Z"
+        "title": "Hochul Calls for Criminal Investigation Into Troubled Queens Hospital",
+        "source": "The New York Times",
+        "publishedAt": "2026-12-23T23:50:00Z"
+      },
+      {
+        "title": "Ohio governor urges reforms after review finds there were 13 reports alleging abuse of 16 siblings",
+        "source": "AP News",
+        "publishedAt": "2026-12-23T22:56:00Z"
       }
     ]
   },
@@ -626,6 +626,10 @@
         "close": 14.59
       },
       {
+        "date": "2026-12-22",
+        "close": 14.85
+      },
+      {
         "date": "2026-12-23",
         "close": 14.88
       }
@@ -682,6 +686,10 @@
       {
         "date": "2026-12-21",
         "close": 25786.9707
+      },
+      {
+        "date": "2026-12-22",
+        "close": 25939.9297
       }
     ]
   }
