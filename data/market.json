@@ -1,10 +1,10 @@
 {
-  "updatedAt": "2026-12-24T20:17:19Z",
+  "updatedAt": "2026-12-25T00:33:11Z",
   "delayNote": "Quotes delayed 15 min",
   "degraded": false,
   "provenance": [
     "nasdaq check skipped",
-    "ECB reference 1.0695 on 2026-12-24 vs Yahoo spot 1.0708",
+    "ECB reference 1.0695 on 2026-12-24 vs Yahoo spot 1.0709",
     "Bayer ADR ratio check 3.99 ordinary shares"
   ],
   "quotes": {
@@ -290,11 +290,11 @@
     "eurusd": {
       "symbol": "EURUSD=X",
       "name": "EUR/USD",
-      "price": 1.0708,
-      "change": 0.0028,
-      "changePct": 0.2622,
+      "price": 1.0709,
+      "change": 0.0009,
+      "changePct": 0.0841,
       "digits": 4,
-      "asOf": "2026-12-24T20:16:08Z"
+      "asOf": "2026-12-25T00:32:07Z"
     }
   },
   "headlines": {
@@ -302,7 +302,7 @@
       {
         "title": "Bayer's $7.25 billion Roundup settlement faces appeals from US cancer patients",
         "source": "Reuters",
-        "publishedAt": "2026-12-24T17:11:54Z"
+        "publishedAt": "2026-12-24T19:33:16Z"
       },
       {
         "title": "Trump administration backs antitrust challenge to Bayer's corn seed practices",
@@ -366,24 +366,24 @@
     ],
     "top": [
       {
-        "title": "US, China agree to extend trade truce for six months despite chip tensions",
-        "source": "Reuters",
-        "publishedAt": "2026-12-24T18:42:23Z"
-      },
-      {
-        "title": "$100 Million Lawsuit Filed Against Mother of Bend School Shooter",
-        "source": "The New York Times",
-        "publishedAt": "2026-12-24T17:55:08Z"
-      },
-      {
         "title": "The weather outside is frightful: Christmas Eve travelers face delayed flights and flooded roads",
         "source": "AP News",
-        "publishedAt": "2026-12-24T17:36:00Z"
+        "publishedAt": "2026-12-24T23:24:00Z"
       },
       {
-        "title": "El-Sayed accuses Wall Street Journal of libel, demands retraction over opinion column",
-        "source": "The Hill",
-        "publishedAt": "2026-12-24T16:44:00Z"
+        "title": "Trump Overrides Farm Bill to Expedite Glyphosate Review",
+        "source": "Bloomberg",
+        "publishedAt": "2026-12-24T23:15:26Z"
+      },
+      {
+        "title": "Judge rules man arrested by ICE at Seattle-Tacoma airport had rights violated when detained",
+        "source": "AP News",
+        "publishedAt": "2026-12-24T20:16:00Z"
+      },
+      {
+        "title": "EXCLUSIVE: White House hopeful Khanna to propose Medicare for All, tax hikes on wealthy, sources say",
+        "source": "Reuters",
+        "publishedAt": "2026-12-24T19:36:17Z"
       }
     ]
   },
