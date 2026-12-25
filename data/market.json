@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25T14:32:32Z",
+  "updatedAt": "2026-12-25T20:11:23Z",
   "delayNote": "Quotes delayed 15 min",
   "degraded": false,
   "provenance": [
@@ -305,19 +305,19 @@
         "publishedAt": "2026-12-24T19:33:16Z"
       },
       {
+        "title": "Bayer, Vanderbilt Health ally to expand trial access",
+        "source": "Fierce Biotech",
+        "publishedAt": "2026-12-23T14:00:00Z"
+      },
+      {
         "title": "Trump administration backs antitrust challenge to Bayer's corn seed practices",
         "source": "Reuters",
         "publishedAt": "2026-12-22T23:28:22Z"
       },
       {
-        "title": "Fierce Pharma Asia\u2014Takeda\u2019s refocus; Eisai\u2019s new CEO; Bayer\u2019s $1B siRNA deal",
-        "source": "Fierce Pharma",
-        "publishedAt": "2026-12-18T14:38:54Z"
-      },
-      {
-        "title": "China's Suzhou Ribo, Bayer sign $1.1 billion deal for heart-targeted RNA therapy",
-        "source": "Reuters",
-        "publishedAt": "2026-12-16T08:00:00Z"
+        "title": "Innovent buys Bayer-partnered China biotech Puhe for $224M to add small-molecule capabilities",
+        "source": "Fierce Biotech",
+        "publishedAt": "2026-12-21T08:51:48Z"
       }
     ],
     "walmart": [
@@ -332,17 +332,22 @@
         "publishedAt": "2026-12-21T17:51:00Z"
       },
       {
-        "title": "Walmart raises its outlook for the year for the 3rd time after a solid quarter, fuled by e-commerce",
-        "source": "AP News",
-        "publishedAt": "2026-11-19T08:00:00Z"
+        "title": "Disney Names Former Walmart CEO Doug McMillon to Board",
+        "source": "Bloomberg",
+        "publishedAt": "2026-12-03T08:00:00Z"
       },
       {
-        "title": "Walmart hikes outlook as CEO tells CNBC retailer aims to keep prices low despite soaring fuel costs",
-        "source": "CNBC",
+        "title": "Walmart raises its outlook for the year for the 3rd time after a solid quarter, fuled by e-commerce",
+        "source": "AP News",
         "publishedAt": "2026-11-19T08:00:00Z"
       }
     ],
     "nvidia": [
+      {
+        "title": "Singapore to charge Megaspeed, cloud firm at centre of Nvidia chip-smuggling scandal",
+        "source": "Reuters",
+        "publishedAt": "2026-12-24T17:06:54Z"
+      },
       {
         "title": "Michael Burry is betting on this top chip stock as he sees Nvidia\u2019s reign fading",
         "source": "Business Insider",
@@ -354,11 +359,6 @@
         "publishedAt": "2026-12-24T10:01:14Z"
       },
       {
-        "title": "Singapore to charge Megaspeed, cloud firm at centre of Nvidia chip-smuggling scandal",
-        "source": "Reuters",
-        "publishedAt": "2026-12-24T05:09:00Z"
-      },
-      {
         "title": "How Jensen Huang\u2019s Affair Magnified the Battle for Nvidia\u2019s A.I. Chips",
         "source": "The New York Times",
         "publishedAt": "2026-12-23T20:03:16Z"
@@ -366,24 +366,24 @@
     ],
     "top": [
       {
-        "title": "Photos show flooding and travel disruption as powerful winter storms batter the Northeast over Christmas",
+        "title": "Student-debt relief is on Democratic lawmakers' minds as they take the majority in the new year",
         "source": "Business Insider",
-        "publishedAt": "2026-12-25T11:25:00Z"
+        "publishedAt": "2026-12-25T17:28:00Z"
       },
       {
-        "title": "Trump to sign bill restricting China's access to AI chips; Beijing threatens retaliation",
-        "source": "Reuters",
-        "publishedAt": "2026-12-25T09:26:50Z"
+        "title": "Incoming Democrats \u2014 Muslims, Sikhs, Jains and more \u2014 raise religious diversity in US politics",
+        "source": "AP News",
+        "publishedAt": "2026-12-25T16:58:00Z"
+      },
+      {
+        "title": "Trump's farm bill lets farmers borrow nearly twice as much, just as their debt heads for $607 billion",
+        "source": "Fortune",
+        "publishedAt": "2026-12-25T10:42:00Z"
       },
       {
         "title": "For Pilot Who Fled to Russia, a Life of Puzzling Turns",
         "source": "The New York Times",
         "publishedAt": "2026-12-25T08:01:00Z"
-      },
-      {
-        "title": "Judge rules Education Dept. wrongly cut $134M in grants for low-income students",
-        "source": "The Washington Post",
-        "publishedAt": "2026-12-25T07:00:00Z"
       }
     ]
   },
@@ -397,21 +397,7 @@
     },
     {
       "eventId": "bayer-q3-2026",
-      "title": "Q3 2026 Bayer AG Earnings Call Transcript",
-      "source": "GuruFocus",
-      "publishedAt": "2026-11-03T08:00:00Z",
-      "release": true
-    },
-    {
-      "eventId": "bayer-q3-2026",
       "title": "Bayer Q3 2026 slides: pharma momentum drives outlook upgrade",
-      "source": "Investing",
-      "publishedAt": "2026-11-03T08:00:00Z",
-      "release": true
-    },
-    {
-      "eventId": "bayer-q3-2026",
-      "title": "Earnings call transcript: Bayer Q3 2026 misses EPS but lifts outlook",
       "source": "Investing",
       "publishedAt": "2026-11-03T08:00:00Z",
       "release": true
