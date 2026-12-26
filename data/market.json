@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26T14:49:15Z",
+  "updatedAt": "2026-12-26T21:38:05Z",
   "delayNote": "Quotes delayed 15 min",
   "degraded": false,
   "provenance": [
@@ -294,7 +294,7 @@
       "change": 0.0004,
       "changePct": 0.0374,
       "digits": 4,
-      "asOf": "2026-12-25T22:29:10Z"
+      "asOf": "2026-12-25T22:29:44Z"
     }
   },
   "headlines": {
@@ -317,19 +317,19 @@
       {
         "title": "Fierce Pharma Asia\u2014Takeda\u2019s refocus; Eisai\u2019s new CEO; Bayer\u2019s $1B siRNA deal",
         "source": "Fierce Pharma",
-        "publishedAt": "2026-12-18T14:38:54Z"
+        "publishedAt": "2026-12-18T08:00:00Z"
       }
     ],
     "walmart": [
       {
+        "title": "Walmart bets on East Valley growth with first new Phoenix-area store since 2017",
+        "source": "The Business Journals",
+        "publishedAt": "2026-12-23T12:45:00Z"
+      },
+      {
         "title": "Here is What to Know Beyond Why Walmart Inc. (WMT) is a Trending Stock",
         "source": "Yahoo Finance",
         "publishedAt": "2026-12-22T13:00:06Z"
-      },
-      {
-        "title": "Kroger taps ex-Walmart executive to run merchandising as CEO Greg Foran adds to his roster",
-        "source": "The Business Journals",
-        "publishedAt": "2026-12-21T17:51:00Z"
       },
       {
         "title": "Disney Names Former Walmart CEO Doug McMillon to Board",
@@ -344,19 +344,19 @@
     ],
     "nvidia": [
       {
-        "title": "After Nvidia scandal, Trump must sign, veto or ignore AI chip export restrictions",
-        "source": "Reuters",
-        "publishedAt": "2026-12-24T17:45:35Z"
-      },
-      {
-        "title": "Michael Burry is betting on this top chip stock as he sees Nvidia\u2019s reign fading",
-        "source": "Business Insider",
-        "publishedAt": "2026-12-24T16:23:00Z"
+        "title": "Forbes Contributor Compares Nvidia\u2019s AI Chips to Farm Equipment on CNN\u2019s Smerconish",
+        "source": "Mediaite",
+        "publishedAt": "2026-12-26T16:38:00Z"
       },
       {
         "title": "How Super Micro, Nvidia\u2019s Oldest Ally, Became a Back Door For Chinese Chip Smuggling",
         "source": "The New York Times",
-        "publishedAt": "2026-12-24T10:01:14Z"
+        "publishedAt": "2026-12-24T21:09:57Z"
+      },
+      {
+        "title": "After Nvidia scandal, Trump must sign, veto or ignore AI chip export restrictions",
+        "source": "Reuters",
+        "publishedAt": "2026-12-24T17:45:35Z"
       },
       {
         "title": "Singapore to charge Megaspeed, cloud firm at centre of Nvidia chip-smuggling scandal",
@@ -366,24 +366,24 @@
     ],
     "top": [
       {
-        "title": "In the cold dark after Christmas, runners will honor 38 Dakota men executed in 1862",
-        "source": "AP News",
-        "publishedAt": "2026-12-26T11:48:00Z"
+        "title": "Subpoena Fight Reveals a Sweeping Federal Inquiry Into Ilhan Omar",
+        "source": "The New York Times",
+        "publishedAt": "2026-12-26T20:06:22Z"
       },
       {
-        "title": "Kilauea Eruption, Running for 2 Years, Dazzles Lava Lovers",
-        "source": "The New York Times",
-        "publishedAt": "2026-12-26T10:01:45Z"
+        "title": "Why fire departments are waiting years for new trucks",
+        "source": "Reuters",
+        "publishedAt": "2026-12-26T19:03:38Z"
       },
       {
-        "title": "Here\u2019s How Lawmakers Forced Votes the G.O.P. Tried to Avoid",
-        "source": "The New York Times",
-        "publishedAt": "2026-12-26T10:01:40Z"
+        "title": "As the U.S. military closes in, Trump says the quiet part out loud: 'Cuba doesn\u2019t have oil'",
+        "source": "Fortune",
+        "publishedAt": "2026-12-26T17:32:00Z"
       },
       {
-        "title": "In Russia, the Human Cost of Putin\u2019s War Is Borne Far From Moscow",
-        "source": "The New York Times",
-        "publishedAt": "2026-12-26T10:01:33Z"
+        "title": "Donald Trump thinks Greenland is American now",
+        "source": "The Economist",
+        "publishedAt": "2026-12-26T16:43:35Z"
       }
     ]
   },
