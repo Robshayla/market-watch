@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26T02:15:44Z",
+  "updatedAt": "2026-12-26T14:49:15Z",
   "delayNote": "Quotes delayed 15 min",
   "degraded": false,
   "provenance": [
@@ -305,6 +305,11 @@
         "publishedAt": "2026-12-24T19:33:16Z"
       },
       {
+        "title": "Bayer Cropscience Ltd. Share Price Today - Bayer Cropscience Ltd. Stock Price Live NSE/BSE",
+        "source": "CNBC TV18",
+        "publishedAt": "2026-12-24T10:11:00Z"
+      },
+      {
         "title": "Trump administration backs antitrust challenge to Bayer's corn seed practices",
         "source": "Reuters",
         "publishedAt": "2026-12-22T23:28:22Z"
@@ -313,11 +318,6 @@
         "title": "Fierce Pharma Asia\u2014Takeda\u2019s refocus; Eisai\u2019s new CEO; Bayer\u2019s $1B siRNA deal",
         "source": "Fierce Pharma",
         "publishedAt": "2026-12-18T14:38:54Z"
-      },
-      {
-        "title": "China's Suzhou Ribo, Bayer sign $1.1 billion deal for heart-targeted RNA therapy",
-        "source": "Reuters",
-        "publishedAt": "2026-12-16T08:00:00Z"
       }
     ],
     "walmart": [
@@ -327,14 +327,14 @@
         "publishedAt": "2026-12-22T13:00:06Z"
       },
       {
+        "title": "Kroger taps ex-Walmart executive to run merchandising as CEO Greg Foran adds to his roster",
+        "source": "The Business Journals",
+        "publishedAt": "2026-12-21T17:51:00Z"
+      },
+      {
         "title": "Disney Names Former Walmart CEO Doug McMillon to Board",
         "source": "Bloomberg",
         "publishedAt": "2026-12-03T08:00:00Z"
-      },
-      {
-        "title": "Walmart raises its outlook for the year for the 3rd time after a solid quarter, fuled by e-commerce",
-        "source": "AP News",
-        "publishedAt": "2026-11-19T08:00:00Z"
       },
       {
         "title": "Walmart hikes outlook as CEO tells CNBC retailer aims to keep prices low despite soaring fuel costs",
@@ -343,6 +343,11 @@
       }
     ],
     "nvidia": [
+      {
+        "title": "After Nvidia scandal, Trump must sign, veto or ignore AI chip export restrictions",
+        "source": "Reuters",
+        "publishedAt": "2026-12-24T17:45:35Z"
+      },
       {
         "title": "Michael Burry is betting on this top chip stock as he sees Nvidia\u2019s reign fading",
         "source": "Business Insider",
@@ -357,33 +362,28 @@
         "title": "Singapore to charge Megaspeed, cloud firm at centre of Nvidia chip-smuggling scandal",
         "source": "Reuters",
         "publishedAt": "2026-12-24T08:53:41Z"
-      },
-      {
-        "title": "After Nvidia scandal, Trump must sign, veto or ignore AI chip export restrictions",
-        "source": "Reuters",
-        "publishedAt": "2026-12-23T17:47:00Z"
       }
     ],
     "top": [
       {
-        "title": "Student-debt relief is on Democratic lawmakers' minds as they take the majority in the new year",
-        "source": "Business Insider",
-        "publishedAt": "2026-12-25T17:28:00Z"
+        "title": "In the cold dark after Christmas, runners will honor 38 Dakota men executed in 1862",
+        "source": "AP News",
+        "publishedAt": "2026-12-26T11:48:00Z"
       },
       {
-        "title": "Trump's farm bill lets farmers borrow nearly twice as much, just as their debt heads for $607 billion",
-        "source": "Fortune",
-        "publishedAt": "2026-12-25T10:42:00Z"
-      },
-      {
-        "title": "Judge rules Education Dept. wrongly cut $134M in grants for low-income students",
-        "source": "The Washington Post",
-        "publishedAt": "2026-12-25T07:00:00Z"
-      },
-      {
-        "title": "Japan Will Pay 50 Percent More for U.S. Troop Presence",
+        "title": "Kilauea Eruption, Running for 2 Years, Dazzles Lava Lovers",
         "source": "The New York Times",
-        "publishedAt": "2026-12-25T06:48:42Z"
+        "publishedAt": "2026-12-26T10:01:45Z"
+      },
+      {
+        "title": "Here\u2019s How Lawmakers Forced Votes the G.O.P. Tried to Avoid",
+        "source": "The New York Times",
+        "publishedAt": "2026-12-26T10:01:40Z"
+      },
+      {
+        "title": "In Russia, the Human Cost of Putin\u2019s War Is Borne Far From Moscow",
+        "source": "The New York Times",
+        "publishedAt": "2026-12-26T10:01:33Z"
       }
     ]
   },
