@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-25T20:11:23Z",
+  "updatedAt": "2026-12-26T00:00:20Z",
   "delayNote": "Quotes delayed 15 min",
   "degraded": false,
   "provenance": [
     "nasdaq check skipped",
-    "ECB reference 1.0695 on 2026-12-24 vs Yahoo spot 1.0716",
-    "Bayer ADR ratio check 3.99 ordinary shares"
+    "ECB reference 1.0695 on 2026-12-24 vs Yahoo spot 1.0704",
+    "Bayer ADR ratio check 3.98 ordinary shares"
   ],
   "quotes": {
     "bayn": {
@@ -290,11 +290,11 @@
     "eurusd": {
       "symbol": "EURUSD=X",
       "name": "EUR/USD",
-      "price": 1.0716,
-      "change": 0.0016,
-      "changePct": 0.1495,
+      "price": 1.0704,
+      "change": 0.0004,
+      "changePct": 0.0374,
       "digits": 4,
-      "asOf": "2026-12-25T07:49:10Z"
+      "asOf": "2026-12-25T22:29:10Z"
     }
   },
   "headlines": {
@@ -305,19 +305,19 @@
         "publishedAt": "2026-12-24T19:33:16Z"
       },
       {
-        "title": "Bayer, Vanderbilt Health ally to expand trial access",
-        "source": "Fierce Biotech",
-        "publishedAt": "2026-12-23T14:00:00Z"
-      },
-      {
         "title": "Trump administration backs antitrust challenge to Bayer's corn seed practices",
         "source": "Reuters",
         "publishedAt": "2026-12-22T23:28:22Z"
       },
       {
-        "title": "Innovent buys Bayer-partnered China biotech Puhe for $224M to add small-molecule capabilities",
-        "source": "Fierce Biotech",
-        "publishedAt": "2026-12-21T08:51:48Z"
+        "title": "Fierce Pharma Asia\u2014Takeda\u2019s refocus; Eisai\u2019s new CEO; Bayer\u2019s $1B siRNA deal",
+        "source": "Fierce Pharma",
+        "publishedAt": "2026-12-18T14:38:54Z"
+      },
+      {
+        "title": "China's Suzhou Ribo, Bayer sign $1.1 billion deal for heart-targeted RNA therapy",
+        "source": "Reuters",
+        "publishedAt": "2026-12-16T08:00:00Z"
       }
     ],
     "walmart": [
@@ -344,11 +344,6 @@
     ],
     "nvidia": [
       {
-        "title": "Singapore to charge Megaspeed, cloud firm at centre of Nvidia chip-smuggling scandal",
-        "source": "Reuters",
-        "publishedAt": "2026-12-24T17:06:54Z"
-      },
-      {
         "title": "Michael Burry is betting on this top chip stock as he sees Nvidia\u2019s reign fading",
         "source": "Business Insider",
         "publishedAt": "2026-12-24T16:23:00Z"
@@ -356,15 +351,25 @@
       {
         "title": "How Super Micro, Nvidia\u2019s Oldest Ally, Became a Back Door For Chinese Chip Smuggling",
         "source": "The New York Times",
-        "publishedAt": "2026-12-24T10:01:14Z"
+        "publishedAt": "2026-12-24T12:27:24Z"
       },
       {
-        "title": "How Jensen Huang\u2019s Affair Magnified the Battle for Nvidia\u2019s A.I. Chips",
-        "source": "The New York Times",
-        "publishedAt": "2026-12-23T20:03:16Z"
+        "title": "Singapore to charge Megaspeed, cloud firm at centre of Nvidia chip-smuggling scandal",
+        "source": "Reuters",
+        "publishedAt": "2026-12-24T08:53:41Z"
+      },
+      {
+        "title": "After Nvidia scandal, Trump must sign, veto or ignore AI chip export restrictions",
+        "source": "Reuters",
+        "publishedAt": "2026-12-23T17:47:00Z"
       }
     ],
     "top": [
+      {
+        "title": "Trinidad and Tobago pulls diplomats from Cuba amid fears of a US military intervention",
+        "source": "AP News",
+        "publishedAt": "2026-12-25T22:18:00Z"
+      },
       {
         "title": "Student-debt relief is on Democratic lawmakers' minds as they take the majority in the new year",
         "source": "Business Insider",
@@ -379,11 +384,6 @@
         "title": "Trump's farm bill lets farmers borrow nearly twice as much, just as their debt heads for $607 billion",
         "source": "Fortune",
         "publishedAt": "2026-12-25T10:42:00Z"
-      },
-      {
-        "title": "For Pilot Who Fled to Russia, a Life of Puzzling Turns",
-        "source": "The New York Times",
-        "publishedAt": "2026-12-25T08:01:00Z"
       }
     ]
   },
