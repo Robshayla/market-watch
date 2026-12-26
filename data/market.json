@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26T00:00:20Z",
+  "updatedAt": "2026-12-26T02:15:44Z",
   "delayNote": "Quotes delayed 15 min",
   "degraded": false,
   "provenance": [
@@ -327,11 +327,6 @@
         "publishedAt": "2026-12-22T13:00:06Z"
       },
       {
-        "title": "Kroger taps ex-Walmart executive to run merchandising as CEO Greg Foran adds to his roster",
-        "source": "The Business Journals",
-        "publishedAt": "2026-12-21T17:51:00Z"
-      },
-      {
         "title": "Disney Names Former Walmart CEO Doug McMillon to Board",
         "source": "Bloomberg",
         "publishedAt": "2026-12-03T08:00:00Z"
@@ -339,6 +334,11 @@
       {
         "title": "Walmart raises its outlook for the year for the 3rd time after a solid quarter, fuled by e-commerce",
         "source": "AP News",
+        "publishedAt": "2026-11-19T08:00:00Z"
+      },
+      {
+        "title": "Walmart hikes outlook as CEO tells CNBC retailer aims to keep prices low despite soaring fuel costs",
+        "source": "CNBC",
         "publishedAt": "2026-11-19T08:00:00Z"
       }
     ],
@@ -351,7 +351,7 @@
       {
         "title": "How Super Micro, Nvidia\u2019s Oldest Ally, Became a Back Door For Chinese Chip Smuggling",
         "source": "The New York Times",
-        "publishedAt": "2026-12-24T12:27:24Z"
+        "publishedAt": "2026-12-24T10:01:14Z"
       },
       {
         "title": "Singapore to charge Megaspeed, cloud firm at centre of Nvidia chip-smuggling scandal",
@@ -366,24 +366,24 @@
     ],
     "top": [
       {
-        "title": "Trinidad and Tobago pulls diplomats from Cuba amid fears of a US military intervention",
-        "source": "AP News",
-        "publishedAt": "2026-12-25T22:18:00Z"
-      },
-      {
         "title": "Student-debt relief is on Democratic lawmakers' minds as they take the majority in the new year",
         "source": "Business Insider",
         "publishedAt": "2026-12-25T17:28:00Z"
       },
       {
-        "title": "Incoming Democrats \u2014 Muslims, Sikhs, Jains and more \u2014 raise religious diversity in US politics",
-        "source": "AP News",
-        "publishedAt": "2026-12-25T16:58:00Z"
-      },
-      {
         "title": "Trump's farm bill lets farmers borrow nearly twice as much, just as their debt heads for $607 billion",
         "source": "Fortune",
         "publishedAt": "2026-12-25T10:42:00Z"
+      },
+      {
+        "title": "Judge rules Education Dept. wrongly cut $134M in grants for low-income students",
+        "source": "The Washington Post",
+        "publishedAt": "2026-12-25T07:00:00Z"
+      },
+      {
+        "title": "Japan Will Pay 50 Percent More for U.S. Troop Presence",
+        "source": "The New York Times",
+        "publishedAt": "2026-12-25T06:48:42Z"
       }
     ]
   },
