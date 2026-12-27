@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26T21:38:05Z",
+  "updatedAt": "2026-12-27T15:15:04Z",
   "delayNote": "Quotes delayed 15 min",
   "degraded": false,
   "provenance": [
@@ -282,8 +282,8 @@
       "symbol": "^GDAXI",
       "name": "DAX",
       "price": 26305.62,
-      "change": 365.69,
-      "changePct": 1.4098,
+      "change": 365.72,
+      "changePct": 1.4099,
       "digits": 2,
       "asOf": "2026-12-23T17:00:00Z"
     },
@@ -305,11 +305,6 @@
         "publishedAt": "2026-12-24T19:33:16Z"
       },
       {
-        "title": "Bayer Cropscience Ltd. Share Price Today - Bayer Cropscience Ltd. Stock Price Live NSE/BSE",
-        "source": "CNBC TV18",
-        "publishedAt": "2026-12-24T10:11:00Z"
-      },
-      {
         "title": "Trump administration backs antitrust challenge to Bayer's corn seed practices",
         "source": "Reuters",
         "publishedAt": "2026-12-22T23:28:22Z"
@@ -318,6 +313,11 @@
         "title": "Fierce Pharma Asia\u2014Takeda\u2019s refocus; Eisai\u2019s new CEO; Bayer\u2019s $1B siRNA deal",
         "source": "Fierce Pharma",
         "publishedAt": "2026-12-18T08:00:00Z"
+      },
+      {
+        "title": "China's Suzhou Ribo, Bayer sign $1.1 billion deal for heart-targeted RNA therapy",
+        "source": "Reuters",
+        "publishedAt": "2026-12-16T08:00:00Z"
       }
     ],
     "walmart": [
@@ -325,11 +325,6 @@
         "title": "Walmart bets on East Valley growth with first new Phoenix-area store since 2017",
         "source": "The Business Journals",
         "publishedAt": "2026-12-23T12:45:00Z"
-      },
-      {
-        "title": "Here is What to Know Beyond Why Walmart Inc. (WMT) is a Trending Stock",
-        "source": "Yahoo Finance",
-        "publishedAt": "2026-12-22T13:00:06Z"
       },
       {
         "title": "Disney Names Former Walmart CEO Doug McMillon to Board",
@@ -340,50 +335,55 @@
         "title": "Walmart hikes outlook as CEO tells CNBC retailer aims to keep prices low despite soaring fuel costs",
         "source": "CNBC",
         "publishedAt": "2026-11-19T08:00:00Z"
+      },
+      {
+        "title": "Walmart raises its outlook for the year for the 3rd time after a solid quarter, fuled by e-commerce",
+        "source": "AP News",
+        "publishedAt": "2026-11-19T08:00:00Z"
       }
     ],
     "nvidia": [
-      {
-        "title": "Forbes Contributor Compares Nvidia\u2019s AI Chips to Farm Equipment on CNN\u2019s Smerconish",
-        "source": "Mediaite",
-        "publishedAt": "2026-12-26T16:38:00Z"
-      },
       {
         "title": "How Super Micro, Nvidia\u2019s Oldest Ally, Became a Back Door For Chinese Chip Smuggling",
         "source": "The New York Times",
         "publishedAt": "2026-12-24T21:09:57Z"
       },
       {
-        "title": "After Nvidia scandal, Trump must sign, veto or ignore AI chip export restrictions",
-        "source": "Reuters",
-        "publishedAt": "2026-12-24T17:45:35Z"
+        "title": "What To Watch Before Buying Nvidia Stock In 2027",
+        "source": "Forbes",
+        "publishedAt": "2026-12-22T21:16:08Z"
       },
       {
-        "title": "Singapore to charge Megaspeed, cloud firm at centre of Nvidia chip-smuggling scandal",
-        "source": "Reuters",
-        "publishedAt": "2026-12-24T08:53:41Z"
+        "title": "Nvidia credit rating cut by S&P on potential export violations and lack of executive oversight",
+        "source": "CNBC",
+        "publishedAt": "2026-12-22T17:12:23Z"
+      },
+      {
+        "title": "A $200M Nvidia chip heist exposes a growing weak link in the AI supply chain",
+        "source": "yoursun",
+        "publishedAt": "2026-12-27T15:01:00Z"
       }
     ],
     "top": [
       {
-        "title": "Subpoena Fight Reveals a Sweeping Federal Inquiry Into Ilhan Omar",
-        "source": "The New York Times",
-        "publishedAt": "2026-12-26T20:06:22Z"
+        "title": "Iran's nuclear activities are 'stronger than before,' atomic energy chief says",
+        "source": "CNBC",
+        "publishedAt": "2026-12-27T13:42:06Z"
       },
       {
-        "title": "Why fire departments are waiting years for new trucks",
+        "title": "China completes US trade barrier probes, holds back findings",
         "source": "Reuters",
-        "publishedAt": "2026-12-26T19:03:38Z"
+        "publishedAt": "2026-12-27T13:33:26Z"
       },
       {
-        "title": "As the U.S. military closes in, Trump says the quiet part out loud: 'Cuba doesn\u2019t have oil'",
-        "source": "Fortune",
-        "publishedAt": "2026-12-26T17:32:00Z"
+        "title": "\u2018No End in Sight.\u2019 Nancy Guthrie\u2019s Family Grieves Under a Withering Spotlight.",
+        "source": "The New York Times",
+        "publishedAt": "2026-12-27T13:01:00Z"
       },
       {
-        "title": "Donald Trump thinks Greenland is American now",
-        "source": "The Economist",
-        "publishedAt": "2026-12-26T16:43:35Z"
+        "title": "Have We Been Thinking About Dementia Care All Wrong?",
+        "source": "The New York Times",
+        "publishedAt": "2026-12-27T10:00:33Z"
       }
     ]
   },
@@ -391,6 +391,13 @@
     {
       "eventId": "bayer-q3-2026",
       "title": "Earnings call transcript: Bayer Q3 2026 beats outlook, shares jump 7%",
+      "source": "Investing",
+      "publishedAt": "2026-11-03T08:00:00Z",
+      "release": true
+    },
+    {
+      "eventId": "bayer-q3-2026",
+      "title": "Earnings call transcript: Bayer Q3 2026 misses EPS but lifts outlook",
       "source": "Investing",
       "publishedAt": "2026-11-03T08:00:00Z",
       "release": true
