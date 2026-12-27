@@ -1,10 +1,10 @@
 {
-  "updatedAt": "2026-12-27T15:15:04Z",
+  "updatedAt": "2026-12-27T22:02:10Z",
   "delayNote": "Quotes delayed 15 min",
   "degraded": false,
   "provenance": [
     "nasdaq check skipped",
-    "ECB reference 1.0695 on 2026-12-24 vs Yahoo spot 1.0704",
+    "ECB reference 1.0695 on 2026-12-24 vs Yahoo spot 1.0695",
     "Bayer ADR ratio check 3.98 ordinary shares"
   ],
   "quotes": {
@@ -290,11 +290,11 @@
     "eurusd": {
       "symbol": "EURUSD=X",
       "name": "EUR/USD",
-      "price": 1.0704,
-      "change": 0.0004,
-      "changePct": 0.0374,
+      "price": 1.0695,
+      "change": -0.0005,
+      "changePct": -0.0467,
       "digits": 4,
-      "asOf": "2026-12-25T22:29:44Z"
+      "asOf": "2026-12-27T22:01:46Z"
     }
   },
   "headlines": {
@@ -305,11 +305,6 @@
         "publishedAt": "2026-12-24T19:33:16Z"
       },
       {
-        "title": "Trump administration backs antitrust challenge to Bayer's corn seed practices",
-        "source": "Reuters",
-        "publishedAt": "2026-12-22T23:28:22Z"
-      },
-      {
         "title": "Fierce Pharma Asia\u2014Takeda\u2019s refocus; Eisai\u2019s new CEO; Bayer\u2019s $1B siRNA deal",
         "source": "Fierce Pharma",
         "publishedAt": "2026-12-18T08:00:00Z"
@@ -318,6 +313,11 @@
         "title": "China's Suzhou Ribo, Bayer sign $1.1 billion deal for heart-targeted RNA therapy",
         "source": "Reuters",
         "publishedAt": "2026-12-16T08:00:00Z"
+      },
+      {
+        "title": "Bayer Says Gene-Edited Seeds Likely to Hit Market in Next Decade",
+        "source": "Bloomberg",
+        "publishedAt": "2026-12-08T08:00:00Z"
       }
     ],
     "walmart": [
@@ -344,31 +344,36 @@
     ],
     "nvidia": [
       {
-        "title": "How Super Micro, Nvidia\u2019s Oldest Ally, Became a Back Door For Chinese Chip Smuggling",
-        "source": "The New York Times",
-        "publishedAt": "2026-12-24T21:09:57Z"
-      },
-      {
-        "title": "What To Watch Before Buying Nvidia Stock In 2027",
+        "title": "SpaceX's Reported $250 Billion Nvidia Chip Buying Plan Includes Discounts And Priority Access",
         "source": "Forbes",
-        "publishedAt": "2026-12-22T21:16:08Z"
+        "publishedAt": "2026-12-23T15:36:32Z"
       },
       {
-        "title": "Nvidia credit rating cut by S&P on potential export violations and lack of executive oversight",
-        "source": "CNBC",
-        "publishedAt": "2026-12-22T17:12:23Z"
+        "title": "Prediction: $5,000 Invested in Nvidia Will Be Worth This Much by 2030",
+        "source": "Yahoo Finance",
+        "publishedAt": "2026-12-27T20:35:01Z"
       },
       {
-        "title": "A $200M Nvidia chip heist exposes a growing weak link in the AI supply chain",
-        "source": "yoursun",
-        "publishedAt": "2026-12-27T15:01:00Z"
+        "title": "Jensen Huang Maps Nvidia's 2027 Vision With Space Computing Amid 'Personal Failings' in Holiday Memo, Backs 'Open' and Safe AI",
+        "source": "Yahoo Finance",
+        "publishedAt": "2026-12-27T19:30:05Z"
+      },
+      {
+        "title": "Nvidia stocks: Why January 2027 could be decisive for the AI giant and agriculture",
+        "source": "AgroLatam",
+        "publishedAt": "2026-12-27T19:10:24Z"
       }
     ],
     "top": [
       {
-        "title": "Iran's nuclear activities are 'stronger than before,' atomic energy chief says",
-        "source": "CNBC",
-        "publishedAt": "2026-12-27T13:42:06Z"
+        "title": "Iran says it will continue nuclear activities 'stronger than before'",
+        "source": "Reuters",
+        "publishedAt": "2026-12-27T14:09:41Z"
+      },
+      {
+        "title": "New England Braces for Heavy Rainstorm After Damaging Floods",
+        "source": "The New York Times",
+        "publishedAt": "2026-12-27T13:58:31Z"
       },
       {
         "title": "China completes US trade barrier probes, holds back findings",
@@ -376,14 +381,9 @@
         "publishedAt": "2026-12-27T13:33:26Z"
       },
       {
-        "title": "\u2018No End in Sight.\u2019 Nancy Guthrie\u2019s Family Grieves Under a Withering Spotlight.",
-        "source": "The New York Times",
-        "publishedAt": "2026-12-27T13:01:00Z"
-      },
-      {
-        "title": "Have We Been Thinking About Dementia Care All Wrong?",
-        "source": "The New York Times",
-        "publishedAt": "2026-12-27T10:00:33Z"
+        "title": "The Billionaires Who Could Help Jon Ossoff Launch A 2028 Bid",
+        "source": "Forbes",
+        "publishedAt": "2026-12-27T13:00:00Z"
       }
     ]
   },
