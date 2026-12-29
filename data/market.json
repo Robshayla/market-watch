@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-29T04:15:22Z",
+  "updatedAt": "2026-12-29T15:38:44Z",
   "delayNote": "Quotes delayed 15 min",
   "degraded": false,
   "provenance": [
     "nasdaq check skipped",
-    "ECB reference 1.0677 on 2026-12-28 vs Yahoo spot 1.0670",
-    "Bayer ADR ratio check 4.01 ordinary shares"
+    "ECB reference 1.0662 on 2026-12-29 vs Yahoo spot 1.0676",
+    "Bayer ADR ratio check 4.00 ordinary shares"
   ],
   "quotes": {
     "bayn": {
@@ -15,96 +15,95 @@
       "venue": "Frankfurt",
       "currency": "EUR",
       "session": "xetra",
-      "price": 55.96,
-      "previousClose": 55.84,
-      "change": 0.12,
-      "changePct": 0.2149,
-      "asOf": "2026-12-28T16:35:24Z",
+      "price": 55.36,
+      "previousClose": 55.96,
+      "change": -0.6,
+      "changePct": -1.0722,
+      "asOf": "2026-12-29T15:21:18Z",
       "digits": 2,
       "sparkline": [
-        56.1,
-        56.04,
-        56.0,
-        56.02,
-        55.9,
-        55.94,
-        55.92,
-        55.96,
-        56.0,
-        56.04,
-        56.04,
-        56.02,
-        56.12,
-        56.12,
-        56.0,
-        55.96,
-        55.9,
-        55.88,
-        55.9,
-        55.88,
-        55.86,
-        55.78,
+        55.62,
+        55.76,
         55.8,
         55.72,
-        55.7,
-        55.66,
-        55.6,
-        55.6,
+        55.5,
         55.58,
-        55.6,
         55.56,
+        55.58,
+        55.44,
+        55.44,
+        55.46,
+        55.5,
+        55.46,
+        55.52,
+        55.56,
+        55.56,
+        55.54,
+        55.5,
+        55.46,
+        55.4,
+        55.46,
+        55.46,
+        55.46,
+        55.36,
+        55.4,
+        55.38,
+        55.4,
+        55.42,
+        55.48,
+        55.52,
+        55.48,
+        55.44,
+        55.38,
+        55.44,
+        55.44,
+        55.44,
+        55.48,
+        55.5,
+        55.52,
+        55.58,
+        55.58,
+        55.54,
+        55.5,
+        55.42,
+        55.38,
+        55.42,
+        55.44,
+        55.46,
+        55.5,
+        55.48,
         55.48,
         55.46,
         55.48,
+        55.46,
+        55.5,
+        55.48,
+        55.44,
+        55.42,
+        55.44,
+        55.36,
+        55.34,
+        55.46,
+        55.44,
+        55.38,
+        55.36,
+        55.34,
+        55.32,
+        55.32,
+        55.28,
+        55.32,
+        55.32,
+        55.42,
+        55.54,
+        55.56,
+        55.48,
+        55.44,
+        55.48,
         55.4,
-        55.56,
-        55.56,
-        55.58,
-        55.54,
-        55.56,
-        55.58,
-        55.64,
-        55.7,
-        55.7,
-        55.68,
-        55.66,
-        55.62,
-        55.6,
-        55.66,
-        55.66,
-        55.62,
-        55.66,
-        55.68,
-        55.68,
-        55.66,
-        55.6,
-        55.66,
-        55.7,
-        55.64,
-        55.6,
-        55.58,
-        55.64,
-        55.62,
-        55.62,
-        55.58,
-        55.56,
-        55.54,
-        55.6,
-        55.66,
-        55.68,
-        55.72,
-        55.78,
-        55.74,
-        55.78,
-        55.74,
-        55.9,
-        55.96,
-        55.84,
-        55.86,
-        55.86,
-        55.96
+        55.36,
+        55.36
       ],
-      "sessionDate": "2026-12-28"
+      "sessionDate": "2026-12-29"
     },
     "bayry": {
       "symbol": "BAYRY",
@@ -113,11 +112,11 @@
       "venue": "OTC",
       "currency": "USD",
       "session": "us",
-      "price": 14.9,
-      "previousClose": 15.0,
-      "change": -0.1,
-      "changePct": -0.6667,
-      "asOf": "2026-12-28T20:58:40Z",
+      "price": 14.76,
+      "previousClose": 14.9,
+      "change": -0.14,
+      "changePct": -0.9396,
+      "asOf": "2026-12-29T15:21:19Z",
       "digits": 2,
       "sparkline": [
         14.85,
@@ -154,7 +153,8 @@
         14.89,
         14.89,
         14.88,
-        14.9
+        14.9,
+        14.76
       ],
       "sessionDate": "2026-12-28"
     },
@@ -165,93 +165,30 @@
       "venue": "NASDAQ",
       "currency": "USD",
       "session": "us",
-      "price": 124.33,
-      "previousClose": 124.71,
-      "change": -0.38,
-      "changePct": -0.3047,
-      "asOf": "2026-12-28T21:00:00Z",
+      "price": 124.31,
+      "previousClose": 124.33,
+      "change": -0.02,
+      "changePct": -0.0161,
+      "asOf": "2026-12-29T15:37:07Z",
       "digits": 2,
       "sparkline": [
-        124.7,
-        124.93,
-        124.64,
-        125.02,
-        125.04,
-        124.745,
-        124.35,
-        124.6,
-        124.685,
-        124.5,
-        124.68,
-        124.61,
-        124.545,
-        124.5901,
-        124.7,
-        124.83,
-        124.71,
-        124.72,
-        124.59,
-        124.66,
-        124.76,
-        124.83,
-        124.75,
-        124.72,
-        124.65,
-        124.62,
-        124.54,
-        124.5,
-        124.625,
-        124.665,
-        124.46,
-        124.46,
-        124.475,
-        124.52,
-        124.46,
-        124.37,
-        124.44,
-        124.36,
+        123.98,
+        124.318,
+        124.295,
+        124.45,
+        124.55,
+        124.485,
+        124.51,
         124.43,
-        124.595,
-        124.5599,
-        124.63,
-        124.64,
-        124.595,
-        124.63,
-        124.625,
-        124.65,
-        124.71,
-        124.81,
-        124.77,
-        124.79,
-        124.69,
-        124.62,
-        124.6441,
-        124.56,
-        124.59,
-        124.59,
-        124.665,
-        124.71,
-        124.69,
-        124.7392,
-        124.7229,
-        124.645,
-        124.64,
-        124.63,
-        124.57,
-        124.65,
-        124.67,
-        124.54,
-        124.35,
-        124.315,
-        124.25,
-        124.24,
-        124.22,
-        124.275,
-        124.16,
-        124.48,
-        124.32
+        124.31,
+        124.06,
+        124.12,
+        124.17,
+        124.38,
+        124.32,
+        124.315
       ],
-      "sessionDate": "2026-12-28"
+      "sessionDate": "2026-12-29"
     },
     "nvda": {
       "symbol": "NVDA",
@@ -260,231 +197,193 @@
       "venue": "NASDAQ",
       "currency": "USD",
       "session": "us",
-      "price": 141.85,
-      "previousClose": 141.83,
-      "change": 0.02,
-      "changePct": 0.0141,
-      "asOf": "2026-12-28T21:00:00Z",
+      "price": 141.78,
+      "previousClose": 141.85,
+      "change": -0.07,
+      "changePct": -0.0493,
+      "asOf": "2026-12-29T15:38:31Z",
       "digits": 2,
       "sparkline": [
-        139.4,
-        138.515,
-        138.645,
-        138.49,
-        139.25,
-        139.18,
-        139.7897,
-        139.455,
-        140.05,
-        140.13,
-        139.855,
-        139.825,
-        139.9,
-        139.685,
-        139.4599,
-        139.687,
-        139.7801,
-        139.64,
-        139.765,
-        139.799,
-        139.995,
-        139.85,
-        139.735,
-        140.015,
-        140.555,
-        140.4199,
-        140.615,
-        140.9,
-        140.685,
-        140.735,
-        140.5799,
-        140.3688,
-        140.345,
-        140.325,
-        140.33,
-        140.14,
-        140.05,
-        140.135,
-        139.96,
-        140.029,
-        139.88,
-        139.82,
-        140.0297,
-        140.15,
-        140.27,
-        140.235,
-        140.33,
-        140.39,
-        140.445,
-        140.57,
-        140.705,
-        140.58,
-        140.445,
-        140.4699,
-        140.485,
-        140.505,
-        140.795,
-        140.98,
-        141.1,
-        140.988,
-        140.99,
-        141.2257,
-        141.24,
-        141.52,
-        141.605,
-        141.7,
-        142.005,
-        141.935,
-        142.075,
-        142.06,
-        142.27,
-        141.9,
-        142.045,
-        141.94,
-        141.724,
-        141.85,
-        141.615,
-        141.87
+        142.865,
+        141.97,
+        141.7701,
+        141.44,
+        141.27,
+        141.565,
+        141.6864,
+        141.43,
+        141.5684,
+        141.895,
+        142.055,
+        142.16,
+        141.835,
+        141.72,
+        141.775
       ],
-      "sessionDate": "2026-12-28"
+      "sessionDate": "2026-12-29"
     }
   },
   "ticker": {
     "sp500": {
       "symbol": "^GSPC",
       "name": "S&P 500",
-      "price": 7418.97,
-      "change": -11.96,
-      "changePct": -0.1609,
+      "price": 7404.8,
+      "change": -14.17,
+      "changePct": -0.191,
       "digits": 2,
-      "asOf": "2026-12-28T21:36:52Z"
+      "asOf": "2026-12-29T15:38:31Z"
     },
     "dow": {
       "symbol": "^DJI",
       "name": "DOW",
-      "price": 50481.92,
-      "change": -57.23,
-      "changePct": -0.1132,
+      "price": 50447.38,
+      "change": -34.54,
+      "changePct": -0.0684,
       "digits": 2,
-      "asOf": "2026-12-28T21:36:55Z"
+      "asOf": "2026-12-29T15:38:31Z"
     },
     "dax": {
       "symbol": "^GDAXI",
       "name": "DAX",
-      "price": 26454.58,
-      "change": 148.96,
-      "changePct": 0.5663,
+      "price": 26509.63,
+      "change": 55.05,
+      "changePct": 0.2081,
       "digits": 2,
-      "asOf": "2026-12-28T17:00:00Z"
+      "asOf": "2026-12-29T15:23:30Z"
     },
     "eurusd": {
       "symbol": "EURUSD=X",
       "name": "EUR/USD",
-      "price": 1.067,
-      "change": -0.0005,
-      "changePct": -0.0468,
+      "price": 1.0676,
+      "change": 0.0001,
+      "changePct": 0.0094,
       "digits": 4,
-      "asOf": "2026-12-29T04:11:43Z"
+      "asOf": "2026-12-29T15:37:43Z"
     }
   },
   "headlines": {
     "bayer": [
       {
-        "title": "Bayer (XTRA:BAYN) Stock Looks Discounted Against Its Sales Base",
-        "source": "Yahoo Finance",
-        "publishedAt": "2026-12-16T18:14:56Z"
+        "title": "Bayer's $7.25 billion Roundup settlement faces appeals from US cancer patients",
+        "source": "Reuters",
+        "publishedAt": "2026-12-24T19:33:16Z"
       },
       {
-        "title": "Bayer (XTRA:BAYN), Why Is Its Latest Update Drawing Fresh Attention?",
-        "source": "Yahoo Finance",
-        "publishedAt": "2026-12-16T17:12:47Z"
+        "title": "Fierce Pharma Asia\u2014Takeda\u2019s refocus; Eisai\u2019s new CEO; Bayer\u2019s $1B siRNA deal",
+        "source": "Fierce Pharma",
+        "publishedAt": "2026-12-18T08:00:00Z"
       },
       {
-        "title": "Bayer backs cardiovascular pipeline through \u20ac1bn Ribo deal",
-        "source": "Yahoo Finance",
-        "publishedAt": "2026-12-16T16:08:39Z"
+        "title": "China's Suzhou Ribo, Bayer sign $1.1 billion deal for heart-targeted RNA therapy",
+        "source": "Reuters",
+        "publishedAt": "2026-12-16T08:00:00Z"
       },
       {
-        "title": "Radiation Dose Management Market Forecast to Grow from $510 Million (2026) to $960 Million by 2031, Profiling Bayer, GE HealthCare, Siemens Healthineers & 22 Other Key Players",
-        "source": "Yahoo Finance",
-        "publishedAt": "2026-12-16T16:08:00Z"
+        "title": "Bayer Says Gene-Edited Seeds Likely to Hit Market in Next Decade",
+        "source": "Bloomberg",
+        "publishedAt": "2026-12-08T08:00:00Z"
       }
     ],
     "walmart": [
       {
-        "title": "Walmart (WMT) Received FTC Information Orders Over Personalized Pricing",
-        "source": "Yahoo Finance",
-        "publishedAt": "2026-12-28T16:06:07Z"
+        "title": "Disney Names Former Walmart CEO Doug McMillon to Board",
+        "source": "Bloomberg",
+        "publishedAt": "2026-12-03T08:00:00Z"
       },
       {
-        "title": "Diesel Fell $1.74. Does Walmart Stock Gain?",
-        "source": "Yahoo Finance",
-        "publishedAt": "2026-12-28T14:35:06Z"
+        "title": "Walmart hikes outlook as CEO tells CNBC retailer aims to keep prices low despite soaring fuel costs",
+        "source": "CNBC",
+        "publishedAt": "2026-11-19T08:00:00Z"
       },
       {
-        "title": "Can Walmart Sustain Double-Digit Digital Incremental Margins in 2027?",
-        "source": "Yahoo Finance",
-        "publishedAt": "2026-12-28T12:18:00Z"
+        "title": "Walmart raises its outlook for the year for the 3rd time after a solid quarter, fuled by e-commerce",
+        "source": "AP News",
+        "publishedAt": "2026-11-19T08:00:00Z"
       },
       {
-        "title": "Walmart Is Up 10.6% in 2026 While Target Soared 57.1%. Its Cash Flow Is the Catch",
-        "source": "Yahoo Finance",
-        "publishedAt": "2026-12-28T08:55:37Z"
+        "title": "Walmart warns of fuel cost pressure, lifts annual targets ahead of holidays",
+        "source": "Reuters",
+        "publishedAt": "2026-11-19T08:00:00Z"
       }
     ],
     "nvidia": [
       {
-        "title": "Nvidia Is Down Over 20% for 2026. The S&P 500 Is Up 8%. Here's What $10,000 in Each Could Be Worth in 2030.",
-        "source": "Yahoo Finance",
-        "publishedAt": "2026-12-29T03:50:02Z"
+        "title": "How Megaspeed Became a Conduit for Nvidia Chips to China",
+        "source": "The New York Times",
+        "publishedAt": "2026-12-29T10:01:06Z"
       },
       {
-        "title": "Why Nvidia and Micron stocks hold the S&P 500\u2019s 2027 fate",
-        "source": "Yahoo Finance",
-        "publishedAt": "2026-12-29T03:03:00Z"
+        "title": "Singapore charges Megaspeed in case linked to Nvidia chip smuggling",
+        "source": "The Washington Post",
+        "publishedAt": "2026-12-29T04:00:00Z"
       },
       {
-        "title": "Singapore charges Megaspeed over alleged Nvidia chip smuggling",
-        "source": "Yahoo Finance",
-        "publishedAt": "2026-12-29T02:45:39Z"
+        "title": "Nvidia may be a coiled spring. Here's how Mike Khouw is trading it",
+        "source": "CNBC",
+        "publishedAt": "2026-12-28T16:59:21Z"
       },
       {
-        "title": "Did Anthropic Just Say \"Checkmate\" to Nvidia?",
-        "source": "Yahoo Finance",
-        "publishedAt": "2026-12-29T01:20:03Z"
+        "title": "Singapore Charges Megaspeed in Nvidia Chip Diversion Case",
+        "source": "The New York Times",
+        "publishedAt": "2026-12-28T06:10:17Z"
       }
     ],
     "top": [
       {
-        "title": "Cubans in Florida rejoice, see glimmer of hope in US strike",
-        "source": "NPR",
-        "publishedAt": "2026-12-28T23:12:47Z"
+        "title": "California braces for days of storms that could trigger mudslides, floods",
+        "source": "The Washington Post",
+        "publishedAt": "2026-12-29T14:32:24Z"
       },
       {
-        "title": "Cuba vows defiance after U.S. military strikes",
-        "source": "NPR",
-        "publishedAt": "2026-12-28T21:59:07Z"
+        "title": "Inside the Trump circle\u2019s scramble for the spoils of Venezuela",
+        "source": "Reuters",
+        "publishedAt": "2026-12-29T11:06:50Z"
       },
       {
-        "title": "Military analyst calls U.S. strikes on Cuba 'reckless'",
-        "source": "NPR",
-        "publishedAt": "2026-12-28T21:56:21Z"
+        "title": "Incoming Senate Foreign Relations Chair Says Rubio Alerted Him Before Attack",
+        "source": "WSJ",
+        "publishedAt": "2026-12-29T10:16:00Z"
       },
       {
-        "title": "Trump invokes the Monroe Doctrine to justify attacking Cuba. Here's its history",
-        "source": "NPR",
-        "publishedAt": "2026-12-28T19:34:09Z"
+        "title": "A Dramatic U.S. Attack, but Cuba Has Already Suffered a Year of Crisis",
+        "source": "The New York Times",
+        "publishedAt": "2026-12-29T10:01:52Z"
       }
     ]
   },
-  "releases": [],
+  "releases": [
+    {
+      "eventId": "bayer-q3-2026",
+      "title": "Earnings call transcript: Bayer Q3 2026 beats outlook, shares jump 7%",
+      "source": "Investing",
+      "publishedAt": "2026-11-03T08:00:00Z",
+      "release": true
+    },
+    {
+      "eventId": "bayer-q3-2026",
+      "title": "Q3 2026 Bayer AG Earnings Call Transcript",
+      "source": "GuruFocus",
+      "publishedAt": "2026-11-03T08:00:00Z",
+      "release": true
+    },
+    {
+      "eventId": "bayer-q3-2026",
+      "title": "Earnings call transcript: Bayer Q3 2026 misses EPS but lifts outlook",
+      "source": "Investing",
+      "publishedAt": "2026-11-03T08:00:00Z",
+      "release": true
+    },
+    {
+      "eventId": "bayer-q3-2026",
+      "title": "Bayer Q3 2026 slides: pharma momentum drives outlook upgrade",
+      "source": "Investing",
+      "publishedAt": "2026-11-03T08:00:00Z",
+      "release": true
+    }
+  ],
   "releaseFigures": {},
   "dailyCloses": {
     "bayn": [
-      {
-        "date": "2026-12-04",
-        "close": 55.24
-      },
       {
         "date": "2026-12-07",
         "close": 54.82
@@ -540,13 +439,13 @@
       {
         "date": "2026-12-28",
         "close": 55.96
+      },
+      {
+        "date": "2026-12-29",
+        "close": 55.38
       }
     ],
     "bayry": [
-      {
-        "date": "2026-12-07",
-        "close": 14.99
-      },
       {
         "date": "2026-12-08",
         "close": 14.82
@@ -601,14 +500,14 @@
       },
       {
         "date": "2026-12-28",
-        "close": 14.9
+        "close": 14.91
+      },
+      {
+        "date": "2026-12-29",
+        "close": 14.76
       }
     ],
     "dax": [
-      {
-        "date": "2026-12-04",
-        "close": 25917.0508
-      },
       {
         "date": "2026-12-07",
         "close": 25799.3594
@@ -664,6 +563,10 @@
       {
         "date": "2026-12-28",
         "close": 26454.5801
+      },
+      {
+        "date": "2026-12-29",
+        "close": 26506.4004
       }
     ]
   }
