@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-28T17:31:03Z",
+  "updatedAt": "2026-12-29T01:15:13Z",
   "delayNote": "Quotes delayed 15 min",
   "degraded": false,
   "provenance": [
     "nasdaq check skipped",
-    "ECB reference 1.0677 on 2026-12-28 vs Yahoo spot 1.0669",
-    "Bayer ADR ratio check 4.00 ordinary shares"
+    "ECB reference 1.0677 on 2026-12-28 vs Yahoo spot 1.0677",
+    "Bayer ADR ratio check 4.01 ordinary shares"
   ],
   "quotes": {
     "bayn": {
@@ -113,11 +113,11 @@
       "venue": "OTC",
       "currency": "USD",
       "session": "us",
-      "price": 14.92,
+      "price": 14.9,
       "previousClose": 15.0,
-      "change": -0.08,
-      "changePct": -0.5333,
-      "asOf": "2026-12-28T17:12:24Z",
+      "change": -0.1,
+      "changePct": -0.6667,
+      "asOf": "2026-12-28T20:58:40Z",
       "digits": 2,
       "sparkline": [
         14.85,
@@ -133,7 +133,28 @@
         14.9,
         14.91,
         14.93,
-        14.92
+        14.92,
+        14.92,
+        14.92,
+        14.9,
+        14.9,
+        14.9,
+        14.9,
+        14.9,
+        14.9,
+        14.89,
+        14.9,
+        14.9,
+        14.89,
+        14.89,
+        14.89,
+        14.9,
+        14.9,
+        14.9,
+        14.89,
+        14.89,
+        14.88,
+        14.9
       ],
       "sessionDate": "2026-12-28"
     },
@@ -144,11 +165,11 @@
       "venue": "NASDAQ",
       "currency": "USD",
       "session": "us",
-      "price": 124.37,
+      "price": 124.33,
       "previousClose": 124.71,
-      "change": -0.34,
-      "changePct": -0.2726,
-      "asOf": "2026-12-28T17:29:25Z",
+      "change": -0.38,
+      "changePct": -0.3047,
+      "asOf": "2026-12-28T21:00:00Z",
       "digits": 2,
       "sparkline": [
         124.7,
@@ -186,8 +207,49 @@
         124.475,
         124.52,
         124.46,
-        124.3601,
-        124.37
+        124.37,
+        124.44,
+        124.36,
+        124.43,
+        124.595,
+        124.5599,
+        124.63,
+        124.64,
+        124.595,
+        124.63,
+        124.625,
+        124.65,
+        124.71,
+        124.81,
+        124.77,
+        124.79,
+        124.69,
+        124.62,
+        124.6441,
+        124.56,
+        124.59,
+        124.59,
+        124.665,
+        124.71,
+        124.69,
+        124.7392,
+        124.7229,
+        124.645,
+        124.64,
+        124.63,
+        124.57,
+        124.65,
+        124.67,
+        124.54,
+        124.35,
+        124.315,
+        124.25,
+        124.24,
+        124.22,
+        124.275,
+        124.16,
+        124.48,
+        124.32
       ],
       "sessionDate": "2026-12-28"
     },
@@ -198,11 +260,11 @@
       "venue": "NASDAQ",
       "currency": "USD",
       "session": "us",
-      "price": 140.1,
+      "price": 141.85,
       "previousClose": 141.83,
-      "change": -1.73,
-      "changePct": -1.2198,
-      "asOf": "2026-12-28T17:30:47Z",
+      "change": 0.02,
+      "changePct": 0.0141,
+      "asOf": "2026-12-28T21:00:00Z",
       "digits": 2,
       "sparkline": [
         139.4,
@@ -241,7 +303,48 @@
         140.325,
         140.33,
         140.14,
-        140.105
+        140.05,
+        140.135,
+        139.96,
+        140.029,
+        139.88,
+        139.82,
+        140.0297,
+        140.15,
+        140.27,
+        140.235,
+        140.33,
+        140.39,
+        140.445,
+        140.57,
+        140.705,
+        140.58,
+        140.445,
+        140.4699,
+        140.485,
+        140.505,
+        140.795,
+        140.98,
+        141.1,
+        140.988,
+        140.99,
+        141.2257,
+        141.24,
+        141.52,
+        141.605,
+        141.7,
+        142.005,
+        141.935,
+        142.075,
+        142.06,
+        142.27,
+        141.9,
+        142.045,
+        141.94,
+        141.724,
+        141.85,
+        141.615,
+        141.87
       ],
       "sessionDate": "2026-12-28"
     }
@@ -250,20 +353,20 @@
     "sp500": {
       "symbol": "^GSPC",
       "name": "S&P 500",
-      "price": 7405.54,
-      "change": -25.39,
-      "changePct": -0.3417,
+      "price": 7418.97,
+      "change": -11.96,
+      "changePct": -0.1609,
       "digits": 2,
-      "asOf": "2026-12-28T17:30:49Z"
+      "asOf": "2026-12-28T21:36:52Z"
     },
     "dow": {
       "symbol": "^DJI",
       "name": "DOW",
-      "price": 50512.51,
-      "change": -26.64,
-      "changePct": -0.0527,
+      "price": 50481.92,
+      "change": -57.23,
+      "changePct": -0.1132,
       "digits": 2,
-      "asOf": "2026-12-28T17:30:48Z"
+      "asOf": "2026-12-28T21:36:55Z"
     },
     "dax": {
       "symbol": "^GDAXI",
@@ -277,11 +380,11 @@
     "eurusd": {
       "symbol": "EURUSD=X",
       "name": "EUR/USD",
-      "price": 1.0669,
-      "change": -0.0035,
-      "changePct": -0.327,
+      "price": 1.0677,
+      "change": 0.0002,
+      "changePct": 0.0187,
       "digits": 4,
-      "asOf": "2026-12-28T17:30:45Z"
+      "asOf": "2026-12-29T01:14:44Z"
     }
   },
   "headlines": {
@@ -309,9 +412,9 @@
     ],
     "walmart": [
       {
-        "title": "Walmart bets on East Valley growth with first new Phoenix-area store since 2017",
-        "source": "The Business Journals",
-        "publishedAt": "2026-12-23T12:45:00Z"
+        "title": "Who leads the NBA Vegas ownership group? Meet Nancy Walton Laurie and her Walmart ties - The Athletic",
+        "source": "The New York Times",
+        "publishedAt": "2026-12-23T14:57:10Z"
       },
       {
         "title": "Disney Names Former Walmart CEO Doug McMillon to Board",
@@ -331,46 +434,46 @@
     ],
     "nvidia": [
       {
+        "title": "The indispensable truth about the replaceable Huang and Nvidia",
+        "source": "Fortune",
+        "publishedAt": "2026-12-28T22:30:00Z"
+      },
+      {
+        "title": "Singapore charges Megaspeed in case linked to Nvidia chip smuggling",
+        "source": "The Washington Post",
+        "publishedAt": "2026-12-28T20:01:43Z"
+      },
+      {
+        "title": "Singapore Charges Megaspeed in Nvidia Chip Diversion Case",
+        "source": "The New York Times",
+        "publishedAt": "2026-12-28T19:03:14Z"
+      },
+      {
         "title": "Nvidia may be a coiled spring. Here's how Mike Khouw is trading it",
         "source": "CNBC",
         "publishedAt": "2026-12-28T16:59:21Z"
-      },
-      {
-        "title": "Nvidia could shift to a chip-rental model: Intelligent Alpha CEO Doug Clinton",
-        "source": "CNBC",
-        "publishedAt": "2026-12-28T13:23:10Z"
-      },
-      {
-        "title": "Singapore prosecutors charge Megaspeed in case linked to Nvidia chips",
-        "source": "Reuters",
-        "publishedAt": "2026-12-28T10:56:26Z"
-      },
-      {
-        "title": "How One Trader Tried to Ride Out the Nvidia Storm",
-        "source": "The New York Times",
-        "publishedAt": "2026-12-28T10:01:52Z"
       }
     ],
     "top": [
       {
-        "title": "What to know about how new US chip export curbs would impact China and the world",
+        "title": "Flight disruptions ripple across the Americas after US attack on Cuba",
         "source": "AP News",
-        "publishedAt": "2026-12-28T15:59:00Z"
+        "publishedAt": "2026-12-28T23:52:00Z"
       },
       {
-        "title": "Cuba Live Updates: U.S. Launches Military Strikes Targeting Drones and Missiles, Trump Says",
+        "title": "California Storms Bring Heavy Rain, Snow and Winds This Week",
         "source": "The New York Times",
-        "publishedAt": "2026-12-28T15:30:23Z"
+        "publishedAt": "2026-12-28T23:25:29Z"
       },
       {
-        "title": "Trump calls Taiwan part of China in social media post",
-        "source": "Reuters",
-        "publishedAt": "2026-12-28T14:38:41Z"
+        "title": "Visual Analysis Undercuts Trump\u2019s Claim That Cuban Drones Were a Threat",
+        "source": "The New York Times",
+        "publishedAt": "2026-12-28T22:30:18Z"
       },
       {
-        "title": "Years into New Hampshire's youth detention scandal, dozens of victims have died waiting for justice",
-        "source": "AP News",
-        "publishedAt": "2026-12-28T13:07:00Z"
+        "title": "Rubio Contacted More Than a Dozen Members of Congress, State Department Says",
+        "source": "WSJ",
+        "publishedAt": "2026-12-28T22:09:00Z"
       }
     ]
   },
@@ -527,7 +630,7 @@
       },
       {
         "date": "2026-12-28",
-        "close": 14.92
+        "close": 14.9
       }
     ],
     "dax": [
@@ -586,10 +689,6 @@
       {
         "date": "2026-12-23",
         "close": 26305.6191
-      },
-      {
-        "date": "2026-12-28",
-        "close": 26454.5801
       }
     ]
   }
