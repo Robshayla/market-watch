@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-31T02:31:20Z",
+  "updatedAt": "2026-12-31T15:05:05Z",
   "delayNote": "Quotes delayed 15 min",
   "degraded": false,
   "provenance": [
     "nasdaq check skipped",
-    "ECB reference 1.0597 on 2026-12-30 vs Yahoo spot 1.0592",
-    "Bayer ADR ratio check 4.02 ordinary shares"
+    "ECB reference 1.0585 on 2026-12-31 vs Yahoo spot 1.0582",
+    "Bayer ADR ratio check 4.04 ordinary shares"
   ],
   "quotes": {
     "bayn": {
@@ -93,11 +93,11 @@
       "venue": "OTC",
       "currency": "USD",
       "session": "us",
-      "price": 14.67,
-      "previousClose": 14.72,
-      "change": -0.05,
-      "changePct": -0.3397,
-      "asOf": "2026-12-30T20:01:31Z",
+      "price": 14.6,
+      "previousClose": 14.67,
+      "change": -0.07,
+      "changePct": -0.4772,
+      "asOf": "2026-12-31T14:40:47Z",
       "digits": 2,
       "sparkline": [
         14.6,
@@ -124,7 +124,8 @@
         14.66,
         14.67,
         14.67,
-        14.67
+        14.67,
+        14.6
       ],
       "sessionDate": "2026-12-30"
     },
@@ -135,94 +136,23 @@
       "venue": "NASDAQ",
       "currency": "USD",
       "session": "us",
-      "price": 123.3,
-      "previousClose": 124.61,
-      "change": -1.31,
-      "changePct": -1.0513,
-      "asOf": "2026-12-30T21:00:00Z",
+      "price": 123.28,
+      "previousClose": 123.3,
+      "change": -0.02,
+      "changePct": -0.0162,
+      "asOf": "2026-12-31T15:03:27Z",
       "digits": 2,
       "sparkline": [
-        124.425,
-        124.41,
-        124.195,
-        123.81,
-        123.81,
-        123.72,
-        123.92,
-        123.885,
-        124.2899,
-        124.39,
-        124.225,
-        124.01,
-        124.04,
-        123.94,
-        123.91,
-        123.86,
-        123.87,
-        123.96,
-        124.075,
-        124.04,
-        124.06,
-        123.9,
-        123.86,
-        123.755,
-        123.74,
-        123.7899,
-        123.82,
-        123.78,
-        123.77,
-        123.73,
-        123.75,
-        123.66,
-        123.47,
-        123.415,
-        123.32,
-        123.33,
-        123.185,
-        123.21,
+        123.425,
+        123.02,
         123.22,
-        123.245,
-        123.18,
-        123.18,
-        123.295,
-        123.23,
-        123.165,
-        123.125,
-        123.17,
-        123.26,
-        123.175,
-        123.08,
-        123.13,
-        123.1236,
-        123.17,
-        122.97,
-        123.13,
-        123.13,
         123.16,
-        123.17,
-        123.19,
         123.21,
-        123.3828,
-        123.3,
-        123.3181,
-        123.45,
-        123.43,
-        123.4,
-        123.45,
-        123.3799,
-        123.385,
-        123.4,
-        123.42,
-        123.44,
-        123.4,
-        123.41,
-        123.42,
-        123.53,
-        123.61,
-        123.25,
-        123.3
+        123.21,
+        123.26,
+        123.28
       ],
-      "sessionDate": "2026-12-30"
+      "sessionDate": "2026-12-31"
     },
     "nvda": {
       "symbol": "NVDA",
@@ -231,114 +161,43 @@
       "venue": "NASDAQ",
       "currency": "USD",
       "session": "us",
-      "price": 136.67,
-      "previousClose": 140.11,
-      "change": -3.44,
-      "changePct": -2.4552,
-      "asOf": "2026-12-30T21:00:00Z",
+      "price": 136.08,
+      "previousClose": 136.67,
+      "change": -0.59,
+      "changePct": -0.4317,
+      "asOf": "2026-12-31T15:04:50Z",
       "digits": 2,
       "sparkline": [
-        138.81,
-        137.26,
-        137.4,
-        138.29,
-        138.495,
-        138.75,
-        138.7,
-        138.545,
-        138.2843,
-        138.05,
-        138.16,
-        137.975,
-        137.7666,
-        137.643,
-        137.45,
-        137.95,
-        137.8,
-        137.47,
-        137.64,
-        137.5001,
-        137.365,
-        137.235,
-        137.02,
-        137.094,
-        137.305,
-        137.11,
-        137.0894,
-        136.9336,
-        137.1515,
-        137.01,
-        136.83,
-        136.8001,
-        136.805,
-        136.9589,
-        137.015,
-        137.0,
-        137.03,
-        137.035,
-        136.9327,
-        136.755,
-        136.825,
-        136.645,
-        136.625,
-        136.6264,
-        136.415,
-        136.67,
-        136.69,
-        136.675,
-        136.665,
-        136.585,
-        136.515,
-        136.49,
-        136.1388,
-        136.2299,
-        135.9762,
-        136.055,
-        135.96,
-        135.79,
-        135.49,
-        135.51,
-        135.525,
-        135.345,
-        135.785,
-        135.982,
-        136.0301,
-        136.025,
-        135.852,
-        135.795,
-        135.9,
-        136.115,
-        136.335,
-        136.28,
-        136.5,
-        136.581,
-        136.3234,
-        136.47,
-        136.71,
-        136.575,
-        136.67
+        135.83,
+        135.5816,
+        135.8,
+        135.45,
+        135.595,
+        136.5972,
+        136.3,
+        136.08
       ],
-      "sessionDate": "2026-12-30"
+      "sessionDate": "2026-12-31"
     }
   },
   "ticker": {
     "sp500": {
       "symbol": "^GSPC",
       "name": "S&P 500",
-      "price": 7331.44,
-      "change": -61.96,
-      "changePct": -0.838,
+      "price": 7296.56,
+      "change": -34.88,
+      "changePct": -0.4758,
       "digits": 2,
-      "asOf": "2026-12-30T21:31:57Z"
+      "asOf": "2026-12-31T15:04:51Z"
     },
     "dow": {
       "symbol": "^DJI",
       "name": "DOW",
-      "price": 49962.51,
-      "change": -493.43,
-      "changePct": -0.9779,
+      "price": 49694.25,
+      "change": -268.26,
+      "changePct": -0.5369,
       "digits": 2,
-      "asOf": "2026-12-30T21:32:20Z"
+      "asOf": "2026-12-31T15:04:51Z"
     },
     "dax": {
       "symbol": "^GDAXI",
@@ -352,24 +211,24 @@
     "eurusd": {
       "symbol": "EURUSD=X",
       "name": "EUR/USD",
-      "price": 1.0592,
-      "change": -0.0011,
-      "changePct": -0.1037,
+      "price": 1.0582,
+      "change": -0.0021,
+      "changePct": -0.1981,
       "digits": 4,
-      "asOf": "2026-12-31T02:30:44Z"
+      "asOf": "2026-12-31T15:04:45Z"
     }
   },
   "headlines": {
     "bayer": [
       {
-        "title": "Bayer's $7.25 billion Roundup settlement faces appeals from US cancer patients",
-        "source": "Reuters",
-        "publishedAt": "2026-12-24T19:33:16Z"
-      },
-      {
         "title": "Fierce Pharma Asia\u2014Takeda\u2019s refocus; Eisai\u2019s new CEO; Bayer\u2019s $1B siRNA deal",
         "source": "Fierce Pharma",
         "publishedAt": "2026-12-18T08:00:00Z"
+      },
+      {
+        "title": "Bayer Signs Drug Accord With China\u2019s Ribo for Up to \u20ac1 Billion",
+        "source": "Bloomberg",
+        "publishedAt": "2026-12-16T08:00:00Z"
       },
       {
         "title": "China's Suzhou Ribo, Bayer sign $1.1 billion deal for heart-targeted RNA therapy",
@@ -384,9 +243,9 @@
     ],
     "walmart": [
       {
-        "title": "Corgi Appoints Jessica Caris, Former Bloomberg Reporter, CNN Producer and Walmart Executive, as Chief Communications Officer",
-        "source": "Yahoo Finance",
-        "publishedAt": "2026-12-29T23:43:00Z"
+        "title": "Walmart Accuses Patent Owners of Baseless Infringement Campaign",
+        "source": "Bloomberg Law News",
+        "publishedAt": "2026-12-30T19:44:00Z"
       },
       {
         "title": "Walmart holds metro Birmingham grocery lead while second-place rival adds stores",
@@ -406,46 +265,46 @@
     ],
     "nvidia": [
       {
-        "title": "Google expects to roughly match Nvidia's AI-chip production in 2027, Reuters reports",
-        "source": "Superpower Daily",
-        "publishedAt": "2026-12-31T00:47:00Z"
-      },
-      {
         "title": "Nvidia Stock Could Pay The Price For A $518 Billion Bet In 2027",
         "source": "Forbes",
         "publishedAt": "2026-12-30T21:00:40Z"
       },
       {
-        "title": "Nvidia's grip on AI market loosens as Huang's troubles persist",
-        "source": "Reuters",
-        "publishedAt": "2026-12-30T11:13:37Z"
+        "title": "How China\u2019s illicit Nvidia chip trade intersects with its AI industry",
+        "source": "Financial Times",
+        "publishedAt": "2026-12-30T05:01:10Z"
       },
       {
-        "title": "How Megaspeed Became a Conduit for Nvidia Chips to China",
-        "source": "The New York Times",
-        "publishedAt": "2026-12-30T10:17:00Z"
+        "title": "Nvidia's grip on AI market loosens as Huang's troubles persist",
+        "source": "Reuters",
+        "publishedAt": "2026-12-29T17:09:26Z"
+      },
+      {
+        "title": "Singapore Charges Megaspeed Over Transfer of Servers With Nvidia AI Chips",
+        "source": "WSJ",
+        "publishedAt": "2026-12-28T06:07:00Z"
       }
     ],
     "top": [
       {
-        "title": "Trump Weighing New Round of Major Strikes Against Iran",
-        "source": "The New York Times",
-        "publishedAt": "2026-12-31T00:28:42Z"
-      },
-      {
-        "title": "Special meeting to speed up Trump\u2019s construction projects can proceed, judge rules",
+        "title": "How Trump\u2019s golf club manager guided the flawed Reflecting Pool renovation",
         "source": "The Washington Post",
-        "publishedAt": "2026-12-31T00:28:32Z"
+        "publishedAt": "2026-12-31T14:37:06Z"
       },
       {
-        "title": "Bryan Kohberger\u2019s Family Discussed Idaho Murders Before His Arrest",
-        "source": "The New York Times",
-        "publishedAt": "2026-12-31T00:14:15Z"
+        "title": "US intelligence has not found that Cuba is developing missiles cited by Trump, sources say",
+        "source": "Reuters",
+        "publishedAt": "2026-12-31T14:22:13Z"
       },
       {
-        "title": "Washington Supreme Court upholds pause on trans sports ban",
-        "source": "The Washington Post",
-        "publishedAt": "2026-12-31T00:05:47Z"
+        "title": "Trump signs bill banning Chinese autos from US for at least 15 years, handing a win to US automakers",
+        "source": "AP News",
+        "publishedAt": "2026-12-31T13:19:00Z"
+      },
+      {
+        "title": "Trump Is Considering New Strikes on Iran",
+        "source": "WSJ",
+        "publishedAt": "2026-12-31T12:47:00Z"
       }
     ]
   },
@@ -461,13 +320,6 @@
       "eventId": "bayer-q3-2026",
       "title": "Q3 2026 Bayer AG Earnings Call Transcript",
       "source": "GuruFocus",
-      "publishedAt": "2026-11-03T08:00:00Z",
-      "release": true
-    },
-    {
-      "eventId": "bayer-q3-2026",
-      "title": "Earnings call transcript: Bayer Q3 2026 misses EPS but lifts outlook",
-      "source": "Investing",
       "publishedAt": "2026-11-03T08:00:00Z",
       "release": true
     },
@@ -537,13 +389,13 @@
       {
         "date": "2026-12-29",
         "close": 55.38
+      },
+      {
+        "date": "2026-12-30",
+        "close": 55.74
       }
     ],
     "bayry": [
-      {
-        "date": "2026-12-09",
-        "close": 15.0
-      },
       {
         "date": "2026-12-10",
         "close": 14.41
@@ -598,7 +450,11 @@
       },
       {
         "date": "2026-12-30",
-        "close": 14.67
+        "close": 14.65
+      },
+      {
+        "date": "2026-12-31",
+        "close": 14.6
       }
     ],
     "dax": [
@@ -657,6 +513,10 @@
       {
         "date": "2026-12-29",
         "close": 26493.6406
+      },
+      {
+        "date": "2026-12-30",
+        "close": 26585.0605
       }
     ]
   }
