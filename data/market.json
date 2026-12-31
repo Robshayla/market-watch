@@ -1,10 +1,10 @@
 {
-  "updatedAt": "2026-12-30T21:04:33Z",
+  "updatedAt": "2026-12-31T01:44:05Z",
   "delayNote": "Quotes delayed 15 min",
   "degraded": false,
   "provenance": [
     "nasdaq check skipped",
-    "ECB reference 1.0597 on 2026-12-30 vs Yahoo spot 1.0600",
+    "ECB reference 1.0597 on 2026-12-30 vs Yahoo spot 1.0599",
     "Bayer ADR ratio check 4.03 ordinary shares"
   ],
   "quotes": {
@@ -325,11 +325,11 @@
     "sp500": {
       "symbol": "^GSPC",
       "name": "S&P 500",
-      "price": 7331.43,
-      "change": -61.97,
-      "changePct": -0.8382,
+      "price": 7331.44,
+      "change": -61.96,
+      "changePct": -0.838,
       "digits": 2,
-      "asOf": "2026-12-30T21:04:19Z"
+      "asOf": "2026-12-30T21:31:57Z"
     },
     "dow": {
       "symbol": "^DJI",
@@ -338,7 +338,7 @@
       "change": -493.43,
       "changePct": -0.9779,
       "digits": 2,
-      "asOf": "2026-12-30T21:04:18Z"
+      "asOf": "2026-12-30T21:32:20Z"
     },
     "dax": {
       "symbol": "^GDAXI",
@@ -352,11 +352,11 @@
     "eurusd": {
       "symbol": "EURUSD=X",
       "name": "EUR/USD",
-      "price": 1.06,
-      "change": -0.003,
-      "changePct": -0.2822,
+      "price": 1.0599,
+      "change": -0.0004,
+      "changePct": -0.0377,
       "digits": 4,
-      "asOf": "2026-12-30T21:03:43Z"
+      "asOf": "2026-12-31T01:43:43Z"
     }
   },
   "headlines": {
@@ -406,46 +406,46 @@
     ],
     "nvidia": [
       {
-        "title": "How Megaspeed Became a Conduit for Nvidia Chips to China",
-        "source": "The New York Times",
-        "publishedAt": "2026-12-30T20:37:19Z"
+        "title": "Google expects to roughly match Nvidia's AI-chip production in 2027, Reuters reports",
+        "source": "Superpower Daily",
+        "publishedAt": "2026-12-31T00:47:00Z"
       },
       {
-        "title": "Indonesia says it does not re-export Nvidia chips",
-        "source": "Reuters",
-        "publishedAt": "2026-12-30T08:34:28Z"
-      },
-      {
-        "title": "How China\u2019s illicit Nvidia chip trade intersects with its AI industry",
-        "source": "Financial Times",
-        "publishedAt": "2026-12-30T05:01:10Z"
+        "title": "Nvidia Stock Could Pay The Price For A $518 Billion Bet In 2027",
+        "source": "Forbes",
+        "publishedAt": "2026-12-30T21:00:40Z"
       },
       {
         "title": "Nvidia's grip on AI market loosens as Huang's troubles persist",
         "source": "Reuters",
-        "publishedAt": "2026-12-29T17:03:00Z"
+        "publishedAt": "2026-12-30T11:13:37Z"
+      },
+      {
+        "title": "A Spy Warning, Trump\u2019s Silence and the Undoing of Nvidia CEO Jensen Huang",
+        "source": "The New York Times",
+        "publishedAt": "2026-12-30T10:18:27Z"
       }
     ],
     "top": [
       {
-        "title": "Massive storm inflicts flooding in Bay Area as Southern California braces for heavy rain",
+        "title": "Blizzard conditions and flooding hit Northern California while rain moves into southern areas",
         "source": "AP News",
-        "publishedAt": "2026-12-30T20:16:00Z"
+        "publishedAt": "2026-12-31T01:27:00Z"
       },
       {
-        "title": "3 of the worst restaurant trends of 2026",
+        "title": "Marco Rubio dreamed of setting foot in a free Cuba. Now he has to deliver one.",
         "source": "The Washington Post",
-        "publishedAt": "2026-12-30T19:59:17Z"
+        "publishedAt": "2026-12-31T01:15:51Z"
       },
       {
-        "title": "Jury Will Not Be Sequestered During Lindsay Clancy Retrial, Judge Says",
+        "title": "Trump Weighing New Round of Major Strikes Against Iran",
         "source": "The New York Times",
-        "publishedAt": "2026-12-30T19:30:45Z"
+        "publishedAt": "2026-12-31T00:28:42Z"
       },
       {
-        "title": "Snap Will Pay $350 Million and Change Snapchat App Over Social Media Addiction Claims",
-        "source": "The New York Times",
-        "publishedAt": "2026-12-30T19:02:34Z"
+        "title": "Trump Issues Surprise Vetoes in New Challenge to Congress",
+        "source": "WSJ",
+        "publishedAt": "2026-12-30T23:32:00Z"
       }
     ]
   },
@@ -537,10 +537,6 @@
       {
         "date": "2026-12-29",
         "close": 55.38
-      },
-      {
-        "date": "2026-12-30",
-        "close": 55.74
       }
     ],
     "bayry": [
@@ -661,10 +657,6 @@
       {
         "date": "2026-12-29",
         "close": 26493.6406
-      },
-      {
-        "date": "2026-12-30",
-        "close": 26585.0605
       }
     ]
   }
