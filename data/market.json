@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2027-01-01T02:40:31Z",
+  "updatedAt": "2027-01-01T15:36:22Z",
   "delayNote": "Quotes delayed 15 min",
   "degraded": false,
   "provenance": [
     "nasdaq check skipped",
-    "ECB reference 1.0585 on 2026-12-31 vs Yahoo spot 1.0540",
-    "Bayer ADR ratio check 4.04 ordinary shares"
+    "ECB reference 1.0585 on 2026-12-31 vs Yahoo spot 1.0552",
+    "Bayer ADR ratio check 4.05 ordinary shares"
   ],
   "quotes": {
     "bayn": {
@@ -93,11 +93,11 @@
       "venue": "OTC",
       "currency": "USD",
       "session": "us",
-      "price": 14.56,
-      "previousClose": 14.67,
+      "price": 14.54,
+      "previousClose": 14.65,
       "change": -0.11,
-      "changePct": -0.7498,
-      "asOf": "2026-12-31T20:55:56Z",
+      "changePct": -0.7509,
+      "asOf": "2026-12-31T21:00:00Z",
       "digits": 2,
       "sparkline": [
         14.56,
@@ -127,7 +127,8 @@
         14.53,
         14.53,
         14.55,
-        14.56
+        14.56,
+        14.54
       ],
       "sessionDate": "2026-12-31"
     },
@@ -336,7 +337,7 @@
       "symbol": "^DJI",
       "name": "DOW",
       "price": 49520.78,
-      "change": -441.73,
+      "change": -441.72,
       "changePct": -0.8841,
       "digits": 2,
       "asOf": "2026-12-31T21:30:41Z"
@@ -353,11 +354,11 @@
     "eurusd": {
       "symbol": "EURUSD=X",
       "name": "EUR/USD",
-      "price": 1.054,
-      "change": 0.0,
-      "changePct": 0.0,
+      "price": 1.0552,
+      "change": 0.0012,
+      "changePct": 0.1139,
       "digits": 4,
-      "asOf": "2026-12-31T22:29:44Z"
+      "asOf": "2027-01-01T04:29:45Z"
     }
   },
   "headlines": {
@@ -385,11 +386,6 @@
     ],
     "walmart": [
       {
-        "title": "Walmart Accuses Patent Owners of Baseless Infringement Campaign",
-        "source": "Bloomberg Law News",
-        "publishedAt": "2026-12-30T19:44:00Z"
-      },
-      {
         "title": "Walmart holds metro Birmingham grocery lead while second-place rival adds stores",
         "source": "The Business Journals",
         "publishedAt": "2026-12-29T20:17:00Z"
@@ -403,9 +399,24 @@
         "title": "Walmart raises its outlook for the year for the 3rd time after a solid quarter, fuled by e-commerce",
         "source": "AP News",
         "publishedAt": "2026-11-19T08:00:00Z"
+      },
+      {
+        "title": "Walmart warns of fuel cost pressure, lifts annual targets ahead of holidays",
+        "source": "Reuters",
+        "publishedAt": "2026-11-19T08:00:00Z"
       }
     ],
     "nvidia": [
+      {
+        "title": "Jensen Huang donated $126 million in Nvidia stock in one day. Here's where the shares went",
+        "source": "Fortune",
+        "publishedAt": "2027-01-01T12:58:00Z"
+      },
+      {
+        "title": "Alphabet expects to match Nvidia's AI chip production capacity in 2027, Reuters reports",
+        "source": "PrimeXBT",
+        "publishedAt": "2027-01-01T12:02:18Z"
+      },
       {
         "title": "Nvidia Stock Could Pay The Price For A $518 Billion Bet In 2027",
         "source": "Forbes",
@@ -415,38 +426,28 @@
         "title": "How China\u2019s illicit Nvidia chip trade intersects with its AI industry",
         "source": "Financial Times",
         "publishedAt": "2026-12-30T05:01:10Z"
-      },
-      {
-        "title": "Nvidia's grip on AI market loosens as Huang's troubles persist",
-        "source": "Reuters",
-        "publishedAt": "2026-12-29T17:03:00Z"
-      },
-      {
-        "title": "Singapore Charges Megaspeed Over Transfer of Servers With Nvidia AI Chips",
-        "source": "WSJ",
-        "publishedAt": "2026-12-28T06:07:00Z"
       }
     ],
     "top": [
       {
-        "title": "Trump\u2019s East Potomac golf course plan clears federal planning commission",
+        "title": "Democrats have a strategy to make the most of investigating Trump",
         "source": "The Washington Post",
-        "publishedAt": "2027-01-01T02:24:46Z"
+        "publishedAt": "2027-01-01T14:32:38Z"
       },
       {
-        "title": "Rep. Nancy Mace overcharged housing reimbursement program, ethics review finds",
-        "source": "The Washington Post",
-        "publishedAt": "2027-01-01T02:15:22Z"
+        "title": "Planning commission approves Trump's DC golf course project despite overwhelming public opposition",
+        "source": "AP News",
+        "publishedAt": "2027-01-01T12:16:00Z"
       },
       {
-        "title": "Trump signs landmark aviation safety bill into law",
-        "source": "The Washington Post",
-        "publishedAt": "2027-01-01T01:30:00Z"
+        "title": "US raises tariff on Canadian autos, intensifying trade war",
+        "source": "Reuters",
+        "publishedAt": "2027-01-01T10:10:54Z"
       },
       {
-        "title": "Virginia declares state of emergency, deploys National Guard over cyberattacks",
-        "source": "The Washington Post",
-        "publishedAt": "2027-01-01T01:19:09Z"
+        "title": "Trump\u2019s Ban on Payments to Somalia May Backfire",
+        "source": "The New York Times",
+        "publishedAt": "2027-01-01T10:02:01Z"
       }
     ]
   },
@@ -596,7 +597,7 @@
       },
       {
         "date": "2026-12-31",
-        "close": 14.56
+        "close": 14.54
       }
     ],
     "dax": [
