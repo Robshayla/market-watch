@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-01T15:36:22Z",
+  "updatedAt": "2027-01-01T21:51:05Z",
   "delayNote": "Quotes delayed 15 min",
   "degraded": false,
   "provenance": [
@@ -391,9 +391,9 @@
         "publishedAt": "2026-12-29T20:17:00Z"
       },
       {
-        "title": "Disney Names Former Walmart CEO Doug McMillon to Board",
+        "title": "Walmart Offers to Buy Flipkart Employees\u2019 Stock as IPO Delayed",
         "source": "Bloomberg",
-        "publishedAt": "2026-12-03T08:00:00Z"
+        "publishedAt": "2026-12-04T08:00:00Z"
       },
       {
         "title": "Walmart raises its outlook for the year for the 3rd time after a solid quarter, fuled by e-commerce",
@@ -408,6 +408,11 @@
     ],
     "nvidia": [
       {
+        "title": "A 'glut' of compute and Nvidia problems: The AI trends a top JPMorgan investor will be watching in 2027",
+        "source": "Business Insider",
+        "publishedAt": "2027-01-01T18:21:00Z"
+      },
+      {
         "title": "Jensen Huang donated $126 million in Nvidia stock in one day. Here's where the shares went",
         "source": "Fortune",
         "publishedAt": "2027-01-01T12:58:00Z"
@@ -418,36 +423,31 @@
         "publishedAt": "2027-01-01T12:02:18Z"
       },
       {
-        "title": "Nvidia Stock Could Pay The Price For A $518 Billion Bet In 2027",
-        "source": "Forbes",
-        "publishedAt": "2026-12-30T21:00:40Z"
-      },
-      {
-        "title": "How China\u2019s illicit Nvidia chip trade intersects with its AI industry",
-        "source": "Financial Times",
-        "publishedAt": "2026-12-30T05:01:10Z"
+        "title": "Nvidia Corp (NVDA) Stock Price and Data",
+        "source": "Business Insider",
+        "publishedAt": "2026-12-31T21:35:31Z"
       }
     ],
     "top": [
       {
-        "title": "Democrats have a strategy to make the most of investigating Trump",
-        "source": "The Washington Post",
-        "publishedAt": "2027-01-01T14:32:38Z"
-      },
-      {
-        "title": "Planning commission approves Trump's DC golf course project despite overwhelming public opposition",
+        "title": "New Year's storm batters California with more drenching rains and a blizzard in the mountains",
         "source": "AP News",
-        "publishedAt": "2027-01-01T12:16:00Z"
+        "publishedAt": "2027-01-01T20:29:00Z"
       },
       {
-        "title": "US raises tariff on Canadian autos, intensifying trade war",
-        "source": "Reuters",
-        "publishedAt": "2027-01-01T10:10:54Z"
+        "title": "California Supreme Court rejects Newsom\u2019s plans to empty death row",
+        "source": "The Washington Post",
+        "publishedAt": "2027-01-01T19:46:31Z"
       },
       {
-        "title": "Trump\u2019s Ban on Payments to Somalia May Backfire",
+        "title": "Mike Waltz becomes White House press secretary as Trump weighs escalation in Cuba, Iran",
+        "source": "AP News",
+        "publishedAt": "2027-01-01T18:49:00Z"
+      },
+      {
+        "title": "Diet Pills, Pets and Jet Skis: New U.S. Laws Taking Effect on Jan. 1",
         "source": "The New York Times",
-        "publishedAt": "2027-01-01T10:02:01Z"
+        "publishedAt": "2027-01-01T18:46:27Z"
       }
     ]
   },
